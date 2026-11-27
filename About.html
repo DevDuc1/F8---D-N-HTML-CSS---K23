@@ -1,0 +1,1401 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./src/output.css" />
+        <title>About Page</title>
+    </head>
+    <body class="bg-[#141414] font-urbanist overflow-x-hidden">
+        <header class="flex flex-col bg-[#1A1A1A]">
+            <div
+                style="
+                    background-image: url(&quot;./assets/img/Group.png&quot;);
+                "
+                class="relative flex items-center justify-center lg:grid lg:grid-cols-3 gap-2.5 pt-3.5 pb-3.5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40 border-b border-b-[#262626] has-checked:hidden"
+            >
+                <input id="closeCheck" type="checkbox" class="opacity-0" />
+                <div
+                    class="text-white justify-center items-center flex flex-wrap text-sm md:text-base text-center lg:col-start-2 pr-6 lg:pr-0"
+                >
+                    <p class="inline mr-1">
+                        ✨Discover Your Dream Property with Estatein
+                    </p>
+                    <a class="underline cursor-pointer" href="#!">Learn More</a>
+                </div>
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-3 md:right-8"
+                >
+                    <label
+                        for="closeCheck"
+                        class="cursor-pointer h-6 w-6 rounded-[50%] bg-[#303030] flex items-center justify-center"
+                    >
+                        <svg
+                            width="10"
+                            height="10"
+                            viewBox="0 0 10 10"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M0.5 9.5L9.5 0.500001M0.5 0.5L9.5 9.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="white"
+                            />
+                        </svg>
+                    </label>
+                </div>
+            </div>
+            <div
+                class="flex items-center justify-between lg:grid lg:grid-cols-3 lg:justify-center lg:items-center pt-5 pb-5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div class="flex">
+                    <a href="index.html"
+                        ><img
+                            class="md:w-[113.33px] lg:w-40"
+                            src="./assets/img/Logo.png"
+                            alt="Logo"
+                        />
+                    </a>
+                </div>
+                <nav class="hidden lg:block md:block">
+                    <ul
+                        class="flex gap-7 text-white justify-center lg:text-[18px] md:text-[12px] items-center"
+                    >
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a
+                                class="bg-[#141414] pt-3.5 pb-3.5 pr-6 pl-6 border border-[#262626] rounded-[10px]"
+                                v
+                                href="About.html"
+                                >About Us</a
+                            >
+                        </li>
+                        <li><a href="Property.html">Properties</a></li>
+                        <li><a href="Services.html">Services</a></li>
+                    </ul>
+                </nav>
+                <div class="md:hidden flex justify-end cursor-pointer">
+                    <svg
+                        width="28"
+                        height="28"
+                        viewBox="0 0 28 28"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <path
+                            d="M3.5 7.875C3.5 7.39175 3.89175 7 4.375 7H23.625C24.1082 7 24.5 7.39175 24.5 7.875C24.5 8.35825 24.1082 8.75 23.625 8.75H4.375C3.89175 8.75 3.5 8.35825 3.5 7.875ZM3.5 14C3.5 13.5168 3.89175 13.125 4.375 13.125H23.625C24.1082 13.125 24.5 13.5168 24.5 14C24.5 14.4832 24.1082 14.875 23.625 14.875H4.375C3.89175 14.875 3.5 14.4832 3.5 14ZM13.125 20.125C13.125 19.6418 13.5168 19.25 14 19.25H23.625C24.1082 19.25 24.5 19.6418 24.5 20.125C24.5 20.6082 24.1082 21 23.625 21H14C13.5168 21 13.125 20.6082 13.125 20.125Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="white"
+                        />
+                    </svg>
+                </div>
+                <div class="hidden md:flex md:justify-end">
+                    <a
+                        href="Contact.html"
+                        class="lg:pt-3.5 lg:pb-3.5 lg:pr-5 lg:pl-5 lg:text-white lg:bg-[#141414] lg:border lg:border-[#262626] lg:rounded-lg lg:justify-end lg:cursor-pointer md:pt-3.5 md:pb-3.5 md:pr-5 md:pl-5 md:text-white md:bg-[#141414] md:border md:border-[#262626] md:rounded-lg md:justify-end md:cursor-pointer"
+                    >
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div
+                class="flex flex-col lg:flex-row gap-10 lg:gap-20 md:flex-row max-w-[1596px] m-auto mb-24"
+            >
+                <div
+                    class=" text-white flex flex-col gap-6 flex-1 justify-center pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-0 pt-8 lg:pt-0"
+                >
+                    <p
+                        class="relative text-3xl md:text-5xl lg:text-6xl leading-[120%] font-urbanist font-semibold"
+                    >
+                        Our Journey
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </p>
+                    <p
+                        class="font-urbanist text-base text-[#999999] lg:text-lg font-medium leading-[150%]"
+                    >
+                        Our story is one of continuous growth and evolution. We
+                        started as a small team with big dreams, determined to
+                        create a real estate platform that transcended the
+                        ordinary. Over the years, we've expanded our reach,
+                        forged valuable partnerships, and gained the trust of
+                        countless clients.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 sm:flex gap-5">
+                        <div
+                            class="col-span-2 sm:col-span-1 flex flex-col pt-4 pb-4 pr-6 pl-6 bg-[#1A1A1A] border border-[#262626] rounded-[12px]"
+                        >
+                            <p
+                                class="font-urbanist font-bold text-2xl lg:text-[40px] leading-[150%]"
+                            >
+                                200+
+                            </p>
+                            <p
+                                class="font-urbanist font-medium text-sm lg:text-[18px] leading-[150%] text-[#999999]"
+                            >
+                                Happy Customers
+                            </p>
+                        </div>
+                        <div
+                            class="flex flex-col pt-4 pb-4 pr-6 pl-6 bg-[#1A1A1A] border border-[#262626] rounded-[12px]"
+                        >
+                            <p
+                                class="font-urbanist font-bold text-2xl lg:text-[40px] leading-[150%]"
+                            >
+                                10k+
+                            </p>
+                            <p
+                                class="font-urbanist font-medium text-sm lg:text-[18px] leading-[150%] text-[#999999]"
+                            >
+                                Properties For Clients
+                            </p>
+                        </div>
+                        <div
+                            class="flex flex-col pt-4 pb-4 pr-6 pl-6 bg-[#1A1A1A] border border-[#262626] rounded-[12px]"
+                        >
+                            <p
+                                class="font-urbanist font-bold text-2xl lg:text-[40px] leading-[150%]"
+                            >
+                                16+
+                            </p>
+                            <p
+                                class="font-urbanist font-medium text-sm lg:text-[18px] leading-[150%] text-[#999999]"
+                            >
+                                Years of Experience
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    style="
+                        background-image: url(&quot;./assets/img/Group3.png&quot;);
+
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position: center;
+                    "
+                    class="flex-1"
+                >
+                    <img
+                        class="flex-1 w-full h-full object-center"
+                        src="./assets/img/Hero1.png"
+                        alt="Hero"
+                    />
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="flex flex-col gap-5 md:flex-row">
+                    <div class="relative flex flex-col md:m-auto">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Our Values
+                    </p>
+                    
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                        >
+                            Our story is one of continuous growth and evolution.
+                            We started as a small team with big dreams,
+                            determined to create a real estate platform that
+                            transcended the ordinary.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                            class="flex flex-col gap-7 md:grid md:grid-cols-2 border border-[#262626] rounded-xl p-6"
+                        >
+                            <div class="flex flex-1">
+                                <div
+                                    class="flex flex-col gap-3.5 border-b border-b-[#262626]"
+                                >
+                                    <div class="flex gap-2 items-center md:flex-col lg:flex-row">
+                                        <i
+                                            class="p-3.5 w-13 h-13 rounded-[50%] border border-[#703BF7] items-center justify-center"
+                                            ><svg
+                                                width="24"
+                                                height="24"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.7883 3.2108C11.2367 2.13286 12.7637 2.13286 13.212 3.2108L15.294 8.21652L20.6981 8.64976C21.8619 8.74306 22.3337 10.1953 21.4471 10.9549L17.3298 14.4818L18.5877 19.7553C18.8585 20.8909 17.6232 21.7884 16.6268 21.1799L12.0002 18.354L7.37353 21.1799C6.37721 21.7884 5.14182 20.8909 5.4127 19.7553L6.67062 14.4818L2.55328 10.9549C1.66664 10.1953 2.13851 8.74306 3.30224 8.64976L8.70633 8.21652L10.7883 3.2108Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-white font-semibold text-lg">
+                                            Trust
+                                        </p>
+                                    </div>
+                                    <div class="text-[#999999] text-[14px] mb-3">
+                                        Trust is the cornerstone of every successful real estate transaction.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Card-1 -->
+                            <div class="flex flex-1">
+                                <div
+                                    class="flex flex-col gap-3.5 border-b border-b-[#262626]"
+                                >
+                                    <div class="flex gap-2 items-center md:flex-col lg:flex-row">
+                                        <i
+                                            class="p-3.5 w-13 h-13 rounded-[50%] border border-[#703BF7] items-center justify-center"
+                                            ><svg
+                                                width="24"
+                                                height="24"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M11.7003 2.80541C11.8917 2.72176 12.1094 2.72176 12.3008 2.80541C16.0197 4.43023 19.5442 6.41649 22.83 8.71968C23.0678 8.88636 23.188 9.17532 23.1386 9.46147C23.0892 9.74762 22.879 9.97953 22.5991 10.0568C21.9142 10.2459 21.2352 10.4495 20.5623 10.6665C17.8312 11.5473 15.2023 12.6555 12.6976 13.9689L12.6944 13.9706C12.5808 14.0302 12.4675 14.0902 12.3545 14.1506C12.1336 14.2686 11.8684 14.2686 11.6476 14.1506C11.5334 14.0896 11.4191 14.029 11.3044 13.9689C10.0659 13.3195 8.79707 12.7202 7.50049 12.1738V11.9501C7.50049 11.8187 7.56791 11.7022 7.67222 11.639C9.17734 10.7271 10.7299 9.88577 12.3252 9.11948C12.6986 8.94014 12.8559 8.49207 12.6765 8.1187C12.4972 7.74532 12.0491 7.58803 11.6758 7.76737C10.0365 8.55475 8.44134 9.41921 6.89498 10.356C6.4416 10.6307 6.13681 11.0803 6.03656 11.5839C5.18164 11.255 4.31548 10.9487 3.43878 10.666C2.76595 10.449 2.08693 10.2458 1.40203 10.0568C1.12211 9.97952 0.911949 9.74761 0.862528 9.46146C0.813107 9.17531 0.933312 8.88634 1.1711 8.71967C4.45694 6.41648 7.98146 4.43023 11.7003 2.80541Z"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M13.0614 15.4735C15.5002 14.1704 18.0626 13.0688 20.7263 12.1907C20.8605 13.6055 20.9462 15.0344 20.9818 16.4756C20.9894 16.7848 20.8064 17.067 20.5209 17.1862C17.6698 18.3765 14.9579 19.8342 12.4164 21.5278C12.1646 21.6957 11.8365 21.6957 11.5846 21.5278C9.04316 19.8342 6.33122 18.3765 3.48008 17.1862C3.19465 17.067 3.01165 16.7848 3.01927 16.4756C3.05478 15.0343 3.1405 13.6053 3.27476 12.1904C4.19576 12.494 5.10464 12.8243 6.00049 13.1804V14.4508C5.55214 14.7102 5.25049 15.1949 5.25049 15.7501C5.25049 16.2454 5.49057 16.6847 5.86071 16.9578C5.77119 17.3385 5.63871 17.7109 5.46326 18.0676C5.91595 18.2813 6.36477 18.5018 6.80959 18.7291C7.06292 18.2138 7.24661 17.673 7.36063 17.1208C7.88498 16.8871 8.25049 16.3613 8.25049 15.7501C8.25049 15.1949 7.94884 14.7102 7.50049 14.4508V13.806C8.67189 14.3178 9.81933 14.8744 10.9407 15.4735C11.6032 15.8276 12.3988 15.8276 13.0614 15.4735Z"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M4.46271 19.4624C4.88184 19.0433 5.21551 18.5712 5.46326 18.0676C5.91595 18.2813 6.36477 18.5018 6.80959 18.7291C6.49103 19.3769 6.06213 19.9843 5.52337 20.5231C5.23048 20.816 4.7556 20.816 4.46271 20.5231C4.16982 20.2302 4.16982 19.7553 4.46271 19.4624Z"
+                                                    fill="#A685FA"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-white font-semibold text-lg text-center">
+                                            Excellence
+                                        </p>
+                                    </div>
+                                    <div class="text-[#999999] text-[14px] mb-3">
+                                        We set the bar high for ourselves. From the properties we list to the services we provide.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Card-2 -->
+                            <div class="flex flex-1">
+                                <div
+                                    class="flex flex-col gap-3.5 border-b border-b-[#262626]"
+                                >
+                                    <div class="flex gap-2 items-center md:flex-col lg:flex-row">
+                                        <i
+                                            class="p-3.5 w-13 h-13 rounded-[50%] border border-[#703BF7] items-center justify-center"
+                                            ><svg
+                                                width="24"
+                                                height="24"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M8.25 6.75C8.25 4.67893 9.92893 3 12 3C14.0711 3 15.75 4.67893 15.75 6.75C15.75 8.82107 14.0711 10.5 12 10.5C9.92893 10.5 8.25 8.82107 8.25 6.75Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M15.75 9.75C15.75 8.09315 17.0931 6.75 18.75 6.75C20.4069 6.75 21.75 8.09315 21.75 9.75C21.75 11.4069 20.4069 12.75 18.75 12.75C17.0931 12.75 15.75 11.4069 15.75 9.75Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M2.25 9.75C2.25 8.09315 3.59315 6.75 5.25 6.75C6.90685 6.75 8.25 8.09315 8.25 9.75C8.25 11.4069 6.90685 12.75 5.25 12.75C3.59315 12.75 2.25 11.4069 2.25 9.75Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M6.30986 15.1175C7.50783 13.2444 9.60835 12 12 12C14.3919 12 16.4927 13.2447 17.6906 15.1182C18.5187 16.4134 18.877 17.9752 18.709 19.4979C18.6827 19.7359 18.5444 19.947 18.3368 20.0662C16.4694 21.1376 14.3051 21.75 12 21.75C9.69492 21.75 7.53059 21.1376 5.66325 20.0662C5.45559 19.947 5.3173 19.7359 5.29103 19.4979C5.12293 17.9749 5.48141 16.4129 6.30986 15.1175Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M5.08228 14.2537C5.07024 14.2722 5.05827 14.2907 5.04638 14.3093C4.08091 15.8189 3.63908 17.6167 3.77471 19.389C3.16667 19.2967 2.5767 19.1481 2.01043 18.9487L1.89547 18.9082C1.68576 18.8343 1.53923 18.6439 1.52159 18.4222L1.51192 18.3007C1.50402 18.2014 1.5 18.1011 1.5 18C1.5 15.9851 3.08905 14.3414 5.08228 14.2537Z"
+                                                    fill="#A685FA"
+                                                />
+                                                <path
+                                                    d="M20.2256 19.389C20.3612 17.617 19.9196 15.8196 18.9545 14.3102C18.9424 14.2913 18.9303 14.2725 18.9181 14.2537C20.9111 14.3416 22.5 15.9853 22.5 18C22.5 18.1011 22.496 18.2014 22.4881 18.3007L22.4784 18.4222C22.4608 18.6439 22.3142 18.8343 22.1045 18.9082L21.9896 18.9487C21.4234 19.1481 20.8336 19.2966 20.2256 19.389Z"
+                                                    fill="#A685FA"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-white font-semibold text-lg text-center">
+                                            Client-Centric
+                                        </p>
+                                    </div>
+                                    <div class="text-[#999999] text-[14px] mb-3">
+                                        Your dreams and needs are at the center of
+                                        our universe. We listen, understand.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Card-3 -->
+                            <div class="flex flex-1">
+                                <div
+                                    class="flex flex-col gap-3.5 border-b border-b-[#262626]"
+                                >
+                                    <div class="flex gap-2 items-center md:flex-col lg:flex-row">
+                                        <i
+                                            class="p-3.5 w-13 h-13 rounded-[50%] border border-[#703BF7] items-center justify-center"
+                                            ><svg
+                                                width="24"
+                                                height="24"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.7883 3.2108C11.2367 2.13286 12.7637 2.13286 13.212 3.2108L15.294 8.21652L20.6981 8.64976C21.8619 8.74306 22.3337 10.1953 21.4471 10.9549L17.3298 14.4818L18.5877 19.7553C18.8585 20.8909 17.6232 21.7884 16.6268 21.1799L12.0002 18.354L7.37353 21.1799C6.37721 21.7884 5.14182 20.8909 5.4127 19.7553L6.67062 14.4818L2.55328 10.9549C1.66664 10.1953 2.13851 8.74306 3.30224 8.64976L8.70633 8.21652L10.7883 3.2108Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="#A685FA"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-white font-semibold text-lg text-center">
+                                            Our Commitment
+                                        </p>
+                                    </div>
+                                    <div class="text-[#999999] text-[14px] mb-3">
+                                        We are dedicated to providing you with the
+                                        highest level of service, professionalism.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Card-4 -->
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col"></div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="relative flex flex-col gap-5">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Our Achievements
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            Our story is one of continuous growth and evolution.
+                            We started as a small team with big dreams,
+                            determined to create a real estate platform that
+                            transcended the ordinary.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="flex flex-col lg:flex lg:flex-row gap-7 md:grid md:grid-cols-2"
+                    >
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col gap-4 p-7.5">
+                                <p class="font-semibold text-xl text-white">
+                                    3+ Years of Excellence
+                                </p>
+                                <p class="text-[14px] text-[#999999]">
+                                    With over 3 years in the industry, we've
+                                    amassed a wealth of knowledge and
+                                    experience.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Card-1 -->
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col gap-4 p-7.5">
+                                <p class="font-semibold text-xl text-white">
+                                    Happy Clients
+                                </p>
+                                <p class="text-[14px] text-[#999999]">
+                                    Our greatest achievement is the satisfaction
+                                    of our clients. Their success stories fuel
+                                    our passion for what we do.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Card-2 -->
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col gap-4 p-7.5">
+                                <p class="font-semibold text-xl text-white">
+                                    Industry Recognition
+                                </p>
+                                <p class="text-[14px] text-[#999999]">
+                                    We've earned the respect of our peers and
+                                    industry leaders, with accolades and awards
+                                    that reflect our commitment to excellence.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Card-3 -->
+                    </div>
+                </div>
+            </div>
+            <!-- End 1 -->
+
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="relative flex flex-col gap-5">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Navigating the Estatein Experience
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            At Estatein, we've designed a straightforward
+                            process to help you find and purchase your dream
+                            property with ease. Here's a step-by-step guide to
+                            how it all works.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="flex flex-col lg:flex-row lg:flex gap-7 md:grid md:grid-cols-2"
+                    >
+                        <div class="flex flex-1">
+                            <div class="flex flex-col flex-1">
+                                <div
+                                    class="pt-3.5 pb-3.5 pr-4 pl-4 border-l border-[#703BF7]"
+                                >
+                                    <p class="text-white text-[16px]">
+                                        Step 01
+                                    </p>
+                                </div>
+                                <div
+                                    class="flex flex-col p-7 gap-3.5 border rounded-tr-[10px] rounded-br-[10px] rounded-bl-[10px] bg-linear-to-br from-[#703BF7] via-[#262626]/40 to-[#262626] flex-1"
+                                >
+                                    <p class="text-white font-semibold text-lg">
+                                        Discover a World of Possibilities
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Your journey begins with exploring our
+                                        carefully curated property listings. Use
+                                        our intuitive search tools to filter
+                                        properties based on your preferences,
+                                        including location,
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-1 -->
+                        <div class="flex flex-1">
+                            <div class="flex flex-col flex-1">
+                                <div
+                                    class="pt-3.5 pb-3.5 pr-4 pl-4 border-l border-[#703BF7]"
+                                >
+                                    <p class="text-white text-[16px]">
+                                        Step 02
+                                    </p>
+                                </div>
+                                <div
+                                    class="flex flex-col p-7 gap-3.5 border rounded-tr-[10px] rounded-br-[10px] rounded-bl-[10px] bg-linear-to-br from-[#703BF7] via-[#262626]/40 to-[#262626] flex-1"
+                                >
+                                    <p class="text-white font-semibold text-lg">
+                                        Narrowing Down Your Choices
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Once you've found properties that catch
+                                        your eye, save them to your account or
+                                        make a shortlist. This allows you to
+                                        compare and revisit your favorites as
+                                        you make your decision.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-2 -->
+                        <div class="flex flex-1">
+                            <div class="flex flex-col flex-1">
+                                <div
+                                    class="pt-3.5 pb-3.5 pr-4 pl-4 border-l border-[#703BF7]"
+                                >
+                                    <p class="text-white text-[16px]">
+                                        Step 03
+                                    </p>
+                                </div>
+                                <div
+                                    class="flex flex-col p-7 gap-3.5 border rounded-tr-[10px] rounded-br-[10px] rounded-bl-[10px] bg-linear-to-br from-[#703BF7] via-[#262626]/40 to-[#262626] flex-1"
+                                >
+                                    <p class="text-white font-semibold text-lg">
+                                        Personalized Guidance
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Have questions about a property or need
+                                        more information? Our dedicated team of
+                                        real estate experts is just a call or
+                                        message away.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-3 -->
+                    </div>
+                </div>
+            </div>
+            <!-- End 2 -->
+
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto px-4 md:px-10 xl:px-0"
+            >
+                <div class="relative flex flex-col gap-5">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Meet the Estatein Team
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            At Estatein, our success is driven by the dedication
+                            and expertise of our team. Get to know the people
+                            behind our mission to make your real estate dreams a
+                            reality.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="flex flex-col lg:flex lg:flex-row gap-7 md:grid md:grid-cols-2"
+                    >
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col p-5 gap-10 flex-1">
+                                <div class="relative">
+                                    <img
+                                        class="md:aspect-[1.25/1] w-full"
+                                        src="./assets/img/Image4.png"
+                                        alt="image4"
+                                    />
+                                    <div
+                                        class="absolute pt-1 pb-1 pr-5 pl-5 bg-[#703BF7] rounded-[43px] w-15 h-10 flex justify-center items-center right-1/2 bottom-[-20px] translate-x-1/2"
+                                    >
+                                        <svg
+                                            width="20"
+                                            height="17"
+                                            viewBox="0 0 20 17"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M6.2918 16.2506C13.8371 16.2506 17.9652 9.99786 17.9652 4.57716C17.9652 4.40138 17.9613 4.22169 17.9535 4.04591C18.7566 3.46516 19.4496 2.74582 20 1.92169C19.2521 2.25444 18.458 2.47176 17.6449 2.56622C18.5011 2.05303 19.1421 1.24684 19.4492 0.297083C18.6438 0.774408 17.763 1.11112 16.8445 1.29279C16.2257 0.635244 15.4075 0.199874 14.5164 0.0539862C13.6253 -0.0919016 12.711 0.059819 11.9148 0.485691C11.1186 0.911562 10.4848 1.58786 10.1115 2.41004C9.73825 3.23221 9.64619 4.15446 9.84961 5.03419C8.21874 4.95235 6.62328 4.5287 5.16665 3.79069C3.71002 3.05269 2.42474 2.01681 1.39414 0.750208C0.870333 1.65331 0.710047 2.72198 0.945859 3.73902C1.18167 4.75606 1.79589 5.64515 2.66367 6.2256C2.01219 6.20491 1.37498 6.02951 0.804688 5.71388V5.76466C0.804104 6.7124 1.13175 7.6311 1.73192 8.36458C2.3321 9.09807 3.16777 9.60108 4.09687 9.7881C3.49338 9.95322 2.85999 9.97727 2.2457 9.85841C2.50788 10.6735 3.01798 11.3864 3.70481 11.8976C4.39164 12.4088 5.22093 12.6928 6.07695 12.71C4.62369 13.8515 2.82848 14.4707 0.980469 14.4678C0.652739 14.4673 0.325333 14.4472 0 14.4076C1.87738 15.6121 4.06128 16.2518 6.2918 16.2506Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="gap-4 flex flex-col items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Max Mitchell
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Founder
+                                    </p>
+                                    <form
+                                        class="pt-2 pb-2 pr-2 pl-6 rounded-[100px] border border-[#262626] flex justify-between"
+                                    >
+                                        <input
+                                            type="text"
+                                            placeholder="Say Hello 👋"
+                                            class="placeholder:text-white text-white outline-0"
+                                        />
+                                        <button
+                                            class="p-3.5 rounded-[50%] h-12 w-12"
+                                        >
+                                            <svg
+                                                width="20"
+                                                height="20"
+                                                viewBox="0 0 20 20"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M17.8565 2.14842C17.4398 1.72259 16.8232 1.56509 16.2482 1.73175L2.83984 5.60592C2.23318 5.77425 1.80318 6.25509 1.68734 6.86509C1.56901 7.48675 1.98234 8.27675 2.52234 8.60675L6.71484 11.1668C7.14484 11.4301 7.69984 11.3643 8.05568 11.0076L12.8565 6.20675C13.0982 5.95592 13.4982 5.95592 13.7398 6.20675C13.9815 6.44759 13.9815 6.84009 13.7398 7.09009L8.93068 11.8909C8.57401 12.2476 8.50734 12.8009 8.76984 13.2318L11.3315 17.4401C11.6315 17.9393 12.1482 18.2234 12.7148 18.2234C12.7815 18.2234 12.8565 18.2234 12.9232 18.2143C13.5732 18.1318 14.0898 17.6893 14.2815 17.0643L18.2565 3.75675C18.4315 3.19009 18.2732 2.57342 17.8565 2.14842Z"
+                                                    fill="white"
+                                                />
+                                                <path
+                                                    opacity="0.4"
+                                                    d="M7.87697 15.9515C8.12031 16.1957 8.12031 16.5915 7.87697 16.8357L6.73864 17.9732C6.61697 18.0957 6.45697 18.1565 6.29697 18.1565C6.13697 18.1565 5.97697 18.0957 5.85531 17.9732C5.61114 17.729 5.61114 17.334 5.85531 17.0898L6.99281 15.9515C7.23697 15.7082 7.63281 15.7082 7.87697 15.9515ZM7.22389 12.7948C7.46722 13.039 7.46722 13.4348 7.22389 13.679L6.08556 14.8165C5.96389 14.939 5.80389 14.9998 5.64389 14.9998C5.48389 14.9998 5.32389 14.939 5.20222 14.8165C4.95806 14.5723 4.95806 14.1773 5.20222 13.9332L6.33972 12.7948C6.58389 12.5515 6.97972 12.5515 7.22389 12.7948ZM4.08956 11.8012C4.33289 12.0453 4.33289 12.4412 4.08956 12.6853L2.95122 13.8228C2.82956 13.9453 2.66956 14.0062 2.50956 14.0062C2.34956 14.0062 2.18956 13.9453 2.06789 13.8228C1.82372 13.5787 1.82372 13.1837 2.06789 12.9395L3.20539 11.8012C3.44956 11.5578 3.84539 11.5578 4.08956 11.8012Z"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-1 -->
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col p-5 gap-10 flex-1">
+                                <div class="relative">
+                                    <img
+                                        class="md:aspect-[1.25/1] w-full"
+                                        src="./assets/img/Image5.png"
+                                        alt="image4"
+                                    />
+                                    <div
+                                        class="absolute pt-1 pb-1 pr-5 pl-5 bg-[#703BF7] rounded-[43px] w-15 h-10 flex justify-center items-center right-1/2 bottom-[-20px] translate-x-1/2"
+                                    >
+                                        <svg
+                                            width="20"
+                                            height="17"
+                                            viewBox="0 0 20 17"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M6.2918 16.2506C13.8371 16.2506 17.9652 9.99786 17.9652 4.57716C17.9652 4.40138 17.9613 4.22169 17.9535 4.04591C18.7566 3.46516 19.4496 2.74582 20 1.92169C19.2521 2.25444 18.458 2.47176 17.6449 2.56622C18.5011 2.05303 19.1421 1.24684 19.4492 0.297083C18.6438 0.774408 17.763 1.11112 16.8445 1.29279C16.2257 0.635244 15.4075 0.199874 14.5164 0.0539862C13.6253 -0.0919016 12.711 0.059819 11.9148 0.485691C11.1186 0.911562 10.4848 1.58786 10.1115 2.41004C9.73825 3.23221 9.64619 4.15446 9.84961 5.03419C8.21874 4.95235 6.62328 4.5287 5.16665 3.79069C3.71002 3.05269 2.42474 2.01681 1.39414 0.750208C0.870333 1.65331 0.710047 2.72198 0.945859 3.73902C1.18167 4.75606 1.79589 5.64515 2.66367 6.2256C2.01219 6.20491 1.37498 6.02951 0.804688 5.71388V5.76466C0.804104 6.7124 1.13175 7.6311 1.73192 8.36458C2.3321 9.09807 3.16777 9.60108 4.09687 9.7881C3.49338 9.95322 2.85999 9.97727 2.2457 9.85841C2.50788 10.6735 3.01798 11.3864 3.70481 11.8976C4.39164 12.4088 5.22093 12.6928 6.07695 12.71C4.62369 13.8515 2.82848 14.4707 0.980469 14.4678C0.652739 14.4673 0.325333 14.4472 0 14.4076C1.87738 15.6121 4.06128 16.2518 6.2918 16.2506Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="gap-4 flex flex-col items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Sarah Johnson
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Chief Real Estate Officer
+                                    </p>
+                                    <form
+                                        class="pt-2 pb-2 pr-2 pl-6 rounded-[100px] border border-[#262626] flex justify-between"
+                                    >
+                                        <input
+                                            type="text"
+                                            placeholder="Say Hello 👋"
+                                            class="placeholder:text-white text-white outline-0"
+                                        />
+                                        <button
+                                            class="p-3.5 rounded-[50%] h-12 w-12"
+                                        >
+                                            <svg
+                                                width="20"
+                                                height="20"
+                                                viewBox="0 0 20 20"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M17.8565 2.14842C17.4398 1.72259 16.8232 1.56509 16.2482 1.73175L2.83984 5.60592C2.23318 5.77425 1.80318 6.25509 1.68734 6.86509C1.56901 7.48675 1.98234 8.27675 2.52234 8.60675L6.71484 11.1668C7.14484 11.4301 7.69984 11.3643 8.05568 11.0076L12.8565 6.20675C13.0982 5.95592 13.4982 5.95592 13.7398 6.20675C13.9815 6.44759 13.9815 6.84009 13.7398 7.09009L8.93068 11.8909C8.57401 12.2476 8.50734 12.8009 8.76984 13.2318L11.3315 17.4401C11.6315 17.9393 12.1482 18.2234 12.7148 18.2234C12.7815 18.2234 12.8565 18.2234 12.9232 18.2143C13.5732 18.1318 14.0898 17.6893 14.2815 17.0643L18.2565 3.75675C18.4315 3.19009 18.2732 2.57342 17.8565 2.14842Z"
+                                                    fill="white"
+                                                />
+                                                <path
+                                                    opacity="0.4"
+                                                    d="M7.87697 15.9515C8.12031 16.1957 8.12031 16.5915 7.87697 16.8357L6.73864 17.9732C6.61697 18.0957 6.45697 18.1565 6.29697 18.1565C6.13697 18.1565 5.97697 18.0957 5.85531 17.9732C5.61114 17.729 5.61114 17.334 5.85531 17.0898L6.99281 15.9515C7.23697 15.7082 7.63281 15.7082 7.87697 15.9515ZM7.22389 12.7948C7.46722 13.039 7.46722 13.4348 7.22389 13.679L6.08556 14.8165C5.96389 14.939 5.80389 14.9998 5.64389 14.9998C5.48389 14.9998 5.32389 14.939 5.20222 14.8165C4.95806 14.5723 4.95806 14.1773 5.20222 13.9332L6.33972 12.7948C6.58389 12.5515 6.97972 12.5515 7.22389 12.7948ZM4.08956 11.8012C4.33289 12.0453 4.33289 12.4412 4.08956 12.6853L2.95122 13.8228C2.82956 13.9453 2.66956 14.0062 2.50956 14.0062C2.34956 14.0062 2.18956 13.9453 2.06789 13.8228C1.82372 13.5787 1.82372 13.1837 2.06789 12.9395L3.20539 11.8012C3.44956 11.5578 3.84539 11.5578 4.08956 11.8012Z"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-2 -->
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col p-5 gap-10 flex-1">
+                                <div class="relative">
+                                    <img
+                                        class="md:aspect-[1.25/1] w-full"
+                                        src="./assets/img/Image6.png"
+                                        alt="image4"
+                                    />
+                                    <div
+                                        class="absolute pt-1 pb-1 pr-5 pl-5 bg-[#703BF7] rounded-[43px] w-15 h-10 flex justify-center items-center right-1/2 bottom-[-20px] translate-x-1/2"
+                                    >
+                                        <svg
+                                            width="20"
+                                            height="17"
+                                            viewBox="0 0 20 17"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M6.2918 16.2506C13.8371 16.2506 17.9652 9.99786 17.9652 4.57716C17.9652 4.40138 17.9613 4.22169 17.9535 4.04591C18.7566 3.46516 19.4496 2.74582 20 1.92169C19.2521 2.25444 18.458 2.47176 17.6449 2.56622C18.5011 2.05303 19.1421 1.24684 19.4492 0.297083C18.6438 0.774408 17.763 1.11112 16.8445 1.29279C16.2257 0.635244 15.4075 0.199874 14.5164 0.0539862C13.6253 -0.0919016 12.711 0.059819 11.9148 0.485691C11.1186 0.911562 10.4848 1.58786 10.1115 2.41004C9.73825 3.23221 9.64619 4.15446 9.84961 5.03419C8.21874 4.95235 6.62328 4.5287 5.16665 3.79069C3.71002 3.05269 2.42474 2.01681 1.39414 0.750208C0.870333 1.65331 0.710047 2.72198 0.945859 3.73902C1.18167 4.75606 1.79589 5.64515 2.66367 6.2256C2.01219 6.20491 1.37498 6.02951 0.804688 5.71388V5.76466C0.804104 6.7124 1.13175 7.6311 1.73192 8.36458C2.3321 9.09807 3.16777 9.60108 4.09687 9.7881C3.49338 9.95322 2.85999 9.97727 2.2457 9.85841C2.50788 10.6735 3.01798 11.3864 3.70481 11.8976C4.39164 12.4088 5.22093 12.6928 6.07695 12.71C4.62369 13.8515 2.82848 14.4707 0.980469 14.4678C0.652739 14.4673 0.325333 14.4472 0 14.4076C1.87738 15.6121 4.06128 16.2518 6.2918 16.2506Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="gap-4 flex flex-col items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        David Brown
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Head of Property Management
+                                    </p>
+                                    <form
+                                        class="pt-2 pb-2 pr-2 pl-6 rounded-[100px] border border-[#262626] flex justify-between"
+                                    >
+                                        <input
+                                            type="text"
+                                            placeholder="Say Hello 👋"
+                                            class="placeholder:text-white text-white outline-0"
+                                        />
+                                        <button
+                                            class="p-3.5 rounded-[50%] h-12 w-12"
+                                        >
+                                            <svg
+                                                width="20"
+                                                height="20"
+                                                viewBox="0 0 20 20"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M17.8565 2.14842C17.4398 1.72259 16.8232 1.56509 16.2482 1.73175L2.83984 5.60592C2.23318 5.77425 1.80318 6.25509 1.68734 6.86509C1.56901 7.48675 1.98234 8.27675 2.52234 8.60675L6.71484 11.1668C7.14484 11.4301 7.69984 11.3643 8.05568 11.0076L12.8565 6.20675C13.0982 5.95592 13.4982 5.95592 13.7398 6.20675C13.9815 6.44759 13.9815 6.84009 13.7398 7.09009L8.93068 11.8909C8.57401 12.2476 8.50734 12.8009 8.76984 13.2318L11.3315 17.4401C11.6315 17.9393 12.1482 18.2234 12.7148 18.2234C12.7815 18.2234 12.8565 18.2234 12.9232 18.2143C13.5732 18.1318 14.0898 17.6893 14.2815 17.0643L18.2565 3.75675C18.4315 3.19009 18.2732 2.57342 17.8565 2.14842Z"
+                                                    fill="white"
+                                                />
+                                                <path
+                                                    opacity="0.4"
+                                                    d="M7.87697 15.9515C8.12031 16.1957 8.12031 16.5915 7.87697 16.8357L6.73864 17.9732C6.61697 18.0957 6.45697 18.1565 6.29697 18.1565C6.13697 18.1565 5.97697 18.0957 5.85531 17.9732C5.61114 17.729 5.61114 17.334 5.85531 17.0898L6.99281 15.9515C7.23697 15.7082 7.63281 15.7082 7.87697 15.9515ZM7.22389 12.7948C7.46722 13.039 7.46722 13.4348 7.22389 13.679L6.08556 14.8165C5.96389 14.939 5.80389 14.9998 5.64389 14.9998C5.48389 14.9998 5.32389 14.939 5.20222 14.8165C4.95806 14.5723 4.95806 14.1773 5.20222 13.9332L6.33972 12.7948C6.58389 12.5515 6.97972 12.5515 7.22389 12.7948ZM4.08956 11.8012C4.33289 12.0453 4.33289 12.4412 4.08956 12.6853L2.95122 13.8228C2.82956 13.9453 2.66956 14.0062 2.50956 14.0062C2.34956 14.0062 2.18956 13.9453 2.06789 13.8228C1.82372 13.5787 1.82372 13.1837 2.06789 12.9395L3.20539 11.8012C3.44956 11.5578 3.84539 11.5578 4.08956 11.8012Z"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-3 -->
+                        <div
+                            class="border border-[#262626] rounded-xl flex flex-1"
+                        >
+                            <div class="flex flex-col p-5 gap-10 flex-1">
+                                <div class="relative">
+                                    <img
+                                        class="md:aspect-[1.25/1] w-full"
+                                        src="./assets/img/Image7.png"
+                                        alt="image4"
+                                    />
+                                    <div
+                                        class="absolute pt-1 pb-1 pr-5 pl-5 bg-[#703BF7] rounded-[43px] w-15 h-10 flex justify-center items-center right-1/2 bottom-[-20px] translate-x-1/2"
+                                    >
+                                        <svg
+                                            width="20"
+                                            height="17"
+                                            viewBox="0 0 20 17"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M6.2918 16.2506C13.8371 16.2506 17.9652 9.99786 17.9652 4.57716C17.9652 4.40138 17.9613 4.22169 17.9535 4.04591C18.7566 3.46516 19.4496 2.74582 20 1.92169C19.2521 2.25444 18.458 2.47176 17.6449 2.56622C18.5011 2.05303 19.1421 1.24684 19.4492 0.297083C18.6438 0.774408 17.763 1.11112 16.8445 1.29279C16.2257 0.635244 15.4075 0.199874 14.5164 0.0539862C13.6253 -0.0919016 12.711 0.059819 11.9148 0.485691C11.1186 0.911562 10.4848 1.58786 10.1115 2.41004C9.73825 3.23221 9.64619 4.15446 9.84961 5.03419C8.21874 4.95235 6.62328 4.5287 5.16665 3.79069C3.71002 3.05269 2.42474 2.01681 1.39414 0.750208C0.870333 1.65331 0.710047 2.72198 0.945859 3.73902C1.18167 4.75606 1.79589 5.64515 2.66367 6.2256C2.01219 6.20491 1.37498 6.02951 0.804688 5.71388V5.76466C0.804104 6.7124 1.13175 7.6311 1.73192 8.36458C2.3321 9.09807 3.16777 9.60108 4.09687 9.7881C3.49338 9.95322 2.85999 9.97727 2.2457 9.85841C2.50788 10.6735 3.01798 11.3864 3.70481 11.8976C4.39164 12.4088 5.22093 12.6928 6.07695 12.71C4.62369 13.8515 2.82848 14.4707 0.980469 14.4678C0.652739 14.4673 0.325333 14.4472 0 14.4076C1.87738 15.6121 4.06128 16.2518 6.2918 16.2506Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="gap-4 flex flex-col items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Michael Turner
+                                    </p>
+                                    <p class="text-[#999999] text-[14px]">
+                                        Legal Counsel
+                                    </p>
+                                    <form
+                                        class="pt-2 pb-2 pr-2 pl-6 rounded-[100px] border border-[#262626] flex justify-between"
+                                    >
+                                        <input
+                                            type="text"
+                                            placeholder="Say Hello 👋"
+                                            class="placeholder:text-white text-white outline-0"
+                                        />
+                                        <button
+                                            class="p-3.5 rounded-[50%] h-12 w-12"
+                                        >
+                                            <svg
+                                                width="20"
+                                                height="20"
+                                                viewBox="0 0 20 20"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M17.8565 2.14842C17.4398 1.72259 16.8232 1.56509 16.2482 1.73175L2.83984 5.60592C2.23318 5.77425 1.80318 6.25509 1.68734 6.86509C1.56901 7.48675 1.98234 8.27675 2.52234 8.60675L6.71484 11.1668C7.14484 11.4301 7.69984 11.3643 8.05568 11.0076L12.8565 6.20675C13.0982 5.95592 13.4982 5.95592 13.7398 6.20675C13.9815 6.44759 13.9815 6.84009 13.7398 7.09009L8.93068 11.8909C8.57401 12.2476 8.50734 12.8009 8.76984 13.2318L11.3315 17.4401C11.6315 17.9393 12.1482 18.2234 12.7148 18.2234C12.7815 18.2234 12.8565 18.2234 12.9232 18.2143C13.5732 18.1318 14.0898 17.6893 14.2815 17.0643L18.2565 3.75675C18.4315 3.19009 18.2732 2.57342 17.8565 2.14842Z"
+                                                    fill="white"
+                                                />
+                                                <path
+                                                    opacity="0.4"
+                                                    d="M7.87697 15.9515C8.12031 16.1957 8.12031 16.5915 7.87697 16.8357L6.73864 17.9732C6.61697 18.0957 6.45697 18.1565 6.29697 18.1565C6.13697 18.1565 5.97697 18.0957 5.85531 17.9732C5.61114 17.729 5.61114 17.334 5.85531 17.0898L6.99281 15.9515C7.23697 15.7082 7.63281 15.7082 7.87697 15.9515ZM7.22389 12.7948C7.46722 13.039 7.46722 13.4348 7.22389 13.679L6.08556 14.8165C5.96389 14.939 5.80389 14.9998 5.64389 14.9998C5.48389 14.9998 5.32389 14.939 5.20222 14.8165C4.95806 14.5723 4.95806 14.1773 5.20222 13.9332L6.33972 12.7948C6.58389 12.5515 6.97972 12.5515 7.22389 12.7948ZM4.08956 11.8012C4.33289 12.0453 4.33289 12.4412 4.08956 12.6853L2.95122 13.8228C2.82956 13.9453 2.66956 14.0062 2.50956 14.0062C2.34956 14.0062 2.18956 13.9453 2.06789 13.8228C1.82372 13.5787 1.82372 13.1837 2.06789 12.9395L3.20539 11.8012C3.44956 11.5578 3.84539 11.5578 4.08956 11.8012Z"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Card-4 -->
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto px-4 md:px-10 xl:px-0"
+                >
+                    <div
+                        class="flex flex-col gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto px-4 md:px-10 xl:px-0"
+                    >
+                        <div class="relative flex flex-col gap-5">
+                            <p
+                                class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                            >
+                                Our Valued Clients
+                            </p>
+                            <div
+                                class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                            >
+                                <p
+                                    class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                                >
+                                    At Estatein, we have had the privilege of
+                                    working with a diverse range of clients
+                                    across various industries. Here are some of
+                                    the clients we've had the pleasure of
+                                    serving
+                                </p>
+
+                                <span class="absolute top-[-28px] left-[-28px]"
+                                    ><img
+                                        src="./assets/img/Abstract Design.png"
+                                        alt="design"
+                                /></span>
+                            </div>
+                            <div class="flex flex-col md:flex-row gap-12">
+                                <div
+                                class="flex flex-col md:flex gap-7 border border-[#262626] rounded-[10px] p-6"
+                            >
+                                
+                                    <div
+                                        class="flex flex-col gap-7"
+                                    >
+                                        <div class="flex flex-col gap-5 md:flex-row md:justify-between">
+                                            <div class="md:flex md:flex-col md:gap-5">
+                                                <p class="text-[#999999] text-[14px]">
+                                            Since 2019
+                                        </p>
+                                        <p class="text-white font-semibold">
+                                            ABC Corporation
+                                        </p>
+                                            </div>
+                                        <button
+                                            class="pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] bg-[#1A1A1A cursor-pointer rounded-lg text-white"
+                                        >
+                                            Visit Website
+                                        </button>
+                                        </div>
+                                        <div class="flex gap-4">
+                                            <div class="flex flex-col ">
+                                                <div
+                                                    class="flex gap-0.5 items-center"
+                                                >
+                                                    <i
+                                                        ><svg
+                                                            width="18"
+                                                            height="18"
+                                                            viewBox="0 0 18 18"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                        >
+                                                            <path
+                                                                d="M4.5 7.875H6.1875C7.11948 7.875 7.875 7.11948 7.875 6.1875V4.5C7.875 3.56802 7.11948 2.8125 6.1875 2.8125H4.5C3.56802 2.8125 2.8125 3.56802 2.8125 4.5V6.1875C2.8125 7.11948 3.56802 7.875 4.5 7.875ZM4.5 15.1875H6.1875C7.11948 15.1875 7.875 14.432 7.875 13.5V11.8125C7.875 10.8805 7.11948 10.125 6.1875 10.125H4.5C3.56802 10.125 2.8125 10.8805 2.8125 11.8125V13.5C2.8125 14.432 3.56802 15.1875 4.5 15.1875ZM11.8125 7.875H13.5C14.432 7.875 15.1875 7.11948 15.1875 6.1875V4.5C15.1875 3.56802 14.432 2.8125 13.5 2.8125H11.8125C10.8805 2.8125 10.125 3.56802 10.125 4.5V6.1875C10.125 7.11948 10.8805 7.875 11.8125 7.875ZM11.8125 15.1875H13.5C14.432 15.1875 15.1875 14.432 15.1875 13.5V11.8125C15.1875 10.8805 14.432 10.125 13.5 10.125H11.8125C10.8805 10.125 10.125 10.8805 10.125 11.8125V13.5C10.125 14.432 10.8805 15.1875 11.8125 15.1875Z"
+                                                                stroke-linecap="round"
+                                                                stroke-linejoin="round"
+                                                                stroke="#999999"
+                                                            />
+                                                        </svg>
+                                                    </i>
+                                                    <p class="text-[#999999]">
+                                                        Domain
+                                                    </p>
+                                                </div>
+                                                <p class="text-white">Commercial Real Estate</p>
+                                            </div>
+                                            <div class="border-r border-[#262626]"></div>
+                                            <div class="flex flex-col">
+                                                <div
+                                                    class="flex gap-0.5 items-center"
+                                                >
+                                                    <i
+                                                        ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.25 2.25L3.75 13.5H12L9.75 21.75L20.25 10.5H12L14.25 2.25Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#999999"/>
+</svg>
+
+                                                    </i>
+                                                    <p class="text-[#999999]">
+                                                        Category
+                                                    </p>
+                                                </div>
+                                                <p class="text-white">Commercial Real Estate</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-5 gap-2 border border-[#262626] rounded-xl">
+                                        <p class="text-[#999999] text-[14px]">What They Said 🤗</p>
+                                        <p class="text-white">Estatein's expertise in finding the perfect office space for our expanding operations was invaluable. They truly understand our business needs.</p>
+                                    </div>
+                            </div>
+                                <!-- End Card-1 -->
+                                
+                                <div
+                                class="flex-col md:flex gap-7 border border-[#262626] rounded-[10px] p-6 hidden"
+                            >
+                                
+                                    <div
+                                        class="flex flex-col gap-7"
+                                    >
+                                        <div class="flex flex-col gap-5 md:flex-row md:justify-between">
+                                            <div class="md:flex md:flex-col md:gap-5">
+                                                <p class="text-[#999999] text-[14px]">
+                                            Since 2018
+                                        </p>
+                                        <p class="text-white font-semibold">
+                                            GreenTech Enterprises
+                                        </p>
+                                            </div>
+                                        <button
+                                            class="pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] bg-[#1A1A1A cursor-pointer rounded-lg text-white"
+                                        >
+                                            Visit Website
+                                        </button>
+                                        </div>
+                                        <div class="flex gap-4">
+                                            <div class="flex flex-col ">
+                                                <div
+                                                    class="flex gap-0.5 items-center"
+                                                >
+                                                    <i
+                                                        ><svg
+                                                            width="18"
+                                                            height="18"
+                                                            viewBox="0 0 18 18"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                        >
+                                                            <path
+                                                                d="M4.5 7.875H6.1875C7.11948 7.875 7.875 7.11948 7.875 6.1875V4.5C7.875 3.56802 7.11948 2.8125 6.1875 2.8125H4.5C3.56802 2.8125 2.8125 3.56802 2.8125 4.5V6.1875C2.8125 7.11948 3.56802 7.875 4.5 7.875ZM4.5 15.1875H6.1875C7.11948 15.1875 7.875 14.432 7.875 13.5V11.8125C7.875 10.8805 7.11948 10.125 6.1875 10.125H4.5C3.56802 10.125 2.8125 10.8805 2.8125 11.8125V13.5C2.8125 14.432 3.56802 15.1875 4.5 15.1875ZM11.8125 7.875H13.5C14.432 7.875 15.1875 7.11948 15.1875 6.1875V4.5C15.1875 3.56802 14.432 2.8125 13.5 2.8125H11.8125C10.8805 2.8125 10.125 3.56802 10.125 4.5V6.1875C10.125 7.11948 10.8805 7.875 11.8125 7.875ZM11.8125 15.1875H13.5C14.432 15.1875 15.1875 14.432 15.1875 13.5V11.8125C15.1875 10.8805 14.432 10.125 13.5 10.125H11.8125C10.8805 10.125 10.125 10.8805 10.125 11.8125V13.5C10.125 14.432 10.8805 15.1875 11.8125 15.1875Z"
+                                                                stroke-linecap="round"
+                                                                stroke-linejoin="round"
+                                                                stroke="#999999"
+                                                            />
+                                                        </svg>
+                                                    </i>
+                                                    <p class="text-[#999999]">
+                                                        Domain
+                                                    </p>
+                                                </div>
+                                                <p class="text-white">Commercial Real Estate</p>
+                                            </div>
+                                            <div class="border-r border-[#262626]"></div>
+                                            <div class="flex flex-col">
+                                                <div
+                                                    class="flex gap-0.5 items-center"
+                                                >
+                                                    <i
+                                                        ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.25 2.25L3.75 13.5H12L9.75 21.75L20.25 10.5H12L14.25 2.25Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#999999"/>
+</svg>
+
+                                                    </i>
+                                                    <p class="text-[#999999]">
+                                                        Category
+                                                    </p>
+                                                </div>
+                                                <p class="text-white">Retail Space</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-5 gap-2 border border-[#262626] rounded-xl">
+                                        <p class="text-[#999999] text-[14px]">What They Said 🤗</p>
+                                        <p class="text-white">Estatein's ability to identify prime retail locations helped us expand our brand presence. They are a trusted partner in our growth.</p>
+                                    </div>
+                            </div>
+                                <!-- End Card-2 -->
+                            </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-16 lg:mb-24">
+                    <p class="text-white font-medium text-lg leading-[150%]">
+                        01 <span class="text-[#999999]">of 10</span>
+                    </p>
+                    <div class="flex gap-2.5">
+                        <button
+                            class="p-3.5 border border-[#262626] w-14 h-14 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="21"
+                                height="18"
+                                viewBox="0 0 21 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M21 9C21 9.62132 20.4963 10.125 19.875 10.125L3.91812 10.125L10.1547 16.0641C10.6026 16.4947 10.6166 17.2069 10.1859 17.6548C9.75529 18.1026 9.04312 18.1166 8.59525 17.6859L0.345253 9.81094C0.124664 9.59883 -4.06779e-07 9.30602 -3.93403e-07 9C-3.80026e-07 8.69398 0.124664 8.40117 0.345253 8.18906L8.59525 0.314064C9.04312 -0.116579 9.75529 -0.102615 10.1859 0.345254C10.6166 0.793122 10.6026 1.5053 10.1547 1.93594L3.91812 7.875L19.875 7.875C20.4963 7.875 21 8.37868 21 9Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="#808080"
+                                />
+                            </svg>
+                        </button>
+                        <button
+                            class="p-3.5 border border-[#262626] w-14 h-14 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="21"
+                                height="18"
+                                viewBox="0 0 21 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M-3.93403e-07 9C-4.20561e-07 8.37868 0.503679 7.875 1.125 7.875L17.0819 7.875L10.8453 1.93593C10.3974 1.50529 10.3834 0.793119 10.8141 0.345249C11.2447 -0.102618 11.9569 -0.116583 12.4047 0.31406L20.6547 8.18906C20.8753 8.40116 21 8.69398 21 9C21 9.30602 20.8753 9.59883 20.6547 9.81093L12.4047 17.6859C11.9569 18.1166 11.2447 18.1026 10.8141 17.6547C10.3834 17.2069 10.3974 16.4947 10.8453 16.0641L17.0819 10.125L1.125 10.125C0.503679 10.125 -3.66244e-07 9.62132 -3.93403e-07 9Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="white"
+                                />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            <!-- End 3 -->
+            <div
+                class="mb-16 lg:mb-24 border boder-[#262626] px-4 md:px-10 xl:px-0 py-10 lg:py-0"
+                style="
+                    background-image: url(&quot;./assets/img/Abstract Design1.png&quot;);
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                "
+            >
+                <div
+                    class="flex flex-col lg:flex-row justify-between gap-6 w-full lg:w-[1596px] m-auto"
+                >
+                    <div class="flex flex-col gap-3.5 w-full lg:w-288.5">
+                        <p
+                            class="text-white font-semibold text-3xl md:text-4xl lg:text-5xl leading-[150%]"
+                        >
+                            Start Your Real Estate Journey Today
+                        </p>
+                        <p
+                            class="text-[#999999] text-base lg:text-lg font-medium leading-[150%]"
+                        >
+                            Your dream property is just a click away. Whether
+                            you're looking for a new home, a strategic
+                            investment, or expert real estate advice, Estatein
+                            is here to assist you every step of the way. Take
+                            the first step towards your real estate goals and
+                            explore our available properties or get in touch
+                            with our team for personalized assistance.
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <a
+                            href="Property.html"
+                            class="bg-[#703BF7] text-white text-lg pt-4.5 pb-4.5 pr-6 pl-6 rounded-[10px] cursor-pointer w-full sm:w-fit shrink-0"
+                        >
+                            Explore Properties
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto mb-16 lg:mb-24 px-4 md:px-10 xl:px-0"
+            >
+                <div class="flex flex-col gap-7 w-full lg:w-134.5">
+                    <img
+                        class="mr-auto"
+                        src="./assets/img/Logo.png"
+                        alt="logo"
+                    />
+
+                    <div
+                        class="pt-4.5 pb-4.5 pr-6 pl-6 border border-[#262626] rounded-xl"
+                    >
+                        <form class="flex items-center gap-2.5" action="#!">
+                            <label for="Email"
+                                ><svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M17 7H18V8C18 8.26522 18.1054 8.51957 18.2929 8.70711C18.4804 8.89464 18.7348 9 19 9C19.2652 9 19.5196 8.89464 19.7071 8.70711C19.8946 8.51957 20 8.26522 20 8V7H21C21.2652 7 21.5196 6.89464 21.7071 6.70711C21.8946 6.51957 22 6.26522 22 6C22 5.73478 21.8946 5.48043 21.7071 5.29289C21.5196 5.10536 21.2652 5 21 5H20V4C20 3.73478 19.8946 3.48043 19.7071 3.29289C19.5196 3.10536 19.2652 3 19 3C18.7348 3 18.4804 3.10536 18.2929 3.29289C18.1054 3.48043 18 3.73478 18 4V5H17C16.7348 5 16.4804 5.10536 16.2929 5.29289C16.1054 5.48043 16 5.73478 16 6C16 6.26522 16.1054 6.51957 16.2929 6.70711C16.4804 6.89464 16.7348 7 17 7ZM21 11C20.7348 11 20.4804 11.1054 20.2929 11.2929C20.1054 11.4804 20 11.7348 20 12V18C20 18.2652 19.8946 18.5196 19.7071 18.7071C19.5196 18.8946 19.2652 19 19 19H5C4.73478 19 4.48043 18.8946 4.29289 18.7071C4.10536 18.5196 4 18.2652 4 18V8.41L9.88 14.3C10.4425 14.8618 11.205 15.1774 12 15.1774C12.795 15.1774 13.5575 14.8618 14.12 14.3L16.59 11.83C16.7783 11.6417 16.8841 11.3863 16.8841 11.12C16.8841 10.8537 16.7783 10.5983 16.59 10.41C16.4017 10.2217 16.1463 10.1159 15.88 10.1159C15.6137 10.1159 15.3583 10.2217 15.17 10.41L12.7 12.88C12.5131 13.0632 12.2618 13.1659 12 13.1659C11.7382 13.1659 11.4869 13.0632 11.3 12.88L5.41 7H13C13.2652 7 13.5196 6.89464 13.7071 6.70711C13.8946 6.51957 14 6.26522 14 6C14 5.73478 13.8946 5.48043 13.7071 5.29289C13.5196 5.10536 13.2652 5 13 5H5C4.20435 5 3.44129 5.31607 2.87868 5.87868C2.31607 6.44129 2 7.20435 2 8V18C2 18.7956 2.31607 19.5587 2.87868 20.1213C3.44129 20.6839 4.20435 21 5 21H19C19.7956 21 20.5587 20.6839 21.1213 20.1213C21.6839 19.5587 22 18.7956 22 18V12C22 11.7348 21.8946 11.4804 21.7071 11.2929C21.5196 11.1054 21.2652 11 21 11Z"
+                                        fill="#999999"
+                                    />
+                                </svg>
+                            </label>
+                            <input
+                                class="outline-0 text-[#999999] flex-1 min-w-0 bg-transparent placeholder:text-[#999999]"
+                                id="Email"
+                                type="email"
+                                placeholder="Enter your Email"
+                                autocomplete="off"
+                                required
+                            />
+                            <button class="cursor-pointer shrink-0">
+                                <svg
+                                    width="30"
+                                    height="30"
+                                    viewBox="0 0 30 30"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M26.7843 3.22287C26.1593 2.58412 25.2343 2.34787 24.3718 2.59787L4.25928 8.40912C3.34928 8.66162 2.70428 9.38287 2.53053 10.2979C2.35303 11.2304 2.97303 12.4154 3.78303 12.9104L10.0718 16.7504C10.7168 17.1454 11.5493 17.0466 12.083 16.5116L19.2843 9.31037C19.6468 8.93412 20.2468 8.93412 20.6093 9.31037C20.9718 9.67162 20.9718 10.2604 20.6093 10.6354L13.3955 17.8366C12.8605 18.3716 12.7605 19.2016 13.1543 19.8479L16.9968 26.1604C17.4468 26.9091 18.2218 27.3354 19.0718 27.3354C19.1718 27.3354 19.2843 27.3354 19.3843 27.3216C20.3593 27.1979 21.1343 26.5341 21.4218 25.5966L27.3843 5.63537C27.6468 4.78537 27.4093 3.86037 26.7843 3.22287Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        opacity="0.4"
+                                        d="M11.8142 23.928C12.1792 24.2942 12.1792 24.888 11.8142 25.2542L10.1067 26.9605C9.92424 27.1442 9.68424 27.2355 9.44424 27.2355C9.20424 27.2355 8.96424 27.1442 8.78174 26.9605C8.41549 26.5942 8.41549 26.0017 8.78174 25.6355L10.488 23.928C10.8542 23.563 11.448 23.563 11.8142 23.928ZM10.8346 19.193C11.1996 19.5592 11.1996 20.153 10.8346 20.5192L9.12712 22.2255C8.94461 22.4092 8.70461 22.5005 8.46461 22.5005C8.22461 22.5005 7.98462 22.4092 7.80212 22.2255C7.43587 21.8592 7.43587 21.2667 7.80212 20.9005L9.50836 19.193C9.87461 18.828 10.4684 18.828 10.8346 19.193ZM6.13312 17.7025C6.49812 18.0687 6.49812 18.6625 6.13312 19.0287L4.42562 20.735C4.24312 20.9187 4.00312 21.01 3.76312 21.01C3.52312 21.01 3.28312 20.9187 3.10062 20.735C2.73437 20.3687 2.73437 19.7762 3.10062 19.41L4.80687 17.7025C5.17312 17.3375 5.76687 17.3375 6.13312 17.7025Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div
+                    class="grid grid-cols-2 md:grid-cols-3 lg:flex lg:justify-between gap-8 flex-1"
+                >
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-lg leading-6">Home</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Hero Section</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Features</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Properties</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Testimonials</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >FAQ’s</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">About Us</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Story</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >How It Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Team</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Clients</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Properties
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Portfolio</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Categories</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">Services</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Valuation Mastery</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Strategic Marketing</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Negotiation Wizardry</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Closing Success</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Property Management</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Contact Us
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Contact Form</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Offices</a
+                        >
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-[#1A1A1A] pt-4 pb-4 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div
+                    class="flex flex-col-reverse lg:flex-row items-center justify-between gap-4 w-full lg:w-[1596px] m-auto"
+                >
+                    <div
+                        class="flex flex-col sm:flex-row gap-4 sm:gap-9 items-center justify-center text-center"
+                    >
+                        <p class="text-white text-base lg:text-2xl leading-6">
+                            @2023 Estatein. All Rights Reserved.
+                        </p>
+                        <p class="text-white text-base lg:text-lg leading-6">
+                            Terms & Conditions
+                        </p>
+                    </div>
+                    <div class="flex gap-2.5">
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M15.7442 3.98403H18.0002V0.168036C16.9079 0.0544523 15.8104 -0.00162514 14.7122 3.58369e-05C11.4482 3.58369e-05 9.21622 1.99203 9.21622 5.64003V8.78402H5.53223V13.056H9.21622V24H13.6322V13.056H17.3042L17.8562 8.78402H13.6322V6.06003C13.6322 4.80003 13.9682 3.98403 15.7442 3.98403Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M20.4701 2.00014H3.53006C3.33964 1.9975 3.15056 2.03239 2.97362 2.10282C2.79669 2.17326 2.63536 2.27786 2.49886 2.41065C2.36235 2.54344 2.25334 2.70182 2.17805 2.87675C2.10276 3.05167 2.06267 3.23972 2.06006 3.43014V20.5701C2.06267 20.7606 2.10276 20.9486 2.17805 21.1235C2.25334 21.2985 2.36235 21.4568 2.49886 21.5896C2.63536 21.7224 2.79669 21.827 2.97362 21.8975C3.15056 21.9679 3.33964 22.0028 3.53006 22.0001H20.4701C20.6605 22.0028 20.8496 21.9679 21.0265 21.8975C21.2034 21.827 21.3648 21.7224 21.5013 21.5896C21.6378 21.4568 21.7468 21.2985 21.8221 21.1235C21.8974 20.9486 21.9375 20.7606 21.9401 20.5701V3.43014C21.9375 3.23972 21.8974 3.05167 21.8221 2.87675C21.7468 2.70182 21.6378 2.54344 21.5013 2.41065C21.3648 2.27786 21.2034 2.17326 21.0265 2.10282C20.8496 2.03239 20.6605 1.9975 20.4701 2.00014V2.00014ZM8.09006 18.7401H5.09006V9.74014H8.09006V18.7401ZM6.59006 8.48014C6.17632 8.48014 5.77953 8.31578 5.48697 8.02323C5.19442 7.73067 5.03006 7.33388 5.03006 6.92014C5.03006 6.5064 5.19442 6.10961 5.48697 5.81705C5.77953 5.5245 6.17632 5.36014 6.59006 5.36014C6.80975 5.33522 7.03224 5.35699 7.24293 5.42402C7.45363 5.49105 7.6478 5.60183 7.81272 5.7491C7.97763 5.89637 8.10958 6.07682 8.19993 6.27862C8.29028 6.48043 8.33698 6.69904 8.33698 6.92014C8.33698 7.14124 8.29028 7.35985 8.19993 7.56166C8.10958 7.76346 7.97763 7.94391 7.81272 8.09118C7.6478 8.23845 7.45363 8.34923 7.24293 8.41626C7.03224 8.48329 6.80975 8.50505 6.59006 8.48014V8.48014ZM18.9101 18.7401H15.9101V13.9101C15.9101 12.7001 15.4801 11.9101 14.3901 11.9101C14.0527 11.9126 13.7242 12.0184 13.4489 12.2133C13.1735 12.4082 12.9645 12.6828 12.8501 13.0001C12.7718 13.2352 12.7379 13.4827 12.7501 13.7301V18.7301H9.75006C9.75006 18.7301 9.75006 10.5501 9.75006 9.73014H12.7501V11.0001C13.0226 10.5272 13.419 10.1377 13.8965 9.87334C14.374 9.60902 14.9146 9.47999 15.4601 9.50014C17.4601 9.50014 18.9101 10.7901 18.9101 13.5601V18.7401Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M22 5.80021C21.2483 6.1263 20.4534 6.34187 19.64 6.44021C20.4982 5.92753 21.1413 5.12099 21.45 4.17021C20.6436 4.65027 19.7608 4.98851 18.84 5.17021C18.2245 4.50278 17.405 4.05851 16.5098 3.90706C15.6147 3.75562 14.6945 3.90557 13.8938 4.3334C13.093 4.76123 12.4569 5.44274 12.0852 6.27105C11.7135 7.09935 11.6273 8.0276 11.84 8.91021C10.2094 8.82774 8.61444 8.40316 7.15865 7.66407C5.70287 6.92498 4.41885 5.8879 3.39 4.62021C3.02914 5.25038 2.83952 5.96403 2.84 6.69021C2.83872 7.36459 3.00422 8.02883 3.32176 8.62377C3.63929 9.21872 4.09902 9.72592 4.66 10.1002C4.00798 10.0825 3.36989 9.90751 2.8 9.59021V9.64021C2.80489 10.5851 3.13599 11.4993 3.73731 12.2282C4.33864 12.957 5.17326 13.4559 6.1 13.6402C5.74326 13.7488 5.37287 13.806 5 13.8102C4.74189 13.8072 4.48442 13.7838 4.23 13.7402C4.49391 14.553 5.00462 15.2634 5.69107 15.7724C6.37753 16.2814 7.20558 16.5638 8.06 16.5802C6.6172 17.7155 4.83588 18.3351 3 18.3402C2.66574 18.3413 2.33174 18.3213 2 18.2802C3.87443 19.4905 6.05881 20.1329 8.29 20.1302C9.82969 20.1462 11.3571 19.8552 12.7831 19.2743C14.2091 18.6934 15.505 17.8341 16.5952 16.7467C17.6854 15.6593 18.548 14.3656 19.1326 12.9411C19.7172 11.5166 20.012 9.98994 20 8.45021C20 8.28021 20 8.10021 20 7.92021C20.7847 7.33502 21.4615 6.61763 22 5.80021V5.80021Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M23 9.70998C23.0495 8.27864 22.7365 6.858 22.09 5.57998C21.6514 5.05558 21.0427 4.70169 20.37 4.57998C17.5875 4.32751 14.7936 4.22403 12 4.26998C9.21667 4.22194 6.43274 4.32208 3.66003 4.56998C3.11185 4.6697 2.60454 4.92683 2.20003 5.30998C1.30003 6.13998 1.20003 7.55998 1.10003 8.75998C0.954939 10.9175 0.954939 13.0824 1.10003 15.24C1.12896 15.9154 1.22952 16.5858 1.40003 17.24C1.5206 17.745 1.76455 18.2123 2.11003 18.6C2.51729 19.0034 3.03641 19.2752 3.60003 19.38C5.75594 19.6461 7.92824 19.7564 10.1 19.71C13.6 19.76 16.67 19.71 20.3 19.43C20.8775 19.3316 21.4112 19.0595 21.83 18.65C22.11 18.3699 22.3191 18.0271 22.44 17.65C22.7977 16.5526 22.9733 15.4041 22.96 14.25C23 13.69 23 10.31 23 9.70998ZM9.74003 14.85V8.65998L15.66 11.77C14 12.69 11.81 13.73 9.74003 14.85Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

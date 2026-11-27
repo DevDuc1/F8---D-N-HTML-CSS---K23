@@ -1,0 +1,1495 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./src/output.css" />
+        <title>Contact Page</title>
+    </head>
+    <body class="bg-[#141414] font-urbanist overflow-x-hidden">
+        <header class="flex flex-col bg-[#1A1A1A]">
+            <div
+                style="
+                    background-image: url(&quot;./assets/img/Group.png&quot;);
+                "
+                class="relative flex items-center justify-center lg:grid lg:grid-cols-3 gap-2.5 pt-3.5 pb-3.5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40 border-b border-b-[#262626] has-checked:hidden"
+            >
+                <input id="closeCheck" type="checkbox" class="opacity-0" />
+                <div
+                    class="text-white justify-center items-center flex flex-wrap text-sm md:text-base text-center lg:col-start-2 pr-6 lg:pr-0"
+                >
+                    <p class="inline mr-1">
+                        ✨Discover Your Dream Property with Estatein
+                    </p>
+                    <a class="underline cursor-pointer" href="#!">Learn More</a>
+                </div>
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-3 md:right-8"
+                >
+                    <label
+                        for="closeCheck"
+                        class="cursor-pointer h-6 w-6 rounded-[50%] bg-[#303030] flex items-center justify-center"
+                    >
+                        <svg
+                            width="10"
+                            height="10"
+                            viewBox="0 0 10 10"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M0.5 9.5L9.5 0.500001M0.5 0.5L9.5 9.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="white"
+                            />
+                        </svg>
+                    </label>
+                </div>
+            </div>
+            <div
+                class="flex items-center justify-between lg:grid lg:grid-cols-3 lg:justify-center lg:items-center pt-5 pb-5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div class="flex">
+                    <a href="index.html"
+                        ><img
+                            class="md:w-[113.33px] lg:w-40"
+                            src="./assets/img/Logo.png"
+                            alt="Logo"
+                        />
+                    </a>
+                </div>
+                <nav class="hidden lg:block md:block">
+                    <ul
+                        class="flex gap-7 text-white justify-center lg:text-[18px] md:text-[12px] items-center"
+                    >
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="About.html">About Us</a>
+                        </li>
+                        <li>
+                            <a href="Property.html">Properties</a>
+                        </li>
+                        <li>
+                            <a href="Services.html">Services</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="md:hidden flex justify-end cursor-pointer">
+                    <svg
+                        width="28"
+                        height="28"
+                        viewBox="0 0 28 28"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <path
+                            d="M3.5 7.875C3.5 7.39175 3.89175 7 4.375 7H23.625C24.1082 7 24.5 7.39175 24.5 7.875C24.5 8.35825 24.1082 8.75 23.625 8.75H4.375C3.89175 8.75 3.5 8.35825 3.5 7.875ZM3.5 14C3.5 13.5168 3.89175 13.125 4.375 13.125H23.625C24.1082 13.125 24.5 13.5168 24.5 14C24.5 14.4832 24.1082 14.875 23.625 14.875H4.375C3.89175 14.875 3.5 14.4832 3.5 14ZM13.125 20.125C13.125 19.6418 13.5168 19.25 14 19.25H23.625C24.1082 19.25 24.5 19.6418 24.5 20.125C24.5 20.6082 24.1082 21 23.625 21H14C13.5168 21 13.125 20.6082 13.125 20.125Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="white"
+                        />
+                    </svg>
+                </div>
+                <div class="hidden md:flex md:justify-end">
+                    <a
+                        href="Contact.html"
+                        class="lg:pt-3.5 lg:pb-3.5 lg:pr-5 lg:pl-5 lg:text-white lg:bg-[#703BF7] lg:border lg:border-[#262626] lg:rounded-lg lg:justify-end lg:cursor-pointer md:pt-3.5 md:pb-3.5 md:pr-5 md:pl-5 md:text-white md:bg-[#703BF7] md:border md:border-[#262626] md:rounded-lg md:justify-end md:cursor-pointer"
+                    >
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div
+                class="md:relative gap-10 pt-12 pb-12 pr-4 pl-4 md:pt-25 md:pb-32.5 md:pr-50 md:pl-20 mb-11 lg:pt-37.5 lg:pb-40 lg:pr-100 lg:pl-40 bg-linear-to-r from-[#26262652] to-[#26262652]"
+            >
+                <div
+                    class="text-white flex flex-col gap-6 flex-1 justify-center pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-0"
+                >
+                    <p
+                        class="relative text-3xl md:text-5xl lg:text-6xl leading-[120%] font-urbanist font-semibold"
+                    >
+                        Get in Touch with Estatein
+                    </p>
+                    <p
+                        class="font-urbanist text-base text-[#999999] lg:text-lg font-medium leading-[150%]"
+                    >
+                        Welcome to Estatein's Contact Us page. We're here to
+                        assist you with any inquiries, requests, or feedback you
+                        may have. Whether you're looking to buy or sell a
+                        property, explore investment opportunities, or simply
+                        want to connect, we're just a message away. Reach out to
+                        us, and let's start a conversation.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="p-4 lg:p-5 grid grid-cols-2 lg:flex border border-[#262626] gap-5 mb-16 lg:mb-24"
+            >
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-xl"
+                >
+                    <i
+                        ><svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_52279)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_52279)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_52279)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_52279)"
+                            />
+                            <path
+                                d="M26.125 36.2812V48.4375C26.125 50.7847 28.0278 52.6875 30.375 52.6875H51.625C53.9722 52.6875 55.875 50.7847 55.875 48.4375V36.2812L43.2274 44.0644C41.8614 44.905 40.1386 44.905 38.7726 44.0644L26.125 36.2812Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M55.875 33.7861V33.5625C55.875 31.2153 53.9722 29.3125 51.625 29.3125H30.375C28.0278 29.3125 26.125 31.2153 26.125 33.5625V33.7861L39.8863 42.2546C40.5693 42.6749 41.4307 42.6749 42.1137 42.2546L55.875 33.7861Z"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_52279"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_52279"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_52279"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_52279"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">info@estatein.com</p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_52287)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_52287)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_52287)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_52287)"
+                            />
+                            <path
+                                d="M26.125 30.375C26.125 28.0278 28.0278 26.125 30.375 26.125H32.3181C33.537 26.125 34.5995 26.9545 34.8951 28.137L36.4616 34.4032C36.7208 35.44 36.3334 36.5312 35.4784 37.1724L33.6458 38.5469C33.4555 38.6896 33.4141 38.8986 33.4676 39.0446C35.0762 43.4359 38.5641 46.9238 42.9554 48.5324C43.1014 48.5859 43.3104 48.5445 43.4531 48.3542L44.8276 46.5216C45.4688 45.6666 46.56 45.2792 47.5968 45.5384L53.863 47.1049C55.0455 47.4005 55.875 48.463 55.875 49.6819V51.625C55.875 53.9722 53.9722 55.875 51.625 55.875H48.4375C36.1146 55.875 26.125 45.8854 26.125 33.5625V30.375Z"
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_52287"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_52287"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_52287"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_52287"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">+1 (123) 456-7890</p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_52295)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_52295)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_52295)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_52295)"
+                            />
+                            <path
+                                d="M40.348 55.664C40.3908 55.6888 40.4244 55.7079 40.4482 55.7213L40.4878 55.7434C40.8035 55.9167 41.1952 55.9154 41.5112 55.7439L41.5518 55.7213C41.5756 55.7079 41.6092 55.6888 41.652 55.664C41.7376 55.6144 41.8599 55.5421 42.0136 55.4474C42.321 55.2582 42.7549 54.9791 43.2732 54.6129C44.308 53.8819 45.6888 52.7972 47.0726 51.3804C49.8268 48.5605 52.6875 44.3237 52.6875 38.875C52.6875 32.4202 47.4548 27.1875 41 27.1875C34.5452 27.1875 29.3125 32.4202 29.3125 38.875C29.3125 44.3237 32.1732 48.5605 34.9274 51.3804C36.3112 52.7972 37.692 53.8819 38.7268 54.6129C39.2451 54.9791 39.679 55.2582 39.9864 55.4474C40.1401 55.5421 40.2624 55.6144 40.348 55.664ZM41 43.125C43.3472 43.125 45.25 41.2222 45.25 38.875C45.25 36.5278 43.3472 34.625 41 34.625C38.6528 34.625 36.75 36.5278 36.75 38.875C36.75 41.2222 38.6528 43.125 41 43.125Z"
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_52295"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_52295"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_52295"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_52295"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">Main Headquarters</p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_48156)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_48156)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_48156)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_48156)"
+                            />
+                            <path
+                                d="M41 27.1875C41.5868 27.1875 42.0625 27.6632 42.0625 28.25V31.4375C42.0625 32.0243 41.5868 32.5 41 32.5C40.4132 32.5 39.9375 32.0243 39.9375 31.4375V28.25C39.9375 27.6632 40.4132 27.1875 41 27.1875Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M34.625 41C34.625 37.4792 37.4792 34.625 41 34.625C44.5208 34.625 47.375 37.4792 47.375 41C47.375 44.5208 44.5208 47.375 41 47.375C37.4792 47.375 34.625 44.5208 34.625 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M50.767 32.7356C51.1819 32.3207 51.1819 31.648 50.767 31.233C50.3521 30.8181 49.6793 30.8181 49.2644 31.233L47.0105 33.4869C46.5955 33.9019 46.5955 34.5746 47.0105 34.9895C47.4254 35.4045 48.0982 35.4045 48.5131 34.9895L50.767 32.7356Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M54.8125 41C54.8125 41.5868 54.3368 42.0625 53.75 42.0625H50.5625C49.9757 42.0625 49.5 41.5868 49.5 41C49.5 40.4132 49.9757 39.9375 50.5625 39.9375H53.75C54.3368 39.9375 54.8125 40.4132 54.8125 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M49.2642 50.7669C49.6792 51.1818 50.3519 51.1818 50.7668 50.7669C51.1818 50.3519 51.1818 49.6792 50.7668 49.2643L48.5129 47.0104C48.098 46.5954 47.4253 46.5954 47.0103 47.0104C46.5954 47.4253 46.5954 48.098 47.0103 48.513L49.2642 50.7669Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M41 49.5C41.5868 49.5 42.0625 49.9757 42.0625 50.5625V53.75C42.0625 54.3368 41.5868 54.8125 41 54.8125C40.4132 54.8125 39.9375 54.3368 39.9375 53.75V50.5625C39.9375 49.9757 40.4132 49.5 41 49.5Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M34.9898 48.513C35.4047 48.098 35.4047 47.4253 34.9898 47.0104C34.5749 46.5954 33.9021 46.5954 33.4872 47.0104L31.2333 49.2643C30.8184 49.6792 30.8184 50.3519 31.2333 50.7669C31.6482 51.1818 32.321 51.1818 32.7359 50.7669L34.9898 48.513Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M32.5 41C32.5 41.5868 32.0243 42.0625 31.4375 42.0625H28.25C27.6632 42.0625 27.1875 41.5868 27.1875 41C27.1875 40.4132 27.6632 39.9375 28.25 39.9375H31.4375C32.0243 39.9375 32.5 40.4132 32.5 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M33.487 34.9895C33.902 35.4045 34.5747 35.4045 34.9896 34.9895C35.4046 34.5746 35.4046 33.9019 34.9896 33.4869L32.7357 31.233C32.3208 30.8181 31.6481 30.8181 31.2331 31.233C30.8182 31.648 30.8182 32.3207 31.2331 32.7356L33.487 34.9895Z"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_48156"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_48156"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_48156"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_48156"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <div
+                        class="text-white items-center flex flex-row gap-5 flex-wrap"
+                    >
+                        <p>Instagram</p>
+                        <p>LinkedIn</p>
+                        <p>Facebook</p>
+                    </div>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0"
+            >
+                <div class="relative flex flex-col gap-10 md:gap-20 mb-24">
+                    <div class="flex flex-col gap-6">
+                        <p
+                            class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                        >
+                            Let's Connect
+                        </p>
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            We're excited to connect with you and learn more
+                            about your real estate goals. Use the form below to
+                            get in touch with Estatein. Whether you're a
+                            prospective client, partner, or simply curious about
+                            our services, we're here to answer your questions
+                            and provide the assistance you need.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+
+                    <form
+                        action="#!"
+                        class="p-5 flex flex-col gap-7 border border-[#262626] rounded-xl lg:grid lg:grid-cols-3 md:grid md:grid-cols-2"
+                    >
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="f-name"
+                                class="text-white font-semibold text-[16px] block"
+                                >First Name</label
+                            >
+                            <input
+                                type="text"
+                                id="f-name"
+                                class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                placeholder="Enter First Name"
+                                required
+                            />
+                        </div>
+                        <!-- End Input-1 -->
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="l-name"
+                                class="text-white font-semibold text-[16px] block"
+                                >Last Name</label
+                            >
+                            <input
+                                type="text"
+                                id="l-name"
+                                class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                placeholder="Enter Last Name"
+                            />
+                        </div>
+                        <!-- End Input-2 -->
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="email"
+                                class="text-white font-semibold text-[16px] block"
+                                >Email</label
+                            >
+                            <input
+                                type="email"
+                                id="email"
+                                class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                placeholder="Enter Your Email"
+                                required
+                            />
+                        </div>
+                        <!-- End Input-3 -->
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="phone"
+                                class="text-white font-semibold text-[16px] block"
+                                >Phone</label
+                            >
+                            <input
+                                type="text"
+                                id="phone"
+                                class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                placeholder="Enter Your Phone"
+                                required
+                            />
+                        </div>
+                        <!-- End Input-4 -->
+
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="Bedrooms"
+                                class="text-white font-semibold text-[16px] block"
+                                >No. of Bedrooms</label
+                            >
+                            <div
+                                class="flex justify-between placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                            >
+                                <select
+                                    class="appearance-none outline-0 text-[#666666] flex-1"
+                                    id="Bedrooms"
+                                    required
+                                >
+                                    <option
+                                        class="text-black"
+                                        value=""
+                                        disabled
+                                        selected
+                                    >
+                                        Select no. of Bedrooms
+                                    </option>
+                                    <option class="text-black" value="Answer1">
+                                        Answer 1
+                                    </option>
+                                    <option class="text-black" value="Answer2">
+                                        Answer 2
+                                    </option>
+                                </select>
+                                <label
+                                    for="Bedrooms"
+                                    class="p-1 w-7 h-7 rounded-[50%] bg-[#1A1A1A]"
+                                    ><svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 20 20"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M16.25 6.875L10 13.125L3.75 6.875"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                            stroke="white"
+                                        />
+                                    </svg>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- End Input-8 -->
+                        <div class="flex flex-col gap-7">
+                            <label
+                                for="Budget"
+                                class="text-white font-semibold text-[16px] block"
+                                >Budget</label
+                            >
+                            <div
+                                class="flex justify-between placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                            >
+                                <select
+                                    class="appearance-none outline-0 text-[#666666] flex-1"
+                                    id="Budget"
+                                    required
+                                >
+                                    <option
+                                        class="text-black"
+                                        value=""
+                                        disabled
+                                        selected
+                                    >
+                                        Select Budget
+                                    </option>
+                                    <option class="text-black" value="Answer1">
+                                        Answer 1
+                                    </option>
+                                    <option class="text-black" value="Answer2">
+                                        Answer 2
+                                    </option>
+                                </select>
+                                <label
+                                    for="Budget"
+                                    class="p-1 w-7 h-7 rounded-[50%] bg-[#1A1A1A]"
+                                    ><svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 20 20"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M16.25 6.875L10 13.125L3.75 6.875"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                            stroke="white"
+                                        />
+                                    </svg>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- End Input-9 -->
+
+                        <div
+                            class="flex flex-col gap-7 md:col-span-2 lg:col-span-3 md:row-span-2"
+                        >
+                            <label
+                                for="Message"
+                                class="text-white font-semibold text-[16px] block"
+                                >Message</label
+                            >
+                            <textarea
+                                type="text"
+                                id="Message"
+                                class="h-22.5 md:h-30.5 lg:h-42.5 w-full placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                placeholder="Enter your Message here.."
+                                required
+                            ></textarea>
+                        </div>
+                        <!-- End Input-11 -->
+                        <div
+                            class="flex flex-col gap-5 md:flex md:flex-row md:justify-between md:col-span-2 lg:col-span-3 items-center"
+                        >
+                            <div class="flex gap-1.5">
+                                <input type="checkbox" required />
+                                <label class="text-[#999999] text-[14px]"
+                                    >I agree with Terms of Use and Privacy
+                                    Policy</label
+                                >
+                            </div>
+                            <button
+                                class="md:w-auto w-full pt-3.5 pb-3.5 pr-8.5 pl-8.5 bg-[#703BF7] rounded-md cursor-pointer text-white"
+                            >
+                                Send Your Message
+                            </button>
+                        </div>
+                        <!-- End Input-11 -->
+                    </form>
+                </div>
+                <!-- End 1 -->
+                <div class="relative flex flex-col gap-5 mb-24">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Discover Our Office Locations
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            Estatein is here to serve you across multiple
+                            locations. Whether you're looking to meet our team.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="flex gap-2.5 p-2.5 rounded-lg bg-[#1A1A1A] text-white md:w-129"
+                    >
+                        <button
+                            class="bg-[#141414] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg flex-1 cursor-pointer"
+                        >
+                            All
+                        </button>
+                        <button
+                            class="pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg flex-1 cursor-pointer"
+                        >
+                            Regional
+                        </button>
+                        <button
+                            class="pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg flex-1 cursor-pointer"
+                        >
+                            International
+                        </button>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-5">
+                        <div
+                            class="flex flex-col gap-6 p-6 border border-[#262626] bg-[#141414] rounded-lg text-white"
+                        >
+                            <p>Main Headquarters</p>
+                            <p>123 Estatein Plaza, City Center, Metropolis</p>
+                            <p class="text-[#999999]">
+                                Our main headquarters serve as the heart of
+                                Estatein. Located in the bustling city center,
+                                this is where our core team of experts operates,
+                                driving the excellence and innovation that
+                                define us.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M1.25 7.22425V14.375C1.25 15.7557 2.36929 16.875 3.75 16.875H16.25C17.6307 16.875 18.75 15.7557 18.75 14.375V7.22425L11.3102 11.8026C10.5067 12.297 9.49327 12.297 8.68976 11.8026L1.25 7.22425Z"
+                                                fill="white"
+                                            />
+                                            <path
+                                                d="M18.75 5.75652V5.625C18.75 4.24429 17.6307 3.125 16.25 3.125H3.75C2.36929 3.125 1.25 4.24429 1.25 5.625V5.75652L9.34488 10.738C9.74664 10.9852 10.2534 10.9852 10.6551 10.738L18.75 5.75652Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>info@estatein.com</p>
+                                </div>
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M1.25 3.75C1.25 2.36929 2.36929 1.25 3.75 1.25H4.89302C5.61 1.25 6.23498 1.73796 6.40887 2.43354L7.33037 6.11952C7.48284 6.72942 7.25495 7.37129 6.75202 7.74849L5.674 8.557C5.56206 8.64096 5.53772 8.7639 5.56917 8.84974C6.51542 11.4329 8.5671 13.4846 11.1503 14.4308C11.2361 14.4623 11.359 14.4379 11.443 14.326L12.2515 13.248C12.6287 12.7451 13.2706 12.5172 13.8805 12.6696L17.5665 13.5911C18.262 13.765 18.75 14.39 18.75 15.107V16.25C18.75 17.6307 17.6307 18.75 16.25 18.75H14.375C7.12626 18.75 1.25 12.8737 1.25 5.625V3.75Z"
+                                                fill-rule="evenodd"
+                                                clip-rule="evenodd"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>+1 (123) 456-7890</p>
+                                </div>
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M9.61646 18.6259C9.64163 18.6405 9.66141 18.6517 9.67542 18.6596L9.69869 18.6726C9.88441 18.7745 10.1148 18.7738 10.3007 18.6729L10.3246 18.6596C10.3386 18.6517 10.3584 18.6405 10.3835 18.6259C10.4339 18.5967 10.5058 18.5542 10.5963 18.4985C10.7771 18.3872 11.0323 18.223 11.3372 18.0076C11.9459 17.5776 12.7581 16.9395 13.5721 16.1061C15.1922 14.4474 16.875 11.9551 16.875 8.75C16.875 4.95304 13.797 1.875 10 1.875C6.20304 1.875 3.125 4.95304 3.125 8.75C3.125 11.9551 4.80777 14.4474 6.42788 16.1061C7.24188 16.9395 8.05409 17.5776 8.66282 18.0076C8.96771 18.223 9.22295 18.3872 9.40375 18.4985C9.49419 18.5542 9.56612 18.5967 9.61646 18.6259ZM10 11.25C11.3807 11.25 12.5 10.1307 12.5 8.75C12.5 7.36929 11.3807 6.25 10 6.25C8.61929 6.25 7.5 7.36929 7.5 8.75C7.5 10.1307 8.61929 11.25 10 11.25Z"
+                                                fill-rule="evenodd"
+                                                clip-rule="evenodd"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>Metropolis</p>
+                                </div>
+                            </div>
+                            <button
+                                class="bg-[#703BF7] text-white pt-3.5 pb-3.5 pr-5 pl-5 rounded-lg"
+                            >
+                                Get Direction
+                            </button>
+                        </div>
+
+                        <div
+                            class="flex flex-col gap-6 p-6 border border-[#262626] bg-[#141414] rounded-lg text-white"
+                        >
+                            <p>Regional Offices</p>
+                            <p>
+                                456 Urban Avenue, Downtown District, Metropolis
+                            </p>
+                            <p class="text-[#999999]">
+                                Estatein's presence extends to multiple regions,
+                                each with its own dynamic real estate landscape.
+                                Discover our regional offices, staffed by local
+                                experts who understand the nuances of their
+                                respective markets.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M1.25 7.22425V14.375C1.25 15.7557 2.36929 16.875 3.75 16.875H16.25C17.6307 16.875 18.75 15.7557 18.75 14.375V7.22425L11.3102 11.8026C10.5067 12.297 9.49327 12.297 8.68976 11.8026L1.25 7.22425Z"
+                                                fill="white"
+                                            />
+                                            <path
+                                                d="M18.75 5.75652V5.625C18.75 4.24429 17.6307 3.125 16.25 3.125H3.75C2.36929 3.125 1.25 4.24429 1.25 5.625V5.75652L9.34488 10.738C9.74664 10.9852 10.2534 10.9852 10.6551 10.738L18.75 5.75652Z"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>info@estatein.com</p>
+                                </div>
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M1.25 3.75C1.25 2.36929 2.36929 1.25 3.75 1.25H4.89302C5.61 1.25 6.23498 1.73796 6.40887 2.43354L7.33037 6.11952C7.48284 6.72942 7.25495 7.37129 6.75202 7.74849L5.674 8.557C5.56206 8.64096 5.53772 8.7639 5.56917 8.84974C6.51542 11.4329 8.5671 13.4846 11.1503 14.4308C11.2361 14.4623 11.359 14.4379 11.443 14.326L12.2515 13.248C12.6287 12.7451 13.2706 12.5172 13.8805 12.6696L17.5665 13.5911C18.262 13.765 18.75 14.39 18.75 15.107V16.25C18.75 17.6307 17.6307 18.75 16.25 18.75H14.375C7.12626 18.75 1.25 12.8737 1.25 5.625V3.75Z"
+                                                fill-rule="evenodd"
+                                                clip-rule="evenodd"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>+1 (123) 456-7890</p>
+                                </div>
+                                <div
+                                    class="flex gap-1 pt-2.5 pb-2.5 pr-4 pl-4 bg-[#1A1A1A] border border-[#262626] rounded-3xl"
+                                >
+                                    <i
+                                        ><svg
+                                            width="20"
+                                            height="20"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M9.61646 18.6259C9.64163 18.6405 9.66141 18.6517 9.67542 18.6596L9.69869 18.6726C9.88441 18.7745 10.1148 18.7738 10.3007 18.6729L10.3246 18.6596C10.3386 18.6517 10.3584 18.6405 10.3835 18.6259C10.4339 18.5967 10.5058 18.5542 10.5963 18.4985C10.7771 18.3872 11.0323 18.223 11.3372 18.0076C11.9459 17.5776 12.7581 16.9395 13.5721 16.1061C15.1922 14.4474 16.875 11.9551 16.875 8.75C16.875 4.95304 13.797 1.875 10 1.875C6.20304 1.875 3.125 4.95304 3.125 8.75C3.125 11.9551 4.80777 14.4474 6.42788 16.1061C7.24188 16.9395 8.05409 17.5776 8.66282 18.0076C8.96771 18.223 9.22295 18.3872 9.40375 18.4985C9.49419 18.5542 9.56612 18.5967 9.61646 18.6259ZM10 11.25C11.3807 11.25 12.5 10.1307 12.5 8.75C12.5 7.36929 11.3807 6.25 10 6.25C8.61929 6.25 7.5 7.36929 7.5 8.75C7.5 10.1307 8.61929 11.25 10 11.25Z"
+                                                fill-rule="evenodd"
+                                                clip-rule="evenodd"
+                                                fill="white"
+                                            />
+                                        </svg>
+                                    </i>
+                                    <p>Metropolis</p>
+                                </div>
+                            </div>
+                            <button
+                                class="bg-[#703BF7] text-white pt-3.5 pb-3.5 pr-5 pl-5 rounded-lg"
+                            >
+                                Get Direction
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- End 2 -->
+                <div
+                    class="p-6 gap-2.5 border border-[#262626] bg-[#1A1A1A] grid grid-cols-4 rounded-xl text-white mb-24"
+                >
+                    <img
+                        class="col-span-2"
+                        src="./assets/img/Image18.png"
+                        alt="Image18"
+                    />
+                    <img
+                        class="col-span-2"
+                        src="./assets/img/Image19.png"
+                        alt="Image19"
+                    />
+                    <img
+                        class="col-span-2"
+                        src="./assets/img/Image20.png"
+                        alt="Image20"
+                    />
+                    <img
+                        class="h-full object-cover object-center"
+                        src="./assets/img/Image21.png"
+                        alt="Image21"
+                    />
+                    <img
+                        class="h-full object-cover object-center"
+                        src="./assets/img/Image22.png"
+                        alt="Image22"
+                    />
+                    <div class="col-span-4 grid grid-cols-4 mt-12">
+                        <div
+                            class="relative flex flex-col gap-6 md:col-span-2 col-span-4"
+                        >
+                            <p
+                                class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                            >
+                                Let's Connect
+                            </p>
+                            <p
+                                class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                            >
+                                We're excited to connect with you and learn more
+                                about your real estate goals. Use the form below
+                                to get in touch with Estatein. Whether you're a
+                                prospective client, partner, or simply curious
+                                about our services, we're here to answer your
+                                questions and provide the assistance you need.
+                            </p>
+
+                            <span class="absolute top-[-28px] left-[-28px]"
+                                ><img
+                                    src="./assets/img/Abstract Design.png"
+                                    alt="design"
+                            /></span>
+                        </div>
+                        <img
+                            class="md:col-span-2 col-span-4 mt-12 md:mt-auto h-full object-center object-cover"
+                            src="./assets/img/Image23.png"
+                            alt="Image23"
+                        />
+                    </div>
+                </div>
+                <!-- End 3 -->
+            </div>
+            <!-- End 3 -->
+            <div
+                class="mb-16 lg:mb-24 border boder-[#262626] px-4 md:px-10 xl:px-0 py-10 lg:py-0"
+                style="
+                    background-image: url(&quot;./assets/img/Abstract Design1.png&quot;);
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                "
+            >
+                <div
+                    class="flex flex-col lg:flex-row justify-between gap-6 w-full lg:w-[1596px] m-auto"
+                >
+                    <div class="flex flex-col gap-3.5 w-full lg:w-288.5">
+                        <p
+                            class="text-white font-semibold text-3xl md:text-4xl lg:text-5xl leading-[150%]"
+                        >
+                            Start Your Real Estate Journey Today
+                        </p>
+                        <p
+                            class="text-[#999999] text-base lg:text-lg font-medium leading-[150%]"
+                        >
+                            Your dream property is just a click away. Whether
+                            you're looking for a new home, a strategic
+                            investment, or expert real estate advice, Estatein
+                            is here to assist you every step of the way. Take
+                            the first step towards your real estate goals and
+                            explore our available properties or get in touch
+                            with our team for personalized assistance.
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <a
+                            href="Property.html"
+                            class="bg-[#703BF7] text-white text-lg pt-4.5 pb-4.5 pr-6 pl-6 rounded-[10px] cursor-pointer w-full sm:w-fit shrink-0"
+                        >
+                            Explore Properties
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto mb-16 lg:mb-24 px-4 md:px-10 xl:px-0"
+            >
+                <div class="flex flex-col gap-7 w-full lg:w-134.5">
+                    <img
+                        class="mr-auto"
+                        src="./assets/img/Logo.png"
+                        alt="logo"
+                    />
+
+                    <div
+                        class="pt-4.5 pb-4.5 pr-6 pl-6 border border-[#262626] rounded-xl"
+                    >
+                        <form class="flex items-center gap-2.5" action="#!">
+                            <label for="Email"
+                                ><svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M17 7H18V8C18 8.26522 18.1054 8.51957 18.2929 8.70711C18.4804 8.89464 18.7348 9 19 9C19.2652 9 19.5196 8.89464 19.7071 8.70711C19.8946 8.51957 20 8.26522 20 8V7H21C21.2652 7 21.5196 6.89464 21.7071 6.70711C21.8946 6.51957 22 6.26522 22 6C22 5.73478 21.8946 5.48043 21.7071 5.29289C21.5196 5.10536 21.2652 5 21 5H20V4C20 3.73478 19.8946 3.48043 19.7071 3.29289C19.5196 3.10536 19.2652 3 19 3C18.7348 3 18.4804 3.10536 18.2929 3.29289C18.1054 3.48043 18 3.73478 18 4V5H17C16.7348 5 16.4804 5.10536 16.2929 5.29289C16.1054 5.48043 16 5.73478 16 6C16 6.26522 16.1054 6.51957 16.2929 6.70711C16.4804 6.89464 16.7348 7 17 7ZM21 11C20.7348 11 20.4804 11.1054 20.2929 11.2929C20.1054 11.4804 20 11.7348 20 12V18C20 18.2652 19.8946 18.5196 19.7071 18.7071C19.5196 18.8946 19.2652 19 19 19H5C4.73478 19 4.48043 18.8946 4.29289 18.7071C4.10536 18.5196 4 18.2652 4 18V8.41L9.88 14.3C10.4425 14.8618 11.205 15.1774 12 15.1774C12.795 15.1774 13.5575 14.8618 14.12 14.3L16.59 11.83C16.7783 11.6417 16.8841 11.3863 16.8841 11.12C16.8841 10.8537 16.7783 10.5983 16.59 10.41C16.4017 10.2217 16.1463 10.1159 15.88 10.1159C15.6137 10.1159 15.3583 10.2217 15.17 10.41L12.7 12.88C12.5131 13.0632 12.2618 13.1659 12 13.1659C11.7382 13.1659 11.4869 13.0632 11.3 12.88L5.41 7H13C13.2652 7 13.5196 6.89464 13.7071 6.70711C13.8946 6.51957 14 6.26522 14 6C14 5.73478 13.8946 5.48043 13.7071 5.29289C13.5196 5.10536 13.2652 5 13 5H5C4.20435 5 3.44129 5.31607 2.87868 5.87868C2.31607 6.44129 2 7.20435 2 8V18C2 18.7956 2.31607 19.5587 2.87868 20.1213C3.44129 20.6839 4.20435 21 5 21H19C19.7956 21 20.5587 20.6839 21.1213 20.1213C21.6839 19.5587 22 18.7956 22 18V12C22 11.7348 21.8946 11.4804 21.7071 11.2929C21.5196 11.1054 21.2652 11 21 11Z"
+                                        fill="#999999"
+                                    />
+                                </svg>
+                            </label>
+                            <input
+                                class="outline-0 text-[#999999] flex-1 min-w-0 bg-transparent placeholder:text-[#999999]"
+                                id="Email"
+                                type="email"
+                                placeholder="Enter your Email"
+                                autocomplete="off"
+                                required
+                            />
+                            <button class="cursor-pointer shrink-0">
+                                <svg
+                                    width="30"
+                                    height="30"
+                                    viewBox="0 0 30 30"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M26.7843 3.22287C26.1593 2.58412 25.2343 2.34787 24.3718 2.59787L4.25928 8.40912C3.34928 8.66162 2.70428 9.38287 2.53053 10.2979C2.35303 11.2304 2.97303 12.4154 3.78303 12.9104L10.0718 16.7504C10.7168 17.1454 11.5493 17.0466 12.083 16.5116L19.2843 9.31037C19.6468 8.93412 20.2468 8.93412 20.6093 9.31037C20.9718 9.67162 20.9718 10.2604 20.6093 10.6354L13.3955 17.8366C12.8605 18.3716 12.7605 19.2016 13.1543 19.8479L16.9968 26.1604C17.4468 26.9091 18.2218 27.3354 19.0718 27.3354C19.1718 27.3354 19.2843 27.3354 19.3843 27.3216C20.3593 27.1979 21.1343 26.5341 21.4218 25.5966L27.3843 5.63537C27.6468 4.78537 27.4093 3.86037 26.7843 3.22287Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        opacity="0.4"
+                                        d="M11.8142 23.928C12.1792 24.2942 12.1792 24.888 11.8142 25.2542L10.1067 26.9605C9.92424 27.1442 9.68424 27.2355 9.44424 27.2355C9.20424 27.2355 8.96424 27.1442 8.78174 26.9605C8.41549 26.5942 8.41549 26.0017 8.78174 25.6355L10.488 23.928C10.8542 23.563 11.448 23.563 11.8142 23.928ZM10.8346 19.193C11.1996 19.5592 11.1996 20.153 10.8346 20.5192L9.12712 22.2255C8.94461 22.4092 8.70461 22.5005 8.46461 22.5005C8.22461 22.5005 7.98462 22.4092 7.80212 22.2255C7.43587 21.8592 7.43587 21.2667 7.80212 20.9005L9.50836 19.193C9.87461 18.828 10.4684 18.828 10.8346 19.193ZM6.13312 17.7025C6.49812 18.0687 6.49812 18.6625 6.13312 19.0287L4.42562 20.735C4.24312 20.9187 4.00312 21.01 3.76312 21.01C3.52312 21.01 3.28312 20.9187 3.10062 20.735C2.73437 20.3687 2.73437 19.7762 3.10062 19.41L4.80687 17.7025C5.17312 17.3375 5.76687 17.3375 6.13312 17.7025Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div
+                    class="grid grid-cols-2 md:grid-cols-3 lg:flex lg:justify-between gap-8 flex-1"
+                >
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-lg leading-6">Home</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Hero Section</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Features</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Properties</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Testimonials</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >FAQ’s</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">About Us</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Story</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >How It Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Team</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Clients</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Properties
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Portfolio</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Categories</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">Services</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Valuation Mastery</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Strategic Marketing</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Negotiation Wizardry</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Closing Success</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Property Management</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Contact Us
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Contact Form</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Offices</a
+                        >
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-[#1A1A1A] pt-4 pb-4 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div
+                    class="flex flex-col-reverse lg:flex-row items-center justify-between gap-4 w-full lg:w-[1596px] m-auto"
+                >
+                    <div
+                        class="flex flex-col sm:flex-row gap-4 sm:gap-9 items-center justify-center text-center"
+                    >
+                        <p class="text-white text-base lg:text-2xl leading-6">
+                            @2023 Estatein. All Rights Reserved.
+                        </p>
+                        <p class="text-white text-base lg:text-lg leading-6">
+                            Terms & Conditions
+                        </p>
+                    </div>
+                    <div class="flex gap-2.5">
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M15.7442 3.98403H18.0002V0.168036C16.9079 0.0544523 15.8104 -0.00162514 14.7122 3.58369e-05C11.4482 3.58369e-05 9.21622 1.99203 9.21622 5.64003V8.78402H5.53223V13.056H9.21622V24H13.6322V13.056H17.3042L17.8562 8.78402H13.6322V6.06003C13.6322 4.80003 13.9682 3.98403 15.7442 3.98403Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M20.4701 2.00014H3.53006C3.33964 1.9975 3.15056 2.03239 2.97362 2.10282C2.79669 2.17326 2.63536 2.27786 2.49886 2.41065C2.36235 2.54344 2.25334 2.70182 2.17805 2.87675C2.10276 3.05167 2.06267 3.23972 2.06006 3.43014V20.5701C2.06267 20.7606 2.10276 20.9486 2.17805 21.1235C2.25334 21.2985 2.36235 21.4568 2.49886 21.5896C2.63536 21.7224 2.79669 21.827 2.97362 21.8975C3.15056 21.9679 3.33964 22.0028 3.53006 22.0001H20.4701C20.6605 22.0028 20.8496 21.9679 21.0265 21.8975C21.2034 21.827 21.3648 21.7224 21.5013 21.5896C21.6378 21.4568 21.7468 21.2985 21.8221 21.1235C21.8974 20.9486 21.9375 20.7606 21.9401 20.5701V3.43014C21.9375 3.23972 21.8974 3.05167 21.8221 2.87675C21.7468 2.70182 21.6378 2.54344 21.5013 2.41065C21.3648 2.27786 21.2034 2.17326 21.0265 2.10282C20.8496 2.03239 20.6605 1.9975 20.4701 2.00014V2.00014ZM8.09006 18.7401H5.09006V9.74014H8.09006V18.7401ZM6.59006 8.48014C6.17632 8.48014 5.77953 8.31578 5.48697 8.02323C5.19442 7.73067 5.03006 7.33388 5.03006 6.92014C5.03006 6.5064 5.19442 6.10961 5.48697 5.81705C5.77953 5.5245 6.17632 5.36014 6.59006 5.36014C6.80975 5.33522 7.03224 5.35699 7.24293 5.42402C7.45363 5.49105 7.6478 5.60183 7.81272 5.7491C7.97763 5.89637 8.10958 6.07682 8.19993 6.27862C8.29028 6.48043 8.33698 6.69904 8.33698 6.92014C8.33698 7.14124 8.29028 7.35985 8.19993 7.56166C8.10958 7.76346 7.97763 7.94391 7.81272 8.09118C7.6478 8.23845 7.45363 8.34923 7.24293 8.41626C7.03224 8.48329 6.80975 8.50505 6.59006 8.48014V8.48014ZM18.9101 18.7401H15.9101V13.9101C15.9101 12.7001 15.4801 11.9101 14.3901 11.9101C14.0527 11.9126 13.7242 12.0184 13.4489 12.2133C13.1735 12.4082 12.9645 12.6828 12.8501 13.0001C12.7718 13.2352 12.7379 13.4827 12.7501 13.7301V18.7301H9.75006C9.75006 18.7301 9.75006 10.5501 9.75006 9.73014H12.7501V11.0001C13.0226 10.5272 13.419 10.1377 13.8965 9.87334C14.374 9.60902 14.9146 9.47999 15.4601 9.50014C17.4601 9.50014 18.9101 10.7901 18.9101 13.5601V18.7401Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M22 5.80021C21.2483 6.1263 20.4534 6.34187 19.64 6.44021C20.4982 5.92753 21.1413 5.12099 21.45 4.17021C20.6436 4.65027 19.7608 4.98851 18.84 5.17021C18.2245 4.50278 17.405 4.05851 16.5098 3.90706C15.6147 3.75562 14.6945 3.90557 13.8938 4.3334C13.093 4.76123 12.4569 5.44274 12.0852 6.27105C11.7135 7.09935 11.6273 8.0276 11.84 8.91021C10.2094 8.82774 8.61444 8.40316 7.15865 7.66407C5.70287 6.92498 4.41885 5.8879 3.39 4.62021C3.02914 5.25038 2.83952 5.96403 2.84 6.69021C2.83872 7.36459 3.00422 8.02883 3.32176 8.62377C3.63929 9.21872 4.09902 9.72592 4.66 10.1002C4.00798 10.0825 3.36989 9.90751 2.8 9.59021V9.64021C2.80489 10.5851 3.13599 11.4993 3.73731 12.2282C4.33864 12.957 5.17326 13.4559 6.1 13.6402C5.74326 13.7488 5.37287 13.806 5 13.8102C4.74189 13.8072 4.48442 13.7838 4.23 13.7402C4.49391 14.553 5.00462 15.2634 5.69107 15.7724C6.37753 16.2814 7.20558 16.5638 8.06 16.5802C6.6172 17.7155 4.83588 18.3351 3 18.3402C2.66574 18.3413 2.33174 18.3213 2 18.2802C3.87443 19.4905 6.05881 20.1329 8.29 20.1302C9.82969 20.1462 11.3571 19.8552 12.7831 19.2743C14.2091 18.6934 15.505 17.8341 16.5952 16.7467C17.6854 15.6593 18.548 14.3656 19.1326 12.9411C19.7172 11.5166 20.012 9.98994 20 8.45021C20 8.28021 20 8.10021 20 7.92021C20.7847 7.33502 21.4615 6.61763 22 5.80021V5.80021Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M23 9.70998C23.0495 8.27864 22.7365 6.858 22.09 5.57998C21.6514 5.05558 21.0427 4.70169 20.37 4.57998C17.5875 4.32751 14.7936 4.22403 12 4.26998C9.21667 4.22194 6.43274 4.32208 3.66003 4.56998C3.11185 4.6697 2.60454 4.92683 2.20003 5.30998C1.30003 6.13998 1.20003 7.55998 1.10003 8.75998C0.954939 10.9175 0.954939 13.0824 1.10003 15.24C1.12896 15.9154 1.22952 16.5858 1.40003 17.24C1.5206 17.745 1.76455 18.2123 2.11003 18.6C2.51729 19.0034 3.03641 19.2752 3.60003 19.38C5.75594 19.6461 7.92824 19.7564 10.1 19.71C13.6 19.76 16.67 19.71 20.3 19.43C20.8775 19.3316 21.4112 19.0595 21.83 18.65C22.11 18.3699 22.3191 18.0271 22.44 17.65C22.7977 16.5526 22.9733 15.4041 22.96 14.25C23 13.69 23 10.31 23 9.70998ZM9.74003 14.85V8.65998L15.66 11.77C14 12.69 11.81 13.73 9.74003 14.85Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

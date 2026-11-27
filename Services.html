@@ -1,0 +1,2803 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./src/output.css" />
+        <title>Services Page</title>
+    </head>
+    <body class="bg-[#141414] font-urbanist overflow-x-hidden">
+        <header class="flex flex-col bg-[#1A1A1A]">
+            <div
+                style="
+                    background-image: url(&quot;./assets/img/Group.png&quot;);
+                "
+                class="relative flex items-center justify-center lg:grid lg:grid-cols-3 gap-2.5 pt-3.5 pb-3.5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40 border-b border-b-[#262626] has-checked:hidden"
+            >
+                <input id="closeCheck" type="checkbox" class="opacity-0" />
+                <div
+                    class="text-white justify-center items-center flex flex-wrap text-sm md:text-base text-center lg:col-start-2 pr-6 lg:pr-0"
+                >
+                    <p class="inline mr-1">
+                        ✨Discover Your Dream Property with Estatein
+                    </p>
+                    <a class="underline cursor-pointer" href="#!">Learn More</a>
+                </div>
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-3 md:right-8"
+                >
+                    <label
+                        for="closeCheck"
+                        class="cursor-pointer h-6 w-6 rounded-[50%] bg-[#303030] flex items-center justify-center"
+                    >
+                        <svg
+                            width="10"
+                            height="10"
+                            viewBox="0 0 10 10"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M0.5 9.5L9.5 0.500001M0.5 0.5L9.5 9.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="white"
+                            />
+                        </svg>
+                    </label>
+                </div>
+            </div>
+            <div
+                class="flex items-center justify-between lg:grid lg:grid-cols-3 lg:justify-center lg:items-center pt-5 pb-5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div class="flex">
+                    <a href="index.html"
+                        ><img
+                            class="md:w-[113.33px] lg:w-40"
+                            src="./assets/img/Logo.png"
+                            alt="Logo"
+                        />
+                    </a>
+                </div>
+                <nav class="hidden lg:block md:block">
+                    <ul
+                        class="flex gap-7 text-white justify-center lg:text-[18px] md:text-[12px] items-center"
+                    >
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="About.html">About Us</a>
+                        </li>
+                        <li>
+                            <a href="Property.html">Properties</a>
+                        </li>
+                        <li>
+                            <a
+                                class="bg-[#141414] pt-3.5 pb-3.5 pr-6 pl-6 border border-[#262626] rounded-[10px]"
+                                href="Services.html"
+                                >Services</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+                <div class="md:hidden flex justify-end cursor-pointer">
+                    <svg
+                        width="28"
+                        height="28"
+                        viewBox="0 0 28 28"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <path
+                            d="M3.5 7.875C3.5 7.39175 3.89175 7 4.375 7H23.625C24.1082 7 24.5 7.39175 24.5 7.875C24.5 8.35825 24.1082 8.75 23.625 8.75H4.375C3.89175 8.75 3.5 8.35825 3.5 7.875ZM3.5 14C3.5 13.5168 3.89175 13.125 4.375 13.125H23.625C24.1082 13.125 24.5 13.5168 24.5 14C24.5 14.4832 24.1082 14.875 23.625 14.875H4.375C3.89175 14.875 3.5 14.4832 3.5 14ZM13.125 20.125C13.125 19.6418 13.5168 19.25 14 19.25H23.625C24.1082 19.25 24.5 19.6418 24.5 20.125C24.5 20.6082 24.1082 21 23.625 21H14C13.5168 21 13.125 20.6082 13.125 20.125Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="white"
+                        />
+                    </svg>
+                </div>
+                <div class="hidden md:flex md:justify-end">
+                    <a
+                        href="Contact.html"
+                        class="lg:pt-3.5 lg:pb-3.5 lg:pr-5 lg:pl-5 lg:text-white lg:bg-[#141414] lg:border lg:border-[#262626] lg:rounded-lg lg:justify-end lg:cursor-pointer md:pt-3.5 md:pb-3.5 md:pr-5 md:pl-5 md:text-white md:bg-[#141414] md:border md:border-[#262626] md:rounded-lg md:justify-end md:cursor-pointer"
+                    >
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div
+                class="md:relative gap-10 pt-12 pb-12 pr-4 pl-4 md:pt-25 md:pb-32.5 md:pr-50 md:pl-20 mb-11 lg:pt-37.5 lg:pb-40 lg:pr-100 lg:pl-40 bg-linear-to-r from-[#26262652] to-[#26262652]"
+            >
+                <div
+                    class="text-white flex flex-col gap-6 flex-1 justify-center pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-0"
+                >
+                    <p
+                        class="relative text-3xl md:text-5xl lg:text-6xl leading-[120%] font-urbanist font-semibold"
+                    >
+                        Elevate Your Real Estate Experience
+                    </p>
+                    <p
+                        class="font-urbanist text-base text-[#999999] lg:text-lg font-medium leading-[150%]"
+                    >
+                        Welcome to Estatein, where your real estate aspirations
+                        meet expert guidance. Explore our comprehensive range of
+                        services, each designed to cater to your unique needs
+                        and dreams.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="p-4 lg:p-5 grid grid-cols-2 lg:flex border border-[#262626] gap-5 mb-16 lg:mb-24"
+            >
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-xl"
+                >
+                    <i
+                        ><svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_48132)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_48132)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_48132)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_48132)"
+                            />
+                            <path
+                                d="M28.8938 36.1057C30.8855 38.0974 34.1146 38.0974 36.1063 36.1057C36.351 35.861 36.5657 35.5975 36.7503 35.32C37.664 36.694 39.2263 37.5995 41 37.5995C42.774 37.5995 44.3365 36.6938 45.2501 35.3195C45.4348 35.5972 45.6496 35.8608 45.8946 36.1058C47.8862 38.0974 51.1154 38.0974 53.107 36.1058C55.0987 34.1141 55.0987 30.8849 53.107 28.8933L52.6095 28.3957C51.9719 27.7581 51.1071 27.3999 50.2053 27.3999H31.7954C30.8937 27.3999 30.0289 27.7581 29.3913 28.3957L28.8938 28.8932C26.9021 30.8849 26.9021 34.114 28.8938 36.1057Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M29.1 39.3547C31.5276 40.5591 34.4617 40.3946 36.751 38.8614C37.9655 39.674 39.427 40.1495 41 40.1495C42.5732 40.1495 44.0348 39.6739 45.2494 38.8612C47.5385 40.3945 50.4724 40.5591 52.9 39.3551V52.0499H53.325C54.0292 52.0499 54.6 52.6207 54.6 53.3249C54.6 54.0291 54.0292 54.5999 53.325 54.5999H45.675C44.9709 54.5999 44.4 54.0291 44.4 53.3249V47.3749C44.4 46.6707 43.8292 46.0999 43.125 46.0999H38.875C38.1709 46.0999 37.6 46.6707 37.6 47.3749V53.3249C37.6 54.0291 37.0292 54.5999 36.325 54.5999H28.675C27.9709 54.5999 27.4 54.0291 27.4 53.3249C27.4 52.6207 27.9709 52.0499 28.675 52.0499H29.1V39.3547Z"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_48132"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_48132"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_48132"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_48132"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">Find Your Dream Home</p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_48140)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_48140)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_48140)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_48140)"
+                            />
+                            <path
+                                d="M41 34.625C39.2396 34.625 37.8125 36.0521 37.8125 37.8125C37.8125 39.5729 39.2396 41 41 41C42.7604 41 44.1875 39.5729 44.1875 37.8125C44.1875 36.0521 42.7604 34.625 41 34.625Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M26.125 30.9062C26.125 29.4392 27.3142 28.25 28.7812 28.25H53.2188C54.6858 28.25 55.875 29.4392 55.875 30.9062V44.7188C55.875 46.1858 54.6858 47.375 53.2188 47.375H28.7812C27.3142 47.375 26.125 46.1858 26.125 44.7188V30.9062ZM35.6875 37.8125C35.6875 34.8785 38.066 32.5 41 32.5C43.934 32.5 46.3125 34.8785 46.3125 37.8125C46.3125 40.7465 43.934 43.125 41 43.125C38.066 43.125 35.6875 40.7465 35.6875 37.8125ZM50.5625 36.75C49.9757 36.75 49.5 37.2257 49.5 37.8125V37.8231C49.5 38.4099 49.9757 38.8856 50.5625 38.8856H50.5731C51.1599 38.8856 51.6356 38.4099 51.6356 37.8231V37.8125C51.6356 37.2257 51.1599 36.75 50.5731 36.75H50.5625ZM30.375 37.8125C30.375 37.2257 30.8507 36.75 31.4375 36.75H31.4481C32.0349 36.75 32.5106 37.2257 32.5106 37.8125V37.8231C32.5106 38.4099 32.0349 38.8856 31.4481 38.8856H31.4375C30.8507 38.8856 30.375 38.4099 30.375 37.8231V37.8125Z"
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M27.1875 49.5C26.6007 49.5 26.125 49.9757 26.125 50.5625C26.125 51.1493 26.6007 51.625 27.1875 51.625C34.8376 51.625 42.247 52.6481 49.2872 54.5644C50.9738 55.0235 52.6875 53.7738 52.6875 51.9864V50.5625C52.6875 49.9757 52.2118 49.5 51.625 49.5H27.1875Z"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_48140"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_48140"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_48140"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_48140"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">Unlock Property Value</p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_48148)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_48148)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_48148)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_48148)"
+                            />
+                            <path
+                                d="M25.7 28.6749C25.7 27.9707 26.2708 27.3999 26.975 27.3999H44.825C45.5291 27.3999 46.1 27.9707 46.1 28.6749C46.1 29.3791 45.5291 29.9499 44.825 29.9499H44.4V53.3249C44.4 54.0291 43.8291 54.5999 43.125 54.5999H40.575C39.8708 54.5999 39.3 54.0291 39.3 53.3249V49.0749C39.3 48.3707 38.7291 47.7999 38.025 47.7999H33.775C33.0708 47.7999 32.5 48.3707 32.5 49.0749V53.3249C32.5 54.0291 31.9291 54.5999 31.225 54.5999H26.975C26.2708 54.5999 25.7 54.0291 25.7 53.3249C25.7 52.6207 26.2708 52.0499 26.975 52.0499H27.4V29.9499H26.975C26.2708 29.9499 25.7 29.3791 25.7 28.6749ZM30.8 33.3499C30.8 32.8805 31.1805 32.4999 31.65 32.4999H33.35C33.8194 32.4999 34.2 32.8805 34.2 33.3499V35.0499C34.2 35.5193 33.8194 35.8999 33.35 35.8999H31.65C31.1805 35.8999 30.8 35.5193 30.8 35.0499V33.3499ZM31.65 39.2999C31.1805 39.2999 30.8 39.6805 30.8 40.1499V41.8499C30.8 42.3193 31.1805 42.6999 31.65 42.6999H33.35C33.8194 42.6999 34.2 42.3193 34.2 41.8499V40.1499C34.2 39.6805 33.8194 39.2999 33.35 39.2999H31.65ZM37.6 33.3499C37.6 32.8805 37.9805 32.4999 38.45 32.4999H40.15C40.6194 32.4999 41 32.8805 41 33.3499V35.0499C41 35.5193 40.6194 35.8999 40.15 35.8999H38.45C37.9805 35.8999 37.6 35.5193 37.6 35.0499V33.3499ZM38.45 39.2999C37.9805 39.2999 37.6 39.6805 37.6 40.1499V41.8499C37.6 42.3193 37.9805 42.6999 38.45 42.6999H40.15C40.6194 42.6999 41 42.3193 41 41.8499V40.1499C41 39.6805 40.6194 39.2999 40.15 39.2999H38.45Z"
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M48.225 34.1999C47.5208 34.1999 46.95 34.7707 46.95 35.4749V52.8999C46.95 53.8388 47.7111 54.5999 48.65 54.5999H55.025C55.7291 54.5999 56.3 54.0291 56.3 53.3249C56.3 52.6207 55.7291 52.0499 55.025 52.0499H54.6V36.7499H55.025C55.7291 36.7499 56.3 36.1791 56.3 35.4749C56.3 34.7707 55.7291 34.1999 55.025 34.1999H48.225ZM49.075 40.1499C49.075 39.6805 49.4555 39.2999 49.925 39.2999H51.625C52.0944 39.2999 52.475 39.6805 52.475 40.1499V41.8499C52.475 42.3193 52.0944 42.6999 51.625 42.6999H49.925C49.4555 42.6999 49.075 42.3193 49.075 41.8499V40.1499ZM49.925 46.0999C49.4555 46.0999 49.075 46.4805 49.075 46.9499V48.6499C49.075 49.1193 49.4555 49.4999 49.925 49.4999H51.625C52.0944 49.4999 52.475 49.1193 52.475 48.6499V46.9499C52.475 46.4805 52.0944 46.0999 51.625 46.0999H49.925Z"
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_48148"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_48148"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_48148"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_48148"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">
+                        Effortless Property Management
+                    </p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="relative bg-[#1A1A1A] flex flex-col justify-center items-center pt-10 pb-10 pr-5 pl-5 gap-5 w-full lg:min-w-113.75 rounded-[12px]"
+                >
+                    <i>
+                        <svg
+                            width="82"
+                            height="82"
+                            viewBox="0 0 82 82"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint0_linear_4_48156)"
+                            />
+                            <rect
+                                x="0.5"
+                                y="0.5"
+                                width="81"
+                                height="81"
+                                rx="40.5"
+                                stroke="url(#paint1_linear_4_48156)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint2_linear_4_48156)"
+                            />
+                            <rect
+                                x="10.5"
+                                y="10.5"
+                                width="61"
+                                height="61"
+                                rx="30.5"
+                                stroke="url(#paint3_linear_4_48156)"
+                            />
+                            <path
+                                d="M41 27.1875C41.5868 27.1875 42.0625 27.6632 42.0625 28.25V31.4375C42.0625 32.0243 41.5868 32.5 41 32.5C40.4132 32.5 39.9375 32.0243 39.9375 31.4375V28.25C39.9375 27.6632 40.4132 27.1875 41 27.1875Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M34.625 41C34.625 37.4792 37.4792 34.625 41 34.625C44.5208 34.625 47.375 37.4792 47.375 41C47.375 44.5208 44.5208 47.375 41 47.375C37.4792 47.375 34.625 44.5208 34.625 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M50.767 32.7356C51.1819 32.3207 51.1819 31.648 50.767 31.233C50.3521 30.8181 49.6793 30.8181 49.2644 31.233L47.0105 33.4869C46.5955 33.9019 46.5955 34.5746 47.0105 34.9895C47.4254 35.4045 48.0982 35.4045 48.5131 34.9895L50.767 32.7356Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M54.8125 41C54.8125 41.5868 54.3368 42.0625 53.75 42.0625H50.5625C49.9757 42.0625 49.5 41.5868 49.5 41C49.5 40.4132 49.9757 39.9375 50.5625 39.9375H53.75C54.3368 39.9375 54.8125 40.4132 54.8125 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M49.2642 50.7669C49.6792 51.1818 50.3519 51.1818 50.7668 50.7669C51.1818 50.3519 51.1818 49.6792 50.7668 49.2643L48.5129 47.0104C48.098 46.5954 47.4253 46.5954 47.0103 47.0104C46.5954 47.4253 46.5954 48.098 47.0103 48.513L49.2642 50.7669Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M41 49.5C41.5868 49.5 42.0625 49.9757 42.0625 50.5625V53.75C42.0625 54.3368 41.5868 54.8125 41 54.8125C40.4132 54.8125 39.9375 54.3368 39.9375 53.75V50.5625C39.9375 49.9757 40.4132 49.5 41 49.5Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M34.9898 48.513C35.4047 48.098 35.4047 47.4253 34.9898 47.0104C34.5749 46.5954 33.9021 46.5954 33.4872 47.0104L31.2333 49.2643C30.8184 49.6792 30.8184 50.3519 31.2333 50.7669C31.6482 51.1818 32.321 51.1818 32.7359 50.7669L34.9898 48.513Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M32.5 41C32.5 41.5868 32.0243 42.0625 31.4375 42.0625H28.25C27.6632 42.0625 27.1875 41.5868 27.1875 41C27.1875 40.4132 27.6632 39.9375 28.25 39.9375H31.4375C32.0243 39.9375 32.5 40.4132 32.5 41Z"
+                                fill="#A685FA"
+                            />
+                            <path
+                                d="M33.487 34.9895C33.902 35.4045 34.5747 35.4045 34.9896 34.9895C35.4046 34.5746 35.4046 33.9019 34.9896 33.4869L32.7357 31.233C32.3208 30.8181 31.6481 30.8181 31.2331 31.233C30.8182 31.648 30.8182 32.3207 31.2331 32.7356L33.487 34.9895Z"
+                                fill="#A685FA"
+                            />
+                            <defs>
+                                <linearGradient
+                                    id="paint0_linear_4_48156"
+                                    x1="6.75"
+                                    y1="86.5"
+                                    x2="85.75"
+                                    y2="-5.5"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint1_linear_4_48156"
+                                    x1="81.75"
+                                    y1="-10.5"
+                                    x2="6.75"
+                                    y2="82"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint2_linear_4_48156"
+                                    x1="3.25"
+                                    y1="13.5"
+                                    x2="71.75"
+                                    y2="72"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.323723"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                                <linearGradient
+                                    id="paint3_linear_4_48156"
+                                    x1="84.25"
+                                    y1="86"
+                                    x2="12.25"
+                                    y2="35"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop stop-color="#A685FA" />
+                                    <stop
+                                        offset="0.576615"
+                                        stop-color="#A685FA"
+                                        stop-opacity="0"
+                                    />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </i>
+                    <p class="text-white text-center">
+                        Smart Investments, Informed Decisions
+                    </p>
+                    <a class="absolute top-[21.25px] right-[21.25px]" href="#!"
+                        ><svg
+                            width="21.25px"
+                            height="21.25px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M1 22.25L22.25 1M22.25 16.9375V1H6.3125"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="#4D4D4D"
+                            />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0"
+            >
+                <div class="relative flex flex-col gap-5 mb-24">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Unlock Property Value
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            Selling your property should be a rewarding
+                            experience, and at Estatein, we make sure it is. Our
+                            Property Selling Service is designed to maximize the
+                            value of your property, ensuring you get the best
+                            deal possible. Explore the categories below to see
+                            how we can help you at every step of your selling
+                            journey
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 flex flex-col gap-7.5"
+                    >
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="82"
+                                        height="82"
+                                        viewBox="0 0 82 82"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint0_linear_4_51395)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint1_linear_4_51395)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint2_linear_4_51395)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint3_linear_4_51395)"
+                                        />
+                                        <path
+                                            d="M50.0312 27.1875C48.5642 27.1875 47.375 28.3767 47.375 29.8438V52.1562C47.375 53.6233 48.5642 54.8125 50.0312 54.8125H51.0938C52.5608 54.8125 53.75 53.6233 53.75 52.1562V29.8438C53.75 28.3767 52.5608 27.1875 51.0938 27.1875H50.0312Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M37.8125 36.2188C37.8125 34.7517 39.0017 33.5625 40.4688 33.5625H41.5312C42.9983 33.5625 44.1875 34.7517 44.1875 36.2188V52.1562C44.1875 53.6233 42.9983 54.8125 41.5312 54.8125H40.4688C39.0017 54.8125 37.8125 53.6233 37.8125 52.1562V36.2188Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M28.25 42.5938C28.25 41.1267 29.4392 39.9375 30.9062 39.9375H31.9688C33.4358 39.9375 34.625 41.1267 34.625 42.5938V52.1562C34.625 53.6233 33.4358 54.8125 31.9688 54.8125H30.9062C29.4392 54.8125 28.25 53.6233 28.25 52.1562V42.5938Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_51395"
+                                                x1="6.75"
+                                                y1="86.5"
+                                                x2="85.75"
+                                                y2="-5.5"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_51395"
+                                                x1="81.75"
+                                                y1="-10.5"
+                                                x2="6.75"
+                                                y2="82"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_51395"
+                                                x1="3.25"
+                                                y1="13.5"
+                                                x2="71.75"
+                                                y2="72"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_51395"
+                                                x1="84.25"
+                                                y1="86"
+                                                x2="12.25"
+                                                y2="35"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Valuation Mastery
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Discover the true worth of your property with
+                                our expert valuation services.
+                            </p>
+                        </div>
+                        <!-- End-Card-1 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="82"
+                                        height="82"
+                                        viewBox="0 0 82 82"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint0_linear_4_51403)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint1_linear_4_51403)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint2_linear_4_51403)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint3_linear_4_51403)"
+                                        />
+                                        <path
+                                            d="M27.1875 43.125C27.1875 36.6702 32.4202 31.4375 38.875 31.4375C39.4618 31.4375 39.9375 31.9132 39.9375 32.5V42.0625H49.5C50.0868 42.0625 50.5625 42.5382 50.5625 43.125C50.5625 49.5798 45.3298 54.8125 38.875 54.8125C32.4202 54.8125 27.1875 49.5798 27.1875 43.125Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M42.0625 28.25C42.0625 27.6632 42.5382 27.1875 43.125 27.1875C49.5798 27.1875 54.8125 32.4202 54.8125 38.875C54.8125 39.4618 54.3368 39.9375 53.75 39.9375H43.125C42.5382 39.9375 42.0625 39.4618 42.0625 38.875V28.25Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_51403"
+                                                x1="6.75"
+                                                y1="86.5"
+                                                x2="85.75"
+                                                y2="-5.5"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_51403"
+                                                x1="81.75"
+                                                y1="-10.5"
+                                                x2="6.75"
+                                                y2="82"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_51403"
+                                                x1="3.25"
+                                                y1="13.5"
+                                                x2="71.75"
+                                                y2="72"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_51403"
+                                                x1="84.25"
+                                                y1="86"
+                                                x2="12.25"
+                                                y2="35"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Strategic Marketing
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Selling a property requires more than just a
+                                listing; it demands a strategic marketing
+                                approach.
+                            </p>
+                        </div>
+                        <!-- End-Card-2 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="82"
+                                        height="82"
+                                        viewBox="0 0 82 82"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint0_linear_4_51411)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint1_linear_4_51411)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint2_linear_4_51411)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint3_linear_4_51411)"
+                                        />
+                                        <path
+                                            d="M53.75 33.0313C53.75 36.8455 48.0416 39.9375 41 39.9375C33.9584 39.9375 28.25 36.8455 28.25 33.0313C28.25 29.217 33.9584 26.125 41 26.125C48.0416 26.125 53.75 29.217 53.75 33.0313Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M41 42.0625C44.804 42.0625 48.3532 41.2319 51.0277 39.7832C52.0052 39.2537 52.9351 38.5978 53.7142 37.822C53.7379 37.9943 53.75 38.1682 53.75 38.3438C53.75 42.158 48.0416 45.25 41 45.25C33.9584 45.25 28.25 42.158 28.25 38.3438C28.25 38.1682 28.2621 37.9943 28.2858 37.822C29.0649 38.5978 29.9948 39.2537 30.9723 39.7832C33.6468 41.2319 37.196 42.0625 41 42.0625Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M41 47.375C44.804 47.375 48.3532 46.5444 51.0277 45.0957C52.0052 44.5662 52.9351 43.9103 53.7142 43.1345C53.7379 43.3068 53.75 43.4807 53.75 43.6562C53.75 47.4705 48.0416 50.5625 41 50.5625C33.9584 50.5625 28.25 47.4705 28.25 43.6562C28.25 43.4807 28.2621 43.3068 28.2858 43.1345C29.0649 43.9103 29.9948 44.5662 30.9723 45.0957C33.6468 46.5444 37.196 47.375 41 47.375Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M41 52.6875C44.804 52.6875 48.3532 51.8569 51.0277 50.4082C52.0052 49.8787 52.9351 49.2228 53.7142 48.447C53.7379 48.6193 53.75 48.7932 53.75 48.9687C53.75 52.783 48.0416 55.875 41 55.875C33.9584 55.875 28.25 52.783 28.25 48.9687C28.25 48.7932 28.2621 48.6193 28.2858 48.447C29.0649 49.2228 29.9948 49.8787 30.9723 50.4082C33.6468 51.8569 37.196 52.6875 41 52.6875Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_51411"
+                                                x1="6.75"
+                                                y1="86.5"
+                                                x2="85.75"
+                                                y2="-5.5"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_51411"
+                                                x1="81.75"
+                                                y1="-10.5"
+                                                x2="6.75"
+                                                y2="82"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_51411"
+                                                x1="3.25"
+                                                y1="13.5"
+                                                x2="71.75"
+                                                y2="72"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_51411"
+                                                x1="84.25"
+                                                y1="86"
+                                                x2="12.25"
+                                                y2="35"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Negotiation Wizardry
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Negotiating the best deal is an art, and our
+                                negotiation experts are masters of it.
+                            </p>
+                        </div>
+                        <!-- End-Card-3 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="82"
+                                        height="82"
+                                        viewBox="0 0 82 82"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint0_linear_4_51420)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="81"
+                                            height="81"
+                                            rx="40.5"
+                                            stroke="url(#paint1_linear_4_51420)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint2_linear_4_51420)"
+                                        />
+                                        <rect
+                                            x="10.5"
+                                            y="10.5"
+                                            width="61"
+                                            height="61"
+                                            rx="30.5"
+                                            stroke="url(#paint3_linear_4_51420)"
+                                        />
+                                        <path
+                                            d="M47.915 30.1558C44.9808 31.3296 41.8383 32.0935 38.5576 32.3765C37.612 32.4581 36.6547 32.4998 35.6875 32.4998H34.625C30.5174 32.4998 27.1875 35.8297 27.1875 39.9373C27.1875 43.6201 29.8642 46.6777 33.3783 47.2708C33.8518 49.2102 34.5089 51.0776 35.33 52.8536C35.9874 54.2756 37.7017 54.7237 38.9887 53.9806L39.9185 53.4438C41.1653 52.724 41.5699 51.1875 41.0123 49.9473C40.6796 49.2073 40.3826 48.4477 40.1237 47.6709C42.84 48.0364 45.451 48.7331 47.915 49.7188C48.9431 46.6455 49.5 43.3564 49.5 39.9373C49.5 36.5181 48.9431 33.229 47.915 30.1558Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M49.8692 29.2991C51.0075 32.6364 51.625 36.2147 51.625 39.9373C51.625 43.6599 51.0074 47.2382 49.8692 50.5755V50.5755C49.791 50.8046 49.7107 51.0327 49.6277 51.2596C49.426 51.8106 49.7092 52.4208 50.2602 52.6226C50.8112 52.8243 51.4215 52.5411 51.6232 51.99C51.8215 51.4481 52.0069 50.9 52.1789 50.346C52.9208 47.9564 53.4139 45.4578 53.6281 42.8808C54.3605 42.118 54.8125 41.0801 54.8125 39.9373C54.8125 38.7945 54.3605 37.7566 53.6281 36.9938C53.4139 34.4168 52.9208 31.9182 52.1789 29.5286C52.0069 28.9746 51.8215 28.4265 51.6232 27.8846C51.4215 27.3335 50.8112 27.0503 50.2602 27.252C49.7092 27.4538 49.426 28.064 49.6277 28.615C49.7107 28.8419 49.7911 29.07 49.8692 29.2991V29.2991Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_51420"
+                                                x1="6.75"
+                                                y1="86.5"
+                                                x2="85.75"
+                                                y2="-5.5"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_51420"
+                                                x1="81.75"
+                                                y1="-10.5"
+                                                x2="6.75"
+                                                y2="82"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_51420"
+                                                x1="3.25"
+                                                y1="13.5"
+                                                x2="71.75"
+                                                y2="72"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_51420"
+                                                x1="84.25"
+                                                y1="86"
+                                                x2="12.25"
+                                                y2="35"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Closing Success
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                A successful sale is not complete until the
+                                closing. We guide you through the intricate
+                                closing process.
+                            </p>
+                        </div>
+                        <!-- End-Card-4 -->
+                        <div
+                            style="
+                                background-image: url(./assets/img/Group4.png);
+                                background-position: center;
+                                background-repeat: no-repeat;
+                            "
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl col-span-2"
+                        >
+                            <div
+                                class="flex gap-5 items-center justify-between flex-col md:flex-row"
+                            >
+                                <p class="font-semibold text-2xl text-white">
+                                    Unlock the Value of Your Property Today
+                                </p>
+                                <button
+                                    class="pt-4.5 pb-4.5 pr-6 pl-6 bg-[#141414] border border-[#262626] rounded-[10px] text-white w-full md:w-auto cursor-pointer"
+                                >
+                                    Learn More
+                                </button>
+                            </div>
+                            <p class="text-[#999999]">
+                                Ready to unlock the true value of your property?
+                                Explore our Property Selling Service categories
+                                and let us help you achieve the best deal
+                                possible for your valuable asset.
+                            </p>
+                        </div>
+                        <!-- End-Card-5 -->
+                    </div>
+                </div>
+                <!-- End 1 -->
+                <div class="relative flex flex-col gap-5 mb-24">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Effortless Property Management
+                    </p>
+                    <div
+                        class="flex flex-col lg:flex-row gap-6 lg:gap-52 lg:items-center"
+                    >
+                        <p
+                            class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full lg:w-300"
+                        >
+                            Owning a property should be a pleasure, not a
+                            hassle. Estatein's Property Management Service takes
+                            the stress out of property ownership.
+                        </p>
+
+                        <span class="absolute top-[-28px] left-[-28px]"
+                            ><img
+                                src="./assets/img/Abstract Design.png"
+                                alt="design"
+                        /></span>
+                    </div>
+                    <div
+                        class="md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 flex flex-col gap-7.5"
+                    >
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 48 48"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint0_linear_4_61167)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint1_linear_4_61167)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint2_linear_4_61167)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint3_linear_4_61167)"
+                                        />
+                                        <path
+                                            d="M19 16.5C17.6193 16.5 16.5 17.6193 16.5 19V20.875C16.5 22.2557 17.6193 23.375 19 23.375H20.875C22.2557 23.375 23.375 22.2557 23.375 20.875V19C23.375 17.6193 22.2557 16.5 20.875 16.5H19Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M27.125 16.5C25.7443 16.5 24.625 17.6193 24.625 19V20.875C24.625 22.2557 25.7443 23.375 27.125 23.375H29C30.3807 23.375 31.5 22.2557 31.5 20.875V19C31.5 17.6193 30.3807 16.5 29 16.5H27.125Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M19 24.625C17.6193 24.625 16.5 25.7443 16.5 27.125V29C16.5 30.3807 17.6193 31.5 19 31.5H20.875C22.2557 31.5 23.375 30.3807 23.375 29V27.125C23.375 25.7443 22.2557 24.625 20.875 24.625H19Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M28.6875 25.25C28.6875 24.9048 28.4077 24.625 28.0625 24.625C27.7173 24.625 27.4375 24.9048 27.4375 25.25V27.4375H25.25C24.9048 27.4375 24.625 27.7173 24.625 28.0625C24.625 28.4077 24.9048 28.6875 25.25 28.6875H27.4375V30.875C27.4375 31.2202 27.7173 31.5 28.0625 31.5C28.4077 31.5 28.6875 31.2202 28.6875 30.875V28.6875H30.875C31.2202 28.6875 31.5 28.4077 31.5 28.0625C31.5 27.7173 31.2202 27.4375 30.875 27.4375H28.6875V25.25Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_61167"
+                                                x1="3.95122"
+                                                y1="50.6341"
+                                                x2="50.1951"
+                                                y2="-3.21951"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_61167"
+                                                x1="47.8537"
+                                                y1="-6.14634"
+                                                x2="3.95122"
+                                                y2="48"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_61167"
+                                                x1="2.08064"
+                                                y1="8.03226"
+                                                x2="41.8548"
+                                                y2="42"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_61167"
+                                                x1="49.1129"
+                                                y1="50.129"
+                                                x2="7.30645"
+                                                y2="20.5161"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Tenant Harmony
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Our Tenant Management services ensure that your
+                                tenants have a smooth and reducing vacancies.
+                            </p>
+                        </div>
+                        <!-- End-Card-1 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 48 48"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint0_linear_4_61175)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint1_linear_4_61175)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint2_linear_4_61175)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint3_linear_4_61175)"
+                                        />
+                                        <path
+                                            d="M15.875 17.4375C15.875 16.5746 16.5746 15.875 17.4375 15.875H21.8125C22.6754 15.875 23.375 16.5746 23.375 17.4375V28.375C23.375 30.4461 21.6961 32.125 19.625 32.125C17.5539 32.125 15.875 30.4461 15.875 28.375V17.4375ZM19.625 29.3125C20.1428 29.3125 20.5625 28.8928 20.5625 28.375C20.5625 27.8572 20.1428 27.4375 19.625 27.4375C19.1072 27.4375 18.6875 27.8572 18.6875 28.375C18.6875 28.8928 19.1072 29.3125 19.625 29.3125Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M22.9325 32.125H30.5626C31.4255 32.125 32.1251 31.4254 32.1251 30.5625V26.1875C32.1251 25.3246 31.4255 24.625 30.5626 24.625H30.4461L23.1606 31.9105C23.0863 31.9849 23.0102 32.0563 22.9325 32.125Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M24.6152 28.6879L30.0104 23.2927C30.6206 22.6825 30.6206 21.6932 30.0104 21.083L26.9169 17.9894C26.3067 17.3792 25.3173 17.3792 24.7071 17.9894L24.6249 18.0716V28.375C24.6249 28.4801 24.6216 28.5844 24.6152 28.6879Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_61175"
+                                                x1="3.95122"
+                                                y1="50.6341"
+                                                x2="50.1951"
+                                                y2="-3.21951"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_61175"
+                                                x1="47.8537"
+                                                y1="-6.14634"
+                                                x2="3.95122"
+                                                y2="48"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_61175"
+                                                x1="2.08064"
+                                                y1="8.03226"
+                                                x2="41.8548"
+                                                y2="42"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_61175"
+                                                x1="49.1129"
+                                                y1="50.129"
+                                                x2="7.30645"
+                                                y2="20.5161"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Maintenance Ease
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Say goodbye to property maintenance headaches.
+                                We handle all aspects of property upkeep.
+                            </p>
+                        </div>
+                        <!-- End-Card-2 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 48 48"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint0_linear_4_61183)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint1_linear_4_61183)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint2_linear_4_61183)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint3_linear_4_61183)"
+                                        />
+                                        <path
+                                            d="M21.5 17.75C21.7791 17.75 22.0243 17.935 22.101 18.2033L22.7786 20.5751C23.0752 21.6133 23.8867 22.4248 24.9249 22.7214L27.2967 23.399C27.565 23.4757 27.75 23.7209 27.75 24C27.75 24.2791 27.565 24.5243 27.2967 24.601L24.9249 25.2786C23.8867 25.5752 23.0752 26.3867 22.7786 27.4249L22.101 29.7967C22.0243 30.065 21.7791 30.25 21.5 30.25C21.2209 30.25 20.9757 30.065 20.899 29.7967L20.2214 27.4249C19.9248 26.3867 19.1133 25.5752 18.0751 25.2786L15.7033 24.601C15.435 24.5243 15.25 24.2791 15.25 24C15.25 23.7209 15.435 23.4757 15.7033 23.399L18.0751 22.7214C19.1133 22.4248 19.9248 21.6133 20.2214 20.5751L20.899 18.2033C20.9757 17.935 21.2209 17.75 21.5 17.75Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M29 15.25C29.2868 15.25 29.5368 15.4452 29.6063 15.7234L29.8221 16.5863C30.018 17.37 30.63 17.982 31.4137 18.1779L32.2766 18.3937C32.5548 18.4632 32.75 18.7132 32.75 19C32.75 19.2868 32.5548 19.5368 32.2766 19.6063L31.4137 19.8221C30.63 20.018 30.018 20.63 29.8221 21.4137L29.6063 22.2766C29.5368 22.5548 29.2868 22.75 29 22.75C28.7132 22.75 28.4632 22.5548 28.3937 22.2766L28.1779 21.4137C27.982 20.63 27.37 20.018 26.5863 19.8221L25.7234 19.6063C25.4452 19.5368 25.25 19.2868 25.25 19C25.25 18.7132 25.4452 18.4632 25.7234 18.3937L26.5863 18.1779C27.37 17.982 27.982 17.37 28.1779 16.5863L28.3937 15.7234C28.4632 15.4452 28.7132 15.25 29 15.25Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M27.75 26.5C28.019 26.5 28.2579 26.6721 28.3429 26.9274L28.6715 27.913C28.7959 28.2862 29.0888 28.5791 29.462 28.7035L30.4476 29.0321C30.7029 29.1171 30.875 29.356 30.875 29.625C30.875 29.894 30.7029 30.1329 30.4476 30.2179L29.462 30.5465C29.0888 30.6709 28.7959 30.9638 28.6715 31.337L28.3429 32.3226C28.2579 32.5779 28.019 32.75 27.75 32.75C27.481 32.75 27.2421 32.5779 27.1571 32.3226L26.8285 31.337C26.7041 30.9638 26.4112 30.6709 26.038 30.5465L25.0524 30.2179C24.7971 30.1329 24.625 29.894 24.625 29.625C24.625 29.356 24.7971 29.1171 25.0524 29.0321L26.038 28.7035C26.4112 28.5791 26.7041 28.2862 26.8285 27.913L27.1571 26.9274C27.2421 26.6721 27.481 26.5 27.75 26.5Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_61183"
+                                                x1="3.95122"
+                                                y1="50.6341"
+                                                x2="50.1951"
+                                                y2="-3.21951"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_61183"
+                                                x1="47.8537"
+                                                y1="-6.14634"
+                                                x2="3.95122"
+                                                y2="48"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_61183"
+                                                x1="2.08064"
+                                                y1="8.03226"
+                                                x2="41.8548"
+                                                y2="42"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_61183"
+                                                x1="49.1129"
+                                                y1="50.129"
+                                                x2="7.30645"
+                                                y2="20.5161"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Financial Peace of Mind
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Managing property finances can be complex. Our
+                                financial experts take care of rent collection
+                            </p>
+                        </div>
+                        <!-- End-Card-3 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 48 48"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint0_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint1_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint2_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint3_linear_4_61191)"
+                                        />
+                                        <path
+                                            d="M24 15.875C24.3452 15.875 24.625 16.1548 24.625 16.5V18.375C24.625 18.7202 24.3452 19 24 19C23.6548 19 23.375 18.7202 23.375 18.375V16.5C23.375 16.1548 23.6548 15.875 24 15.875Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M20.25 24C20.25 21.9289 21.9289 20.25 24 20.25C26.0711 20.25 27.75 21.9289 27.75 24C27.75 26.0711 26.0711 27.75 24 27.75C21.9289 27.75 20.25 26.0711 20.25 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M29.7453 19.1386C29.9894 18.8945 29.9894 18.4988 29.7453 18.2547C29.5012 18.0107 29.1055 18.0107 28.8614 18.2547L27.5356 19.5806C27.2915 19.8246 27.2915 20.2204 27.5356 20.4644C27.7797 20.7085 28.1754 20.7085 28.4195 20.4644L29.7453 19.1386Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M32.125 24C32.125 24.3452 31.8452 24.625 31.5 24.625H29.625C29.2798 24.625 29 24.3452 29 24C29 23.6548 29.2798 23.375 29.625 23.375H31.5C31.8452 23.375 32.125 23.6548 32.125 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M28.8613 29.7452C29.1054 29.9893 29.5011 29.9893 29.7452 29.7452C29.9893 29.5011 29.9893 29.1054 29.7452 28.8613L28.4194 27.5355C28.1753 27.2914 27.7796 27.2914 27.5355 27.5355C27.2914 27.7796 27.2914 28.1753 27.5355 28.4194L28.8613 29.7452Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M24 29C24.3452 29 24.625 29.2798 24.625 29.625V31.5C24.625 31.8452 24.3452 32.125 24 32.125C23.6548 32.125 23.375 31.8452 23.375 31.5V29.625C23.375 29.2798 23.6548 29 24 29Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M20.4646 28.4194C20.7087 28.1753 20.7087 27.7796 20.4646 27.5355C20.2205 27.2914 19.8248 27.2914 19.5807 27.5355L18.2549 28.8613C18.0108 29.1054 18.0108 29.5011 18.2549 29.7452C18.499 29.9893 18.8947 29.9893 19.1388 29.7452L20.4646 28.4194Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M19 24C19 24.3452 18.7202 24.625 18.375 24.625H16.5C16.1548 24.625 15.875 24.3452 15.875 24C15.875 23.6548 16.1548 23.375 16.5 23.375H18.375C18.7202 23.375 19 23.6548 19 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M19.5806 20.4644C19.8247 20.7085 20.2204 20.7085 20.4645 20.4644C20.7086 20.2204 20.7086 19.8246 20.4645 19.5805L19.1387 18.2547C18.8946 18.0106 18.4989 18.0106 18.2548 18.2547C18.0107 18.4988 18.0107 18.8945 18.2548 19.1386L19.5806 20.4644Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_61191"
+                                                x1="3.95122"
+                                                y1="50.6341"
+                                                x2="50.1951"
+                                                y2="-3.21951"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_61191"
+                                                x1="47.8537"
+                                                y1="-6.14634"
+                                                x2="3.95122"
+                                                y2="48"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_61191"
+                                                x1="2.08064"
+                                                y1="8.03226"
+                                                x2="41.8548"
+                                                y2="42"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_61191"
+                                                x1="49.1129"
+                                                y1="50.129"
+                                                x2="7.30645"
+                                                y2="20.5161"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Legal Guardian
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Stay compliant with property laws and
+                                regulations effortlessly.
+                            </p>
+                        </div>
+                        <!-- End-Card-4 -->
+                        <div
+                            style="
+                                background-image: url(./assets/img/Group4.png);
+                                background-position: center;
+                                background-repeat: no-repeat;
+                            "
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl col-span-2"
+                        >
+                            <div
+                                class="flex gap-5 items-center justify-between flex-col md:flex-row"
+                            >
+                                <p class="font-semibold text-2xl text-white">
+                                    Unlock the Value of Your Property Today
+                                </p>
+                                <button
+                                    class="pt-4.5 pb-4.5 pr-6 pl-6 bg-[#141414] border border-[#262626] rounded-[10px] text-white w-full md:w-auto cursor-pointer"
+                                >
+                                    Learn More
+                                </button>
+                            </div>
+                            <p class="text-[#999999]">
+                                Ready to unlock the true value of your property?
+                                Explore our Property Selling Service categories
+                                and let us help you achieve the best deal
+                                possible for your valuable asset.
+                            </p>
+                        </div>
+                        <!-- End-Card-5 -->
+                    </div>
+                </div>
+                <!-- End 2 -->
+                <div class="relative flex flex-col gap-5 mb-24 md:flex-row">
+                    <div class="flex flex-col gap-10 flex-1">
+                        <p
+                            class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                        >
+                            Smart Investments, Informed Decisions
+                        </p>
+                        <div class="flex flex-col gap-6">
+                            <p
+                                class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                            >
+                                Building a real estate portfolio requires a
+                                strategic approach.
+                            </p>
+                            <div
+                                style="
+                                    background-image: url(./assets/img/Group4.png);
+                                    background-position: center;
+                                    background-repeat: no-repeat;
+                                "
+                                class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl col-span-2"
+                            >
+                                <div
+                                    class="flex gap-5 items-center justify-between flex-col md:flex-row"
+                                >
+                                    <p
+                                        class="font-semibold text-2xl text-white"
+                                    >
+                                        Unlock the Value of Your Property Today
+                                    </p>
+                                </div>
+                                <p class="text-[#999999]">
+                                    Ready to unlock the true value of your
+                                    property? Explore our Property Selling
+                                    Service categories and let us help you
+                                    achieve the best deal possible for your
+                                    valuable asset.
+                                </p>
+                                <button
+                                    class="pt-4.5 pb-4.5 pr-6 pl-6 bg-[#141414] border border-[#262626] rounded-[10px] text-white w-full md:w-auto cursor-pointer"
+                                >
+                                    Learn More
+                                </button>
+                            </div>
+                            <!-- End-Card-5 -->
+                            <span class="absolute top-[-28px] left-[-28px]"
+                                ><img
+                                    src="./assets/img/Abstract Design.png"
+                                    alt="design"
+                            /></span>
+                        </div>
+                    </div>
+                    <div
+                        class="lg:grid lg:grid-cols-2 flex flex-col gap-2.5 flex-1 bg-[#1A1A1A] p-2.5 rounded-xl"
+                    >
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl bg-[#141414]"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="60"
+                                        height="60"
+                                        viewBox="0 0 60 60"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint0_linear_4_56196)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint1_linear_4_56196)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint2_linear_4_56196)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint3_linear_4_56196)"
+                                        />
+                                        <path
+                                            d="M36.375 20.25C35.3395 20.25 34.5 21.0895 34.5 22.125V37.875C34.5 38.9105 35.3395 39.75 36.375 39.75H37.125C38.1605 39.75 39 38.9105 39 37.875V22.125C39 21.0895 38.1605 20.25 37.125 20.25H36.375Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M27.75 26.625C27.75 25.5895 28.5895 24.75 29.625 24.75H30.375C31.4105 24.75 32.25 25.5895 32.25 26.625V37.875C32.25 38.9105 31.4105 39.75 30.375 39.75H29.625C28.5895 39.75 27.75 38.9105 27.75 37.875V26.625Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M21 31.125C21 30.0895 21.8395 29.25 22.875 29.25H23.625C24.6605 29.25 25.5 30.0895 25.5 31.125V37.875C25.5 38.9105 24.6605 39.75 23.625 39.75H22.875C21.8395 39.75 21 38.9105 21 37.875V31.125Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_56196"
+                                                x1="4.93903"
+                                                y1="63.2927"
+                                                x2="62.7439"
+                                                y2="-4.02439"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_56196"
+                                                x1="59.8171"
+                                                y1="-7.68292"
+                                                x2="4.93902"
+                                                y2="60"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_56196"
+                                                x1="3.20968"
+                                                y1="10.4839"
+                                                x2="51.8226"
+                                                y2="52"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_56196"
+                                                x1="60.6935"
+                                                y1="61.9355"
+                                                x2="9.59677"
+                                                y2="25.7419"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Market Insight
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Stay ahead of market trends with our expert
+                                Market Analysis. We provide in-depth insights
+                                into real estate market conditions
+                            </p>
+                        </div>
+                        <!-- End-Card-1 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl bg-[#141414]"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="60"
+                                        height="60"
+                                        viewBox="0 0 60 60"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint0_linear_4_56204)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint1_linear_4_56204)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint2_linear_4_56204)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint3_linear_4_56204)"
+                                        />
+                                        <path
+                                            d="M30.9633 20.286C30.8416 20.1227 30.6586 20.016 30.4565 19.9903C30.2545 19.9647 30.0506 20.0224 29.8919 20.1501C28.0218 21.6549 26.7174 23.838 26.3532 26.3266C25.6966 25.8507 25.12 25.2708 24.6476 24.6111C24.5176 24.4296 24.3136 24.3154 24.0909 24.2996C23.8683 24.2838 23.6502 24.368 23.4959 24.5292C21.9505 26.1447 21 28.3371 21 30.7499C21 35.7205 25.0294 39.7499 30 39.7499C34.9706 39.7499 39 35.7205 39 30.7499C39 27.089 36.8143 23.9402 33.6798 22.5343C32.5706 21.9928 31.6547 21.2131 30.9633 20.286ZM33.75 32.2503C33.75 34.3214 32.0711 36.0003 30 36.0003C27.9289 36.0003 26.25 34.3214 26.25 32.2503C26.25 31.841 26.3156 31.4469 26.4368 31.0782C27.0653 31.5428 27.7877 31.8876 28.5703 32.0789C28.7862 30.6781 29.4866 29.4372 30.4949 28.5327C32.3321 28.7749 33.75 30.347 33.75 32.2503Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_56204"
+                                                x1="4.93903"
+                                                y1="63.2927"
+                                                x2="62.7439"
+                                                y2="-4.02439"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_56204"
+                                                x1="59.8171"
+                                                y1="-7.68292"
+                                                x2="4.93902"
+                                                y2="60"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_56204"
+                                                x1="3.20968"
+                                                y1="10.4839"
+                                                x2="51.8226"
+                                                y2="52"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_56204"
+                                                x1="60.6935"
+                                                y1="61.9355"
+                                                x2="9.59677"
+                                                y2="25.7419"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    ROI Assessment
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Make investment decisions with confidence. Our
+                                ROI Assessment services evaluate the potential
+                                returns on your investments
+                            </p>
+                        </div>
+                        <!-- End-Card-2 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl bg-[#141414]"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="60"
+                                        height="60"
+                                        viewBox="0 0 60 60"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint0_linear_4_56213)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="59"
+                                            height="59"
+                                            rx="29.5"
+                                            stroke="url(#paint1_linear_4_56213)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint2_linear_4_56213)"
+                                        />
+                                        <rect
+                                            x="8.5"
+                                            y="8.5"
+                                            width="43"
+                                            height="43"
+                                            rx="21.5"
+                                            stroke="url(#paint3_linear_4_56213)"
+                                        />
+                                        <path
+                                            d="M30 18.75C25.4437 18.75 21.75 22.4437 21.75 27C21.75 30.0508 23.4063 32.7138 25.8652 34.1405C26.5506 34.5382 26.9799 35.1484 26.9993 35.7626C27.01 36.1013 27.2466 36.3908 27.5764 36.4687C27.9278 36.5518 28.2859 36.6171 28.6496 36.6639C28.9732 36.7055 29.2502 36.4462 29.2502 36.12V31.4589C28.9309 31.4236 28.618 31.366 28.3132 31.2875C27.9121 31.1843 27.6706 30.7754 27.7739 30.3743C27.8771 29.9731 28.286 29.7316 28.6871 29.8349C29.1059 29.9427 29.5458 30.0002 30.0002 30.0002C30.4546 30.0002 30.8944 29.9427 31.3132 29.8349C31.7144 29.7316 32.1233 29.9731 32.2265 30.3743C32.3298 30.7754 32.0883 31.1843 31.6871 31.2875C31.3823 31.366 31.0695 31.4236 30.7502 31.4589V36.1199C30.7502 36.4462 31.0272 36.7054 31.3508 36.6638C31.7144 36.6171 32.0723 36.5518 32.4236 36.4687C32.7534 36.3908 32.99 36.1013 33.0007 35.7626C33.0201 35.1484 33.4494 34.5382 34.1348 34.1405C36.5937 32.7138 38.25 30.0508 38.25 27C38.25 22.4437 34.5563 18.75 30 18.75Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M27.0131 37.8997C27.0903 37.4927 27.4828 37.2254 27.8898 37.3026C28.5727 37.4321 29.2781 37.5 30 37.5C30.7219 37.5 31.4273 37.4321 32.1102 37.3026C32.5172 37.2254 32.9097 37.4927 32.9869 37.8997C33.0641 38.3066 32.7967 38.6991 32.3898 38.7763C31.6151 38.9232 30.8162 39 30 39C29.1838 39 28.3849 38.9232 27.6102 38.7763C27.2033 38.6991 26.9359 38.3066 27.0131 37.8997Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M27.7541 40.344C27.7972 39.932 28.1661 39.633 28.578 39.6761C29.0451 39.7249 29.5195 39.75 30 39.75C30.4805 39.75 30.9549 39.7249 31.422 39.6761C31.8339 39.633 32.2028 39.932 32.2459 40.344C32.289 40.7559 31.99 41.1248 31.578 41.1679C31.0592 41.2222 30.5327 41.25 30 41.25C29.4673 41.25 28.9408 41.2222 28.422 41.1679C28.01 41.1248 27.711 40.7559 27.7541 40.344Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_56213"
+                                                x1="4.93903"
+                                                y1="63.2927"
+                                                x2="62.7439"
+                                                y2="-4.02439"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_56213"
+                                                x1="59.8171"
+                                                y1="-7.68292"
+                                                x2="4.93902"
+                                                y2="60"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_56213"
+                                                x1="3.20968"
+                                                y1="10.4839"
+                                                x2="51.8226"
+                                                y2="52"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_56213"
+                                                x1="60.6935"
+                                                y1="61.9355"
+                                                x2="9.59677"
+                                                y2="25.7419"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Customized Strategies
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Every investor is unique, and so are their
+                                goals. We develop Customized Investment
+                                Strategies tailored to your specific needs
+                            </p>
+                        </div>
+                        <!-- End-Card-3 -->
+                        <div
+                            class="p-12.5 gap-7.5 flex flex-col border border-[#262626] rounded-xl bg-[#141414]"
+                        >
+                            <div class="flex gap-5 items-center">
+                                <i
+                                    ><svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 48 48"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint0_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="0.5"
+                                            y="0.5"
+                                            width="47"
+                                            height="47"
+                                            rx="23.5"
+                                            stroke="url(#paint1_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint2_linear_4_61191)"
+                                        />
+                                        <rect
+                                            x="6.5"
+                                            y="6.5"
+                                            width="35"
+                                            height="35"
+                                            rx="17.5"
+                                            stroke="url(#paint3_linear_4_61191)"
+                                        />
+                                        <path
+                                            d="M24 15.875C24.3452 15.875 24.625 16.1548 24.625 16.5V18.375C24.625 18.7202 24.3452 19 24 19C23.6548 19 23.375 18.7202 23.375 18.375V16.5C23.375 16.1548 23.6548 15.875 24 15.875Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M20.25 24C20.25 21.9289 21.9289 20.25 24 20.25C26.0711 20.25 27.75 21.9289 27.75 24C27.75 26.0711 26.0711 27.75 24 27.75C21.9289 27.75 20.25 26.0711 20.25 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M29.7453 19.1386C29.9894 18.8945 29.9894 18.4988 29.7453 18.2547C29.5012 18.0107 29.1055 18.0107 28.8614 18.2547L27.5356 19.5806C27.2915 19.8246 27.2915 20.2204 27.5356 20.4644C27.7797 20.7085 28.1754 20.7085 28.4195 20.4644L29.7453 19.1386Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M32.125 24C32.125 24.3452 31.8452 24.625 31.5 24.625H29.625C29.2798 24.625 29 24.3452 29 24C29 23.6548 29.2798 23.375 29.625 23.375H31.5C31.8452 23.375 32.125 23.6548 32.125 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M28.8613 29.7452C29.1054 29.9893 29.5011 29.9893 29.7452 29.7452C29.9893 29.5011 29.9893 29.1054 29.7452 28.8613L28.4194 27.5355C28.1753 27.2914 27.7796 27.2914 27.5355 27.5355C27.2914 27.7796 27.2914 28.1753 27.5355 28.4194L28.8613 29.7452Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M24 29C24.3452 29 24.625 29.2798 24.625 29.625V31.5C24.625 31.8452 24.3452 32.125 24 32.125C23.6548 32.125 23.375 31.8452 23.375 31.5V29.625C23.375 29.2798 23.6548 29 24 29Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M20.4646 28.4194C20.7087 28.1753 20.7087 27.7796 20.4646 27.5355C20.2205 27.2914 19.8248 27.2914 19.5807 27.5355L18.2549 28.8613C18.0108 29.1054 18.0108 29.5011 18.2549 29.7452C18.499 29.9893 18.8947 29.9893 19.1388 29.7452L20.4646 28.4194Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M19 24C19 24.3452 18.7202 24.625 18.375 24.625H16.5C16.1548 24.625 15.875 24.3452 15.875 24C15.875 23.6548 16.1548 23.375 16.5 23.375H18.375C18.7202 23.375 19 23.6548 19 24Z"
+                                            fill="#A685FA"
+                                        />
+                                        <path
+                                            d="M19.5806 20.4644C19.8247 20.7085 20.2204 20.7085 20.4645 20.4644C20.7086 20.2204 20.7086 19.8246 20.4645 19.5805L19.1387 18.2547C18.8946 18.0106 18.4989 18.0106 18.2548 18.2547C18.0107 18.4988 18.0107 18.8945 18.2548 19.1386L19.5806 20.4644Z"
+                                            fill="#A685FA"
+                                        />
+                                        <defs>
+                                            <linearGradient
+                                                id="paint0_linear_4_61191"
+                                                x1="3.95122"
+                                                y1="50.6341"
+                                                x2="50.1951"
+                                                y2="-3.21951"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint1_linear_4_61191"
+                                                x1="47.8537"
+                                                y1="-6.14634"
+                                                x2="3.95122"
+                                                y2="48"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint2_linear_4_61191"
+                                                x1="2.08064"
+                                                y1="8.03226"
+                                                x2="41.8548"
+                                                y2="42"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.323723"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                            <linearGradient
+                                                id="paint3_linear_4_61191"
+                                                x1="49.1129"
+                                                y1="50.129"
+                                                x2="7.30645"
+                                                y2="20.5161"
+                                                gradientUnits="userSpaceOnUse"
+                                            >
+                                                <stop stop-color="#A685FA" />
+                                                <stop
+                                                    offset="0.576615"
+                                                    stop-color="#A685FA"
+                                                    stop-opacity="0"
+                                                />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </i>
+                                <p class="font-semibold text-2xl text-white">
+                                    Diversification Mastery
+                                </p>
+                            </div>
+                            <p class="text-[#999999]">
+                                Diversify your real estate portfolio
+                                effectively. Our experts guide you in spreading
+                                your investments across various property types
+                                and locations
+                            </p>
+                        </div>
+                        <!-- End-Card-4 -->
+                    </div>
+                </div>
+                <!-- End 3 -->
+            </div>
+            <!-- End 3 -->
+            <div
+                class="mb-16 lg:mb-24 border boder-[#262626] px-4 md:px-10 xl:px-0 py-10 lg:py-0"
+                style="
+                    background-image: url(&quot;./assets/img/Abstract Design1.png&quot;);
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                "
+            >
+                <div
+                    class="flex flex-col lg:flex-row justify-between gap-6 w-full lg:w-[1596px] m-auto"
+                >
+                    <div class="flex flex-col gap-3.5 w-full lg:w-288.5">
+                        <p
+                            class="text-white font-semibold text-3xl md:text-4xl lg:text-5xl leading-[150%]"
+                        >
+                            Start Your Real Estate Journey Today
+                        </p>
+                        <p
+                            class="text-[#999999] text-base lg:text-lg font-medium leading-[150%]"
+                        >
+                            Your dream property is just a click away. Whether
+                            you're looking for a new home, a strategic
+                            investment, or expert real estate advice, Estatein
+                            is here to assist you every step of the way. Take
+                            the first step towards your real estate goals and
+                            explore our available properties or get in touch
+                            with our team for personalized assistance.
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <a
+                            href="Property.html"
+                            class="bg-[#703BF7] text-white text-lg pt-4.5 pb-4.5 pr-6 pl-6 rounded-[10px] cursor-pointer w-full sm:w-fit shrink-0"
+                        >
+                            Explore Properties
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto mb-16 lg:mb-24 px-4 md:px-10 xl:px-0"
+            >
+                <div class="flex flex-col gap-7 w-full lg:w-134.5">
+                    <img
+                        class="mr-auto"
+                        src="./assets/img/Logo.png"
+                        alt="logo"
+                    />
+
+                    <div
+                        class="pt-4.5 pb-4.5 pr-6 pl-6 border border-[#262626] rounded-xl"
+                    >
+                        <form class="flex items-center gap-2.5" action="#!">
+                            <label for="Email"
+                                ><svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M17 7H18V8C18 8.26522 18.1054 8.51957 18.2929 8.70711C18.4804 8.89464 18.7348 9 19 9C19.2652 9 19.5196 8.89464 19.7071 8.70711C19.8946 8.51957 20 8.26522 20 8V7H21C21.2652 7 21.5196 6.89464 21.7071 6.70711C21.8946 6.51957 22 6.26522 22 6C22 5.73478 21.8946 5.48043 21.7071 5.29289C21.5196 5.10536 21.2652 5 21 5H20V4C20 3.73478 19.8946 3.48043 19.7071 3.29289C19.5196 3.10536 19.2652 3 19 3C18.7348 3 18.4804 3.10536 18.2929 3.29289C18.1054 3.48043 18 3.73478 18 4V5H17C16.7348 5 16.4804 5.10536 16.2929 5.29289C16.1054 5.48043 16 5.73478 16 6C16 6.26522 16.1054 6.51957 16.2929 6.70711C16.4804 6.89464 16.7348 7 17 7ZM21 11C20.7348 11 20.4804 11.1054 20.2929 11.2929C20.1054 11.4804 20 11.7348 20 12V18C20 18.2652 19.8946 18.5196 19.7071 18.7071C19.5196 18.8946 19.2652 19 19 19H5C4.73478 19 4.48043 18.8946 4.29289 18.7071C4.10536 18.5196 4 18.2652 4 18V8.41L9.88 14.3C10.4425 14.8618 11.205 15.1774 12 15.1774C12.795 15.1774 13.5575 14.8618 14.12 14.3L16.59 11.83C16.7783 11.6417 16.8841 11.3863 16.8841 11.12C16.8841 10.8537 16.7783 10.5983 16.59 10.41C16.4017 10.2217 16.1463 10.1159 15.88 10.1159C15.6137 10.1159 15.3583 10.2217 15.17 10.41L12.7 12.88C12.5131 13.0632 12.2618 13.1659 12 13.1659C11.7382 13.1659 11.4869 13.0632 11.3 12.88L5.41 7H13C13.2652 7 13.5196 6.89464 13.7071 6.70711C13.8946 6.51957 14 6.26522 14 6C14 5.73478 13.8946 5.48043 13.7071 5.29289C13.5196 5.10536 13.2652 5 13 5H5C4.20435 5 3.44129 5.31607 2.87868 5.87868C2.31607 6.44129 2 7.20435 2 8V18C2 18.7956 2.31607 19.5587 2.87868 20.1213C3.44129 20.6839 4.20435 21 5 21H19C19.7956 21 20.5587 20.6839 21.1213 20.1213C21.6839 19.5587 22 18.7956 22 18V12C22 11.7348 21.8946 11.4804 21.7071 11.2929C21.5196 11.1054 21.2652 11 21 11Z"
+                                        fill="#999999"
+                                    />
+                                </svg>
+                            </label>
+                            <input
+                                class="outline-0 text-[#999999] flex-1 min-w-0 bg-transparent placeholder:text-[#999999]"
+                                id="Email"
+                                type="email"
+                                placeholder="Enter your Email"
+                                autocomplete="off"
+                                required
+                            />
+                            <button class="cursor-pointer shrink-0">
+                                <svg
+                                    width="30"
+                                    height="30"
+                                    viewBox="0 0 30 30"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M26.7843 3.22287C26.1593 2.58412 25.2343 2.34787 24.3718 2.59787L4.25928 8.40912C3.34928 8.66162 2.70428 9.38287 2.53053 10.2979C2.35303 11.2304 2.97303 12.4154 3.78303 12.9104L10.0718 16.7504C10.7168 17.1454 11.5493 17.0466 12.083 16.5116L19.2843 9.31037C19.6468 8.93412 20.2468 8.93412 20.6093 9.31037C20.9718 9.67162 20.9718 10.2604 20.6093 10.6354L13.3955 17.8366C12.8605 18.3716 12.7605 19.2016 13.1543 19.8479L16.9968 26.1604C17.4468 26.9091 18.2218 27.3354 19.0718 27.3354C19.1718 27.3354 19.2843 27.3354 19.3843 27.3216C20.3593 27.1979 21.1343 26.5341 21.4218 25.5966L27.3843 5.63537C27.6468 4.78537 27.4093 3.86037 26.7843 3.22287Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        opacity="0.4"
+                                        d="M11.8142 23.928C12.1792 24.2942 12.1792 24.888 11.8142 25.2542L10.1067 26.9605C9.92424 27.1442 9.68424 27.2355 9.44424 27.2355C9.20424 27.2355 8.96424 27.1442 8.78174 26.9605C8.41549 26.5942 8.41549 26.0017 8.78174 25.6355L10.488 23.928C10.8542 23.563 11.448 23.563 11.8142 23.928ZM10.8346 19.193C11.1996 19.5592 11.1996 20.153 10.8346 20.5192L9.12712 22.2255C8.94461 22.4092 8.70461 22.5005 8.46461 22.5005C8.22461 22.5005 7.98462 22.4092 7.80212 22.2255C7.43587 21.8592 7.43587 21.2667 7.80212 20.9005L9.50836 19.193C9.87461 18.828 10.4684 18.828 10.8346 19.193ZM6.13312 17.7025C6.49812 18.0687 6.49812 18.6625 6.13312 19.0287L4.42562 20.735C4.24312 20.9187 4.00312 21.01 3.76312 21.01C3.52312 21.01 3.28312 20.9187 3.10062 20.735C2.73437 20.3687 2.73437 19.7762 3.10062 19.41L4.80687 17.7025C5.17312 17.3375 5.76687 17.3375 6.13312 17.7025Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div
+                    class="grid grid-cols-2 md:grid-cols-3 lg:flex lg:justify-between gap-8 flex-1"
+                >
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-lg leading-6">Home</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Hero Section</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Features</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Properties</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Testimonials</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >FAQ’s</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">About Us</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Story</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >How It Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Team</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Clients</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Properties
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Portfolio</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Categories</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">Services</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Valuation Mastery</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Strategic Marketing</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Negotiation Wizardry</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Closing Success</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Property Management</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Contact Us
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Contact Form</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Offices</a
+                        >
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-[#1A1A1A] pt-4 pb-4 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div
+                    class="flex flex-col-reverse lg:flex-row items-center justify-between gap-4 w-full lg:w-[1596px] m-auto"
+                >
+                    <div
+                        class="flex flex-col sm:flex-row gap-4 sm:gap-9 items-center justify-center text-center"
+                    >
+                        <p class="text-white text-base lg:text-2xl leading-6">
+                            @2023 Estatein. All Rights Reserved.
+                        </p>
+                        <p class="text-white text-base lg:text-lg leading-6">
+                            Terms & Conditions
+                        </p>
+                    </div>
+                    <div class="flex gap-2.5">
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M15.7442 3.98403H18.0002V0.168036C16.9079 0.0544523 15.8104 -0.00162514 14.7122 3.58369e-05C11.4482 3.58369e-05 9.21622 1.99203 9.21622 5.64003V8.78402H5.53223V13.056H9.21622V24H13.6322V13.056H17.3042L17.8562 8.78402H13.6322V6.06003C13.6322 4.80003 13.9682 3.98403 15.7442 3.98403Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M20.4701 2.00014H3.53006C3.33964 1.9975 3.15056 2.03239 2.97362 2.10282C2.79669 2.17326 2.63536 2.27786 2.49886 2.41065C2.36235 2.54344 2.25334 2.70182 2.17805 2.87675C2.10276 3.05167 2.06267 3.23972 2.06006 3.43014V20.5701C2.06267 20.7606 2.10276 20.9486 2.17805 21.1235C2.25334 21.2985 2.36235 21.4568 2.49886 21.5896C2.63536 21.7224 2.79669 21.827 2.97362 21.8975C3.15056 21.9679 3.33964 22.0028 3.53006 22.0001H20.4701C20.6605 22.0028 20.8496 21.9679 21.0265 21.8975C21.2034 21.827 21.3648 21.7224 21.5013 21.5896C21.6378 21.4568 21.7468 21.2985 21.8221 21.1235C21.8974 20.9486 21.9375 20.7606 21.9401 20.5701V3.43014C21.9375 3.23972 21.8974 3.05167 21.8221 2.87675C21.7468 2.70182 21.6378 2.54344 21.5013 2.41065C21.3648 2.27786 21.2034 2.17326 21.0265 2.10282C20.8496 2.03239 20.6605 1.9975 20.4701 2.00014V2.00014ZM8.09006 18.7401H5.09006V9.74014H8.09006V18.7401ZM6.59006 8.48014C6.17632 8.48014 5.77953 8.31578 5.48697 8.02323C5.19442 7.73067 5.03006 7.33388 5.03006 6.92014C5.03006 6.5064 5.19442 6.10961 5.48697 5.81705C5.77953 5.5245 6.17632 5.36014 6.59006 5.36014C6.80975 5.33522 7.03224 5.35699 7.24293 5.42402C7.45363 5.49105 7.6478 5.60183 7.81272 5.7491C7.97763 5.89637 8.10958 6.07682 8.19993 6.27862C8.29028 6.48043 8.33698 6.69904 8.33698 6.92014C8.33698 7.14124 8.29028 7.35985 8.19993 7.56166C8.10958 7.76346 7.97763 7.94391 7.81272 8.09118C7.6478 8.23845 7.45363 8.34923 7.24293 8.41626C7.03224 8.48329 6.80975 8.50505 6.59006 8.48014V8.48014ZM18.9101 18.7401H15.9101V13.9101C15.9101 12.7001 15.4801 11.9101 14.3901 11.9101C14.0527 11.9126 13.7242 12.0184 13.4489 12.2133C13.1735 12.4082 12.9645 12.6828 12.8501 13.0001C12.7718 13.2352 12.7379 13.4827 12.7501 13.7301V18.7301H9.75006C9.75006 18.7301 9.75006 10.5501 9.75006 9.73014H12.7501V11.0001C13.0226 10.5272 13.419 10.1377 13.8965 9.87334C14.374 9.60902 14.9146 9.47999 15.4601 9.50014C17.4601 9.50014 18.9101 10.7901 18.9101 13.5601V18.7401Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M22 5.80021C21.2483 6.1263 20.4534 6.34187 19.64 6.44021C20.4982 5.92753 21.1413 5.12099 21.45 4.17021C20.6436 4.65027 19.7608 4.98851 18.84 5.17021C18.2245 4.50278 17.405 4.05851 16.5098 3.90706C15.6147 3.75562 14.6945 3.90557 13.8938 4.3334C13.093 4.76123 12.4569 5.44274 12.0852 6.27105C11.7135 7.09935 11.6273 8.0276 11.84 8.91021C10.2094 8.82774 8.61444 8.40316 7.15865 7.66407C5.70287 6.92498 4.41885 5.8879 3.39 4.62021C3.02914 5.25038 2.83952 5.96403 2.84 6.69021C2.83872 7.36459 3.00422 8.02883 3.32176 8.62377C3.63929 9.21872 4.09902 9.72592 4.66 10.1002C4.00798 10.0825 3.36989 9.90751 2.8 9.59021V9.64021C2.80489 10.5851 3.13599 11.4993 3.73731 12.2282C4.33864 12.957 5.17326 13.4559 6.1 13.6402C5.74326 13.7488 5.37287 13.806 5 13.8102C4.74189 13.8072 4.48442 13.7838 4.23 13.7402C4.49391 14.553 5.00462 15.2634 5.69107 15.7724C6.37753 16.2814 7.20558 16.5638 8.06 16.5802C6.6172 17.7155 4.83588 18.3351 3 18.3402C2.66574 18.3413 2.33174 18.3213 2 18.2802C3.87443 19.4905 6.05881 20.1329 8.29 20.1302C9.82969 20.1462 11.3571 19.8552 12.7831 19.2743C14.2091 18.6934 15.505 17.8341 16.5952 16.7467C17.6854 15.6593 18.548 14.3656 19.1326 12.9411C19.7172 11.5166 20.012 9.98994 20 8.45021C20 8.28021 20 8.10021 20 7.92021C20.7847 7.33502 21.4615 6.61763 22 5.80021V5.80021Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M23 9.70998C23.0495 8.27864 22.7365 6.858 22.09 5.57998C21.6514 5.05558 21.0427 4.70169 20.37 4.57998C17.5875 4.32751 14.7936 4.22403 12 4.26998C9.21667 4.22194 6.43274 4.32208 3.66003 4.56998C3.11185 4.6697 2.60454 4.92683 2.20003 5.30998C1.30003 6.13998 1.20003 7.55998 1.10003 8.75998C0.954939 10.9175 0.954939 13.0824 1.10003 15.24C1.12896 15.9154 1.22952 16.5858 1.40003 17.24C1.5206 17.745 1.76455 18.2123 2.11003 18.6C2.51729 19.0034 3.03641 19.2752 3.60003 19.38C5.75594 19.6461 7.92824 19.7564 10.1 19.71C13.6 19.76 16.67 19.71 20.3 19.43C20.8775 19.3316 21.4112 19.0595 21.83 18.65C22.11 18.3699 22.3191 18.0271 22.44 17.65C22.7977 16.5526 22.9733 15.4041 22.96 14.25C23 13.69 23 10.31 23 9.70998ZM9.74003 14.85V8.65998L15.66 11.77C14 12.69 11.81 13.73 9.74003 14.85Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

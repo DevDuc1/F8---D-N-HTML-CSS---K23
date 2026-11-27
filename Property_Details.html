@@ -1,0 +1,1807 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./src/output.css" />
+        <title>Property Details Page</title>
+    </head>
+    <body class="bg-[#141414] font-urbanist overflow-x-hidden">
+        <header class="flex flex-col bg-[#1A1A1A]">
+            <div
+                style="
+                    background-image: url(&quot;./assets/img/Group.png&quot;);
+                "
+                class="relative flex items-center justify-center lg:grid lg:grid-cols-3 gap-2.5 pt-3.5 pb-3.5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40 border-b border-b-[#262626] has-checked:hidden"
+            >
+                <input id="closeCheck" type="checkbox" class="opacity-0" />
+                <div
+                    class="text-white justify-center items-center flex flex-wrap text-sm md:text-base text-center lg:col-start-2 pr-6 lg:pr-0"
+                >
+                    <p class="inline mr-1">
+                        ✨Discover Your Dream Property with Estatein
+                    </p>
+                    <a class="underline cursor-pointer" href="#!">Learn More</a>
+                </div>
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-3 md:right-8"
+                >
+                    <label
+                        for="closeCheck"
+                        class="cursor-pointer h-6 w-6 rounded-[50%] bg-[#303030] flex items-center justify-center"
+                    >
+                        <svg
+                            width="10"
+                            height="10"
+                            viewBox="0 0 10 10"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M0.5 9.5L9.5 0.500001M0.5 0.5L9.5 9.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke="white"
+                            />
+                        </svg>
+                    </label>
+                </div>
+            </div>
+            <div
+                class="flex items-center justify-between lg:grid lg:grid-cols-3 lg:justify-center lg:items-center pt-5 pb-5 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div class="flex">
+                    <a href="index.html"
+                        ><img
+                            class="md:w-[113.33px] lg:w-40"
+                            src="./assets/img/Logo.png"
+                            alt="Logo"
+                        />
+                    </a>
+                </div>
+                <nav class="hidden lg:block md:block">
+                    <ul
+                        class="flex gap-7 text-white justify-center lg:text-[18px] md:text-[12px] items-center"
+                    >
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="About.html">About Us</a>
+                        </li>
+                        <li>
+                            <a
+                                class="bg-[#141414] pt-3.5 pb-3.5 pr-6 pl-6 border border-[#262626] rounded-[10px]"
+                                v
+                                href="Property.html"
+                                >Properties</a
+                            >
+                        </li>
+                        <li><a href="Services.html">Services</a></li>
+                    </ul>
+                </nav>
+                <div class="md:hidden flex justify-end cursor-pointer">
+                    <svg
+                        width="28"
+                        height="28"
+                        viewBox="0 0 28 28"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <path
+                            d="M3.5 7.875C3.5 7.39175 3.89175 7 4.375 7H23.625C24.1082 7 24.5 7.39175 24.5 7.875C24.5 8.35825 24.1082 8.75 23.625 8.75H4.375C3.89175 8.75 3.5 8.35825 3.5 7.875ZM3.5 14C3.5 13.5168 3.89175 13.125 4.375 13.125H23.625C24.1082 13.125 24.5 13.5168 24.5 14C24.5 14.4832 24.1082 14.875 23.625 14.875H4.375C3.89175 14.875 3.5 14.4832 3.5 14ZM13.125 20.125C13.125 19.6418 13.5168 19.25 14 19.25H23.625C24.1082 19.25 24.5 19.6418 24.5 20.125C24.5 20.6082 24.1082 21 23.625 21H14C13.5168 21 13.125 20.6082 13.125 20.125Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="white"
+                        />
+                    </svg>
+                </div>
+                <div class="hidden md:flex md:justify-end">
+                    <a
+                        href="Contact.html"
+                        class="lg:pt-3.5 lg:pb-3.5 lg:pr-5 lg:pl-5 lg:text-white lg:bg-[#141414] lg:border lg:border-[#262626] lg:rounded-lg lg:justify-end lg:cursor-pointer md:pt-3.5 md:pb-3.5 md:pr-5 md:pl-5 md:text-white md:bg-[#141414] md:border md:border-[#262626] md:rounded-lg md:justify-end md:cursor-pointer"
+                    >
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div
+                class="md:relative gap-10 pt-12 pb-12 pr-4 pl-4 md:pt-25 md:pb-32.5 md:pr-50 md:pl-20 mb-11 lg:pt-37.5 lg:pb-40 lg:pr-100 lg:pl-40"
+            >
+                <div
+                    class="text-white flex flex-col gap-6 flex-1 justify-center pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-0"
+                >
+                    <p
+                        class="relative text-3xl md:text-5xl lg:text-6xl leading-[120%] font-urbanist font-semibold md:hidden"
+                    >
+                        Seaside Serenity Villa
+                    </p>
+                    <div class="flex gap-5 text-white md:hidden">
+                        <div
+                            class="flex gap-1 p-2 border border-[#262626] rounded-m items-center"
+                        >
+                            <i
+                                ><svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M9.61646 18.6259C9.64163 18.6405 9.66141 18.6517 9.67542 18.6596L9.69869 18.6726C9.88441 18.7745 10.1148 18.7738 10.3007 18.6729L10.3246 18.6596C10.3386 18.6517 10.3584 18.6405 10.3835 18.6259C10.4339 18.5967 10.5058 18.5542 10.5963 18.4985C10.7771 18.3872 11.0323 18.223 11.3372 18.0076C11.9459 17.5776 12.7581 16.9395 13.5721 16.1061C15.1922 14.4474 16.875 11.9551 16.875 8.75C16.875 4.95304 13.797 1.875 10 1.875C6.20304 1.875 3.125 4.95304 3.125 8.75C3.125 11.9551 4.80777 14.4474 6.42788 16.1061C7.24188 16.9395 8.05409 17.5776 8.66282 18.0076C8.96771 18.223 9.22295 18.3872 9.40375 18.4985C9.49419 18.5542 9.56612 18.5967 9.61646 18.6259ZM10 11.25C11.3807 11.25 12.5 10.1307 12.5 8.75C12.5 7.36929 11.3807 6.25 10 6.25C8.61929 6.25 7.5 7.36929 7.5 8.75C7.5 10.1307 8.61929 11.25 10 11.25Z"
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        fill="white"
+                                    />
+                                </svg>
+                            </i>
+                            <p>Malibu, California</p>
+                        </div>
+                        <div
+                            class="flex gap-1 items-center text-white font-semibold text-lg"
+                        >
+                            <p>
+                                <span class="text-[#999999] text-[14px]"
+                                    >Price</span
+                                >
+                                $1,250,000
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hidden md:flex md:justify-between">
+                        <div class="flex gap-5 text-white items-center">
+                            <p class="font-semibold text-3xl">
+                                Seaside Serenity Villa
+                            </p>
+                            <div
+                                class="flex gap-1.5 border boder-[#262626] p-2.5 rounded-lg"
+                            >
+                                <i
+                                    ><svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 20 20"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M9.61646 18.6259C9.64163 18.6405 9.66141 18.6517 9.67542 18.6596L9.69869 18.6726C9.88441 18.7745 10.1148 18.7738 10.3007 18.6729L10.3246 18.6596C10.3386 18.6517 10.3584 18.6405 10.3835 18.6259C10.4339 18.5967 10.5058 18.5542 10.5963 18.4985C10.7771 18.3872 11.0323 18.223 11.3372 18.0076C11.9459 17.5776 12.7581 16.9395 13.5721 16.1061C15.1922 14.4474 16.875 11.9551 16.875 8.75C16.875 4.95304 13.797 1.875 10 1.875C6.20304 1.875 3.125 4.95304 3.125 8.75C3.125 11.9551 4.80777 14.4474 6.42788 16.1061C7.24188 16.9395 8.05409 17.5776 8.66282 18.0076C8.96771 18.223 9.22295 18.3872 9.40375 18.4985C9.49419 18.5542 9.56612 18.5967 9.61646 18.6259ZM10 11.25C11.3807 11.25 12.5 10.1307 12.5 8.75C12.5 7.36929 11.3807 6.25 10 6.25C8.61929 6.25 7.5 7.36929 7.5 8.75C7.5 10.1307 8.61929 11.25 10 11.25Z"
+                                            fill-rule="evenodd"
+                                            clip-rule="evenodd"
+                                            fill="white"
+                                        /></svg
+                                ></i>
+                                <p class="text-[18px]">Malibu, California</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-0.5">
+                            <p class="text-[#999999] text-lg">Price</p>
+                            <p class="text-white font-semibold text-2xl">
+                                $1,250,000
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col"></div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div
+                    class="flex flex-col gap-7 p-12.5 border border-[#262626] bg-[#1A1A1A] rounded-xl"
+                >
+                    <div
+                        class="flex md:flex-row md:gap-7.5 md:order-2 relative"
+                    >
+                        <img
+                            class="flex md:flex-1 min-w-0"
+                            src="./assets/img/Image8.png"
+                            alt="Image8"
+                        />
+                        <img
+                            class="hidden md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image9.png"
+                            alt="Image9"
+                        />
+                    </div>
+                    <div
+                        class="flex gap-5 p-5 border border-[#262626] bg-[#141414] rounded-xl md:order-1 relative"
+                    >
+                        <img
+                            class="flex md:flex-1 min-w-0"
+                            src="./assets/img/Image8.png"
+                            alt="Image8"
+                        />
+                        <img
+                            class="opacity-10 flex md:flex-1 min-w-0"
+                            src="./assets/img/Image10.png"
+                            alt="Image10"
+                        />
+                        <img
+                            class="opacity-10 flex md:flex-1 min-w-0"
+                            src="./assets/img/Image11.png"
+                            alt="Image11"
+                        />
+                        <img
+                            class="opacity-10 flex md:flex-1 min-w-0"
+                            src="./assets/img/Image12.png"
+                            alt="Image12"
+                        />
+                        <img
+                            class="hidden opacity-10 md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image13.png"
+                            alt="Image13"
+                        />
+                        <img
+                            class="hidden opacity-10 md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image14.png"
+                            alt="Image14"
+                        />
+                        <img
+                            class="hidden opacity-10 md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image15.png"
+                            alt="Image15"
+                        />
+                        <img
+                            class="hidden opacity-10 md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image16.png"
+                            alt="Image16"
+                        />
+                        <img
+                            class="hidden opacity-10 md:flex md:flex-1 min-w-0"
+                            src="./assets/img/Image17.png"
+                            alt="Image17"
+                        />
+                    </div>
+                    <div
+                        class="p-2 bg-[#141414] rounded-[100px] flex justify-between items-center md:order-3"
+                    >
+                        <button
+                            class="border border-[#262626] p-2.5 w-11 h-11 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M20.4004 12.0001C20.4004 12.4971 19.9974 12.9001 19.5004 12.9001L6.73489 12.9L11.7242 17.6513C12.0825 17.9958 12.0937 18.5656 11.7491 18.9238C11.4046 19.2821 10.8349 19.2933 10.4766 18.9488L3.87659 12.6488C3.70012 12.4791 3.60039 12.2449 3.60039 12C3.60039 11.7552 3.70012 11.521 3.87659 11.3513L10.4766 5.0513C10.8349 4.70679 11.4046 4.71796 11.7491 5.07625C12.0937 5.43455 12.0825 6.00429 11.7242 6.3488L6.73489 11.1L19.5004 11.1001C19.9974 11.1001 20.4004 11.503 20.4004 12.0001Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="#808080"
+                                />
+                            </svg>
+                        </button>
+                        <div class="flex gap-0.75">
+                            <div
+                                class="bg-[#703BF7] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                            <div
+                                class="bg-[#4D4D4D] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                            <div
+                                class="bg-[#4D4D4D] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                            <div
+                                class="bg-[#4D4D4D] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                            <div
+                                class="bg-[#4D4D4D] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                            <div
+                                class="bg-[#4D4D4D] rounded-[60px] w-2.5 h-1"
+                            ></div>
+                        </div>
+                        <button
+                            class="border border-[#262626] p-2.5 w-11 h-11 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M3.59961 11.9999C3.59961 11.5029 4.00255 11.0999 4.49961 11.0999L17.2651 11.0999L12.2758 6.3487C11.9175 6.00418 11.9063 5.43445 12.2509 5.07615C12.5954 4.71786 13.1651 4.70669 13.5234 5.0512L20.1234 11.3512C20.2999 11.5209 20.3996 11.7551 20.3996 11.9999C20.3996 12.2448 20.2999 12.479 20.1234 12.6487L13.5234 18.9487C13.1651 19.2932 12.5954 19.282 12.2509 18.9237C11.9063 18.5655 11.9175 17.9957 12.2758 17.6512L17.2651 12.8999L4.49961 12.8999C4.00255 12.8999 3.59961 12.497 3.59961 11.9999Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="white"
+                                />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <!-- End 1 -->
+                <div class="flex flex-col gap-5">
+                    <div class="flex flex-col gap-5 md:flex-row">
+                        <div
+                            class="p-5 border border-[#262626] rounded-[10px] flex flex-col gap-5 flex-1"
+                        >
+                            <div class="flex flex-col gap-1.5">
+                                <p class="text-white font-semibold text-[18px]">
+                                    Description
+                                </p>
+                                <p class="text-[#999999] text-[14px]">
+                                    Discover your own piece of paradise with the
+                                    Seaside Serenity Villa. T With an open floor
+                                    plan, breathtaking ocean views from every
+                                    room, and direct access to a pristine sandy
+                                    beach, this property is the epitome of
+                                    coastal living.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-t-[#262626]">
+                                <div class="flex justify-between gap-5">
+                                    <div class="flex flex-col gap-1.5">
+                                        <div class="flex gap-1">
+                                            <i
+                                                ><svg
+                                                    width="20"
+                                                    height="20"
+                                                    viewBox="0 0 20 20"
+                                                    fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                >
+                                                    <g
+                                                        clip-path="url(#clip0_4_62830)"
+                                                    >
+                                                        <g
+                                                            clip-path="url(#clip1_4_62830)"
+                                                        >
+                                                            <path
+                                                                d="M10.0119 17.4597C7.01369 17.4597 4.01627 17.4597 1.01806 17.4597C0.714934 17.4597 0.574786 17.5984 0.574786 17.8977C0.574786 17.9752 0.578723 18.0527 0.573999 18.1295C0.5677 18.2225 0.558252 18.3155 0.54093 18.4062C0.476368 18.7372 0.159068 19.0023 -0.220432 18.9984C-0.601507 18.9946 -0.917233 18.7116 -0.974709 18.3481C-0.988094 18.2628 -0.99518 18.1752 -0.99518 18.0891C-0.995967 16.3279 -1.00778 14.5659 -0.991243 12.8046C-0.981795 11.7783 -0.602295 10.8853 0.125212 10.1419C0.566913 9.69069 1.09207 9.36976 1.69282 9.16511C2.16522 9.00465 2.65338 8.95581 3.15098 8.95581C7.76246 8.95736 12.3739 8.95348 16.9854 8.95891C18.3365 8.96046 19.4309 9.4969 20.2419 10.5636C20.6403 11.0884 20.8781 11.6845 20.9592 12.3357C20.9867 12.555 20.9985 12.7783 20.9993 13C21.0025 14.7101 21.0017 16.4202 21.0009 18.1302C21.0009 18.3977 20.934 18.6411 20.7104 18.8178C20.4741 19.0046 20.2104 19.0535 19.9293 18.9395C19.66 18.8295 19.49 18.6271 19.4514 18.338C19.4317 18.1922 19.4341 18.0426 19.4301 17.8953C19.4238 17.6574 19.3238 17.5139 19.1239 17.4698C19.0798 17.4597 19.0333 17.4605 18.9876 17.4605C15.9965 17.4605 13.0054 17.4605 10.0135 17.4605L10.0119 17.4597Z"
+                                                                fill="#999999"
+                                                            />
+                                                            <path
+                                                                d="M9.90295 2C11.8477 2 13.7916 2 15.7356 2C16.3867 2 16.9954 2.14341 17.5205 2.53953C18.1961 3.04884 18.5905 3.71938 18.6236 4.56124C18.6519 5.27519 18.6393 5.9907 18.6425 6.70543C18.6448 7.16589 18.6425 7.62636 18.6425 8.08682C18.6425 8.12791 18.6401 8.17132 18.6291 8.21085C18.5952 8.33566 18.5267 8.38527 18.3976 8.36124C18.2567 8.33488 18.1205 8.27829 17.9795 8.26279C17.6481 8.22713 17.3158 8.20233 16.9828 8.18527C16.7607 8.17364 16.6922 8.13411 16.6607 7.91938C16.56 7.23876 15.9198 6.62636 15.101 6.63566C14.1877 6.64574 13.2744 6.63798 12.3618 6.63798C11.6824 6.63798 11.1021 7.03643 10.8714 7.66434C10.8383 7.75426 10.8257 7.85194 10.8084 7.94651C10.7761 8.11628 10.7123 8.17984 10.5407 8.18217C10.1809 8.18605 9.82028 8.18605 9.46046 8.18217C9.29512 8.18062 9.22977 8.11628 9.19985 7.92791C9.15812 7.66357 9.05419 7.42791 8.88413 7.22093C8.57627 6.84574 8.17788 6.64186 7.68657 6.63953C6.74412 6.63488 5.80167 6.63721 4.85843 6.63876C4.06636 6.63953 3.44672 7.24884 3.34594 7.91783C3.31366 8.13411 3.24831 8.17209 3.02628 8.18605C2.65859 8.21008 2.2909 8.24419 1.924 8.28295C1.8114 8.29457 1.70354 8.34264 1.59174 8.36124C1.47127 8.38062 1.41537 8.34031 1.38151 8.22403C1.36813 8.17829 1.36183 8.12946 1.36183 8.0814C1.36104 6.97674 1.34608 5.87209 1.36498 4.76744C1.38466 3.61163 1.92714 2.76202 2.98849 2.24806C3.40893 2.04574 3.8648 2 4.32618 2C6.18511 2 8.04403 2 9.90295 2Z"
+                                                                fill="#999999"
+                                                            />
+                                                        </g>
+                                                    </g>
+                                                    <defs>
+                                                        <clipPath
+                                                            id="clip0_4_62830"
+                                                        >
+                                                            <rect
+                                                                width="20"
+                                                                height="20"
+                                                                fill="white"
+                                                            />
+                                                        </clipPath>
+                                                        <clipPath
+                                                            id="clip1_4_62830"
+                                                        >
+                                                            <rect
+                                                                width="22"
+                                                                height="17"
+                                                                fill="white"
+                                                                transform="translate(-1 2)"
+                                                            />
+                                                        </clipPath>
+                                                    </defs>
+                                                </svg>
+                                            </i>
+                                            <p
+                                                class="text-[#999999] text-[14px]"
+                                            >
+                                                Bedrooms
+                                            </p>
+                                        </div>
+                                        <div
+                                            class="text-white font-semibold text-[18px]"
+                                        >
+                                            <p>04</p>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="border-r border-r-[#262626]"
+                                    ></div>
+                                    <div class="flex flex-col gap-1.5">
+                                        <div class="flex gap-1">
+                                            <i
+                                                ><svg
+                                                    width="20"
+                                                    height="20"
+                                                    viewBox="0 0 20 20"
+                                                    fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                >
+                                                    <g
+                                                        clip-path="url(#clip0_4_62839)"
+                                                    >
+                                                        <g
+                                                            clip-path="url(#clip1_4_62839)"
+                                                        >
+                                                            <path
+                                                                d="M0.270432 13.7615H10.111V15.5696H16.2625V13.7654H18.7064C18.8646 15.9157 18.8771 17.8303 16.6716 19.2896C16.6447 19.3074 16.623 19.3317 16.5633 19.3849C16.8345 19.6101 17.1018 19.8328 17.3665 20.0528C17.0092 20.3943 16.7222 20.6689 16.3932 20.9841C16.1029 20.6846 15.7889 20.3372 15.4467 20.0206C15.3462 19.9274 15.1683 19.8893 15.0224 19.8801C14.784 19.8656 14.5423 19.9044 14.302 19.905C11.1067 19.907 7.91145 19.9063 4.71554 19.9063C4.56251 19.9063 4.39897 19.9359 4.25777 19.8932C3.83151 19.7651 3.56092 19.9628 3.3074 20.2682C3.09132 20.5283 2.84502 20.7628 2.61975 21.0005C2.31566 20.6807 2.04046 20.3917 1.73572 20.0705C1.93998 19.8899 2.19941 19.66 2.49102 19.4013C2.29004 19.2574 2.13964 19.1576 1.99712 19.0473C0.929186 18.2243 0.351873 17.1327 0.276343 15.7922C0.238906 15.1282 0.269775 14.4603 0.269775 13.7615H0.270432Z"
+                                                                fill="#999999"
+                                                            />
+                                                            <path
+                                                                d="M0.275543 8.78721C0.270288 8.66834 0.261093 8.56128 0.261093 8.45423C0.260437 6.71375 0.258466 4.97393 0.261093 3.23345C0.26372 1.3209 1.59108 -0.0136865 3.50101 0.000105915C4.14203 0.0047034 4.80275 -0.00843228 5.41882 0.136717C6.5117 0.394833 7.20001 1.15276 7.53235 2.22069C7.59671 2.42824 7.68012 2.52872 7.90803 2.59046C9.19401 2.93921 10.0964 4.14113 10.1128 5.48228C10.1155 5.69836 10.1128 5.91444 10.1128 6.14891H4.02578C3.73548 4.61401 4.56959 3.02985 6.31335 2.53529C6.15573 1.85027 5.48121 1.2723 4.7732 1.24734C4.23792 1.22829 3.70067 1.22632 3.16539 1.24734C2.24261 1.28346 1.50044 2.13071 1.4965 3.14676C1.48994 4.89774 1.49453 6.64938 1.49453 8.40037C1.49453 8.5199 1.49453 8.63944 1.49453 8.78656H0.274229L0.275543 8.78721Z"
+                                                                fill="#999999"
+                                                            />
+                                                            <path
+                                                                d="M10.0936 12.5328C9.96484 12.5328 9.8683 12.5328 9.77175 12.5328C6.64415 12.5328 3.51589 12.5335 0.388282 12.5321C-0.284921 12.5321 -0.768971 12.2136 -0.939078 11.6698C-1.19522 10.8514 -0.615283 10.0633 0.268748 10.0515C1.20926 10.039 2.14978 10.0482 3.09029 10.0482C5.29971 10.0482 7.50847 10.0482 9.71789 10.0482C9.83611 10.0482 9.95434 10.0482 10.0936 10.0482V12.5321V12.5328Z"
+                                                                fill="#999999"
+                                                            />
+                                                            <path
+                                                                d="M15.0227 14.371H11.3625C11.3565 14.2554 11.3467 14.1503 11.3467 14.0452C11.3454 12.777 11.3454 11.5081 11.3467 10.2398C11.3473 9.3223 11.8485 8.81789 12.7621 8.81395C13.101 8.81263 13.4399 8.80541 13.7788 8.81592C14.54 8.84022 15.0372 9.35185 15.0391 10.115C15.0431 11.4385 15.0404 12.7612 15.0391 14.0846C15.0391 14.1707 15.0299 14.2561 15.0227 14.371Z"
+                                                                fill="#999999"
+                                                            />
+                                                            <path
+                                                                d="M16.2832 12.521V10.0482C16.8782 10.0482 17.4648 10.0462 18.0506 10.0489C18.356 10.0502 18.668 10.0252 18.9668 10.0745C19.619 10.1822 20.0433 10.7162 20.0164 11.3395C19.9901 11.9509 19.5389 12.4757 18.8985 12.5092C18.0394 12.5545 17.1764 12.5204 16.2839 12.5204L16.2832 12.521Z"
+                                                                fill="#999999"
+                                                            />
+                                                        </g>
+                                                    </g>
+                                                    <defs>
+                                                        <clipPath
+                                                            id="clip0_4_62839"
+                                                        >
+                                                            <rect
+                                                                width="20"
+                                                                height="20"
+                                                                fill="white"
+                                                            />
+                                                        </clipPath>
+                                                        <clipPath
+                                                            id="clip1_4_62839"
+                                                        >
+                                                            <rect
+                                                                width="21.0171"
+                                                                height="21"
+                                                                fill="white"
+                                                                transform="translate(-1)"
+                                                            />
+                                                        </clipPath>
+                                                    </defs>
+                                                </svg>
+                                            </i>
+                                            <p
+                                                class="text-[#999999] text-[14px]"
+                                            >
+                                                Bathrooms
+                                            </p>
+                                        </div>
+                                        <div
+                                            class="text-white font-semibold text-[18px]"
+                                        >
+                                            <p>03</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pt-5 border-t border-t-[#262626]">
+                                <div class="flex flex-col gap-1.5">
+                                    <div class="flex gap-1">
+                                        <i
+                                            ><svg
+                                                width="20"
+                                                height="20"
+                                                viewBox="0 0 20 20"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <g
+                                                    clip-path="url(#clip0_4_62851)"
+                                                >
+                                                    <g
+                                                        clip-path="url(#clip1_4_62851)"
+                                                    >
+                                                        <path
+                                                            d="M0.837286 3.26606C0.612648 3.53022 0.387352 3.79373 0.167984 4.0513C-0.262846 3.61652 -0.63834 3.23839 -1 2.87409C-0.083004 1.95578 0.852437 1.01968 1.77602 0.0954378C2.70026 1.02166 3.63505 1.95776 4.55072 2.87541C4.19302 3.23312 3.81489 3.61059 3.40382 4.02166C3.16601 3.75618 2.91041 3.47093 2.59025 3.11454V6.9044C4.31555 5.17647 6.08234 3.40835 7.8386 1.64946C7.37549 1.64946 6.85112 1.61718 6.33333 1.65934C5.88472 1.69557 5.57115 1.54801 5.27866 1.21731C4.92358 0.816123 4.51976 0.457757 4.08235 0.0275853C4.24769 0.0150689 4.33794 0.00255241 4.42885 0.00255241C8.82148 0.00189365 13.2141 -8.26336e-05 17.6067 0.00255241C19.0086 0.00321117 20.0079 0.980155 20.0099 2.37344C20.0171 6.78911 20.0125 11.2041 20.0125 15.6198C20.0125 15.6811 20.0059 15.743 19.9209 15.8629C19.5231 15.4466 19.143 15.0111 18.72 14.6218C18.4453 14.3688 18.3347 14.1053 18.357 13.7338C18.3887 13.214 18.365 12.691 18.365 12.1745C16.6008 13.9406 14.8544 15.6883 13.112 17.4327H16.9091C16.554 17.1429 16.2615 16.9044 15.9743 16.6699C16.4453 16.2167 16.8287 15.8477 17.2016 15.4881C18.0837 16.38 19.0152 17.3214 19.9401 18.2562C19.0441 19.1455 18.1047 20.0783 17.1752 21.0006C16.8261 20.6448 16.4545 20.2667 16.0586 19.8636C16.2813 19.6672 16.5349 19.4433 16.7885 19.2193C16.7727 19.1804 16.7569 19.1416 16.7404 19.1033H16.3775C12.0507 19.1033 7.72398 19.1047 3.39723 19.1027C2.21278 19.1027 1.35903 18.5282 1.03294 17.4834C0.943346 17.1962 0.917655 16.88 0.916996 16.5763C0.90975 12.2707 0.912385 7.965 0.912385 3.65934C0.912385 3.5434 0.912385 3.4268 0.912385 3.31085C0.886693 3.2957 0.861001 3.28121 0.83531 3.26606H0.837286ZM2.56258 16.1831C7.40975 11.3352 12.249 6.49465 17.0935 1.64946C16.4032 1.64946 15.6937 1.64353 14.9842 1.6567C14.8933 1.65868 14.7879 1.74168 14.7154 1.81415C10.7167 5.80888 6.72003 9.80624 2.72596 13.8062C2.65415 13.8787 2.57115 13.9841 2.56917 14.075C2.55599 14.7838 2.56192 15.4927 2.56192 16.1824L2.56258 16.1831ZM18.365 2.95776C13.5296 7.79175 8.69499 12.6257 3.86693 17.4525C4.52569 17.4525 5.22464 17.4584 5.92358 17.4452C6.01449 17.4433 6.11858 17.357 6.19104 17.2838C10.1963 13.2825 14.1996 9.27857 18.1996 5.27264C18.2721 5.20018 18.3557 5.09478 18.357 5.00387C18.3702 4.30558 18.3643 3.60664 18.3643 2.95776H18.365ZM18.365 7.58753C15.0758 10.8741 11.7833 14.1639 8.49144 17.4525C9.15876 17.4525 9.85705 17.4584 10.556 17.4452C10.6462 17.4433 10.749 17.353 10.8221 17.2799C13.2846 14.8221 15.7444 12.3616 18.2016 9.89847C18.2734 9.826 18.3557 9.71994 18.3577 9.62838C18.3709 8.92943 18.365 8.23048 18.365 7.58687V7.58753ZM2.56258 11.523C5.861 8.22587 9.14624 4.94129 12.4387 1.64946C11.7793 1.64946 11.1028 1.64353 10.4262 1.65604C10.334 1.65802 10.2266 1.7351 10.1548 1.80624C7.67589 4.27989 5.20026 6.75618 2.72727 9.2351C2.65547 9.30756 2.5718 9.4123 2.56983 9.50387C2.55665 10.1817 2.56258 10.8596 2.56258 11.523Z"
+                                                            fill="#999999"
+                                                        />
+                                                    </g>
+                                                </g>
+                                                <defs>
+                                                    <clipPath
+                                                        id="clip0_4_62851"
+                                                    >
+                                                        <rect
+                                                            width="20"
+                                                            height="20"
+                                                            fill="white"
+                                                        />
+                                                    </clipPath>
+                                                    <clipPath
+                                                        id="clip1_4_62851"
+                                                    >
+                                                        <rect
+                                                            width="21.0145"
+                                                            height="21"
+                                                            fill="white"
+                                                            transform="translate(-1)"
+                                                        />
+                                                    </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Area
+                                        </p>
+                                    </div>
+                                    <p
+                                        class="text-white font-semibold text-[18px]"
+                                    >
+                                        2,500 Square Feet
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="p-5 border border-[#262626] rounded-[10px] flex flex-col gap-5 flex-1"
+                        >
+                            <p class="text-[#FFFFFF] font-semibold text-[18px]">
+                                Key Features and Amenities
+                            </p>
+                            <div class="flex flex-col gap-4.5">
+                                <div
+                                    class="border-l border-l-[#703BF7] bg-linear-to-r from-[#1A1A1A] to-[#1A1A1A]"
+                                >
+                                    <div
+                                        class="flex gap-2.5 pt-2.5 pb-2.5 pr-3 pl-3 items-center"
+                                    >
+                                        <i
+                                            ><svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.9614 1.19621C11.1873 1.32217 11.2983 1.58597 11.2302 1.83552L9.73646 7.31252H15.1875C15.4115 7.31252 15.6141 7.44541 15.7034 7.65084C15.7927 7.85626 15.7516 8.09508 15.5987 8.25882L7.72373 16.6963C7.54724 16.8854 7.26453 16.9298 7.0386 16.8038C6.81268 16.6779 6.70177 16.4141 6.76983 16.1645L8.26356 10.6875H2.81251C2.58853 10.6875 2.38589 10.5546 2.29662 10.3492C2.20735 10.1438 2.24846 9.90496 2.40129 9.74121L10.2763 1.30372C10.4528 1.11462 10.7355 1.07026 10.9614 1.19621Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Expansive oceanfront terrace for
+                                            outdoor entertaining
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- End-1 -->
+                                <div
+                                    class="border-l border-l-[#703BF7] bg-linear-to-r from-[#1A1A1A] to-[#1A1A1A]"
+                                >
+                                    <div
+                                        class="flex gap-2.5 pt-2.5 pb-2.5 pr-3 pl-3 items-center"
+                                    >
+                                        <i
+                                            ><svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.9614 1.19621C11.1873 1.32217 11.2983 1.58597 11.2302 1.83552L9.73646 7.31252H15.1875C15.4115 7.31252 15.6141 7.44541 15.7034 7.65084C15.7927 7.85626 15.7516 8.09508 15.5987 8.25882L7.72373 16.6963C7.54724 16.8854 7.26453 16.9298 7.0386 16.8038C6.81268 16.6779 6.70177 16.4141 6.76983 16.1645L8.26356 10.6875H2.81251C2.58853 10.6875 2.38589 10.5546 2.29662 10.3492C2.20735 10.1438 2.24846 9.90496 2.40129 9.74121L10.2763 1.30372C10.4528 1.11462 10.7355 1.07026 10.9614 1.19621Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Gourmet kitchen with top-of-the-line
+                                            appliances
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- End-2 -->
+                                <div
+                                    class="border-l border-l-[#703BF7] bg-linear-to-r from-[#1A1A1A] to-[#1A1A1A]"
+                                >
+                                    <div
+                                        class="flex gap-2.5 pt-2.5 pb-2.5 pr-3 pl-3 items-center"
+                                    >
+                                        <i
+                                            ><svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.9614 1.19621C11.1873 1.32217 11.2983 1.58597 11.2302 1.83552L9.73646 7.31252H15.1875C15.4115 7.31252 15.6141 7.44541 15.7034 7.65084C15.7927 7.85626 15.7516 8.09508 15.5987 8.25882L7.72373 16.6963C7.54724 16.8854 7.26453 16.9298 7.0386 16.8038C6.81268 16.6779 6.70177 16.4141 6.76983 16.1645L8.26356 10.6875H2.81251C2.58853 10.6875 2.38589 10.5546 2.29662 10.3492C2.20735 10.1438 2.24846 9.90496 2.40129 9.74121L10.2763 1.30372C10.4528 1.11462 10.7355 1.07026 10.9614 1.19621Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Private beach access for morning
+                                            strolls and sunset views
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- End-3 -->
+                                <div
+                                    class="border-l border-l-[#703BF7] bg-linear-to-r from-[#1A1A1A] to-[#1A1A1A]"
+                                >
+                                    <div
+                                        class="flex gap-2.5 pt-2.5 pb-2.5 pr-3 pl-3 items-center"
+                                    >
+                                        <i
+                                            ><svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.9614 1.19621C11.1873 1.32217 11.2983 1.58597 11.2302 1.83552L9.73646 7.31252H15.1875C15.4115 7.31252 15.6141 7.44541 15.7034 7.65084C15.7927 7.85626 15.7516 8.09508 15.5987 8.25882L7.72373 16.6963C7.54724 16.8854 7.26453 16.9298 7.0386 16.8038C6.81268 16.6779 6.70177 16.4141 6.76983 16.1645L8.26356 10.6875H2.81251C2.58853 10.6875 2.38589 10.5546 2.29662 10.3492C2.20735 10.1438 2.24846 9.90496 2.40129 9.74121L10.2763 1.30372C10.4528 1.11462 10.7355 1.07026 10.9614 1.19621Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Master suite with a spa-inspired
+                                            bathroom and ocean-facing balcony
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- End-4 -->
+                                <div
+                                    class="border-l border-l-[#703BF7] bg-linear-to-r from-[#1A1A1A] to-[#1A1A1A]"
+                                >
+                                    <div
+                                        class="flex gap-2.5 pt-2.5 pb-2.5 pr-3 pl-3 items-center"
+                                    >
+                                        <i
+                                            ><svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M10.9614 1.19621C11.1873 1.32217 11.2983 1.58597 11.2302 1.83552L9.73646 7.31252H15.1875C15.4115 7.31252 15.6141 7.44541 15.7034 7.65084C15.7927 7.85626 15.7516 8.09508 15.5987 8.25882L7.72373 16.6963C7.54724 16.8854 7.26453 16.9298 7.0386 16.8038C6.81268 16.6779 6.70177 16.4141 6.76983 16.1645L8.26356 10.6875H2.81251C2.58853 10.6875 2.38589 10.5546 2.29662 10.3492C2.20735 10.1438 2.24846 9.90496 2.40129 9.74121L10.2763 1.30372C10.4528 1.11462 10.7355 1.07026 10.9614 1.19621Z"
+                                                    fill-rule="evenodd"
+                                                    clip-rule="evenodd"
+                                                    fill="white"
+                                                />
+                                            </svg>
+                                        </i>
+                                        <p class="text-[#999999] text-[14px]">
+                                            Private garage and ample storage
+                                            space
+                                        </p>
+                                    </div>
+                                </div>
+                                <!-- End-5 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+                >
+                    <div
+                        class="relative flex flex-col gap-10 md:gap-20 md:flex-row"
+                    >
+                        <div class="flex flex-col gap-6 flex-1">
+                            <p
+                                class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                            >
+                                Inquire About Seaside Serenity Villa
+                            </p>
+                            <p
+                                class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                            >
+                                Interested in this property? Fill out the form
+                                below, and our real estate experts will get back
+                                to you with more details, including scheduling a
+                                viewing and answering any questions you may
+                                have.
+                            </p>
+
+                            <span class="absolute top-[-28px] left-[-28px]"
+                                ><img
+                                    src="./assets/img/Abstract Design.png"
+                                    alt="design"
+                            /></span>
+                        </div>
+
+                        <form
+                            action="#!"
+                            class="p-5 flex flex-col gap-7 border border-[#262626] rounded-xl flex-1"
+                        >
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for="f-name"
+                                    class="text-white font-semibold text-[16px] block"
+                                    >First Name</label
+                                >
+                                <input
+                                    type="text"
+                                    id="f-name"
+                                    class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                    placeholder="Enter First Name"
+                                    required
+                                />
+                            </div>
+                            <!-- End Input-1 -->
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for="l-name"
+                                    class="text-white font-semibold text-[16px] block"
+                                    >Last Name</label
+                                >
+                                <input
+                                    type="text"
+                                    id="l-name"
+                                    class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                    placeholder="Enter Last Name"
+                                    required
+                                />
+                            </div>
+                            <!-- End Input-2 -->
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for="email"
+                                    class="text-white font-semibold text-[16px] block"
+                                    >Email</label
+                                >
+                                <input
+                                    type="email"
+                                    id="email"
+                                    class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                    placeholder="Enter Your Email"
+                                    required
+                                />
+                            </div>
+                            <!-- End Input-3 -->
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for="phone"
+                                    class="text-white font-semibold text-[16px] block"
+                                    >Phone</label
+                                >
+                                <input
+                                    type="text"
+                                    id="phone"
+                                    class="placeholder:text-[#666666] pt-4 pb-4 pr-5 pl-5 outline-0 bg-[#1A1A1A] border border-[#262626] rounded-md text-white"
+                                    placeholder="Enter Your Phone"
+                                    required
+                                />
+                            </div>
+                            <!-- End Input-4 -->
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for=""
+                                    class="text-white font-semibold text-[16px] block"
+                                    >Selected Property</label
+                                >
+                                <div
+                                    class="pt-4 pb-4 pr-5 pl-5 rounded-md flex justify-between bg-[#1A1A1A] border border-[#262626] items-center"
+                                >
+                                    <p class="text-white">
+                                        Seaside Serenity Villa, Malibu,
+                                        California
+                                    </p>
+                                    <i
+                                        ><svg
+                                            width="18"
+                                            height="18"
+                                            viewBox="0 0 18 18"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M8.65481 16.7633C8.67746 16.7764 8.69527 16.7865 8.70788 16.7936L8.72882 16.8053C8.89597 16.8971 9.10332 16.8964 9.27063 16.8056L9.29212 16.7936C9.30473 16.7865 9.32254 16.7764 9.34519 16.7633C9.39049 16.737 9.45523 16.6988 9.53663 16.6486C9.69935 16.5484 9.92906 16.4007 10.2035 16.2068C10.7513 15.8198 11.4823 15.2456 12.2149 14.4955C13.673 13.0026 15.1875 10.7596 15.1875 7.875C15.1875 4.45774 12.4173 1.6875 9 1.6875C5.58274 1.6875 2.8125 4.45774 2.8125 7.875C2.8125 10.7596 4.32699 13.0026 5.78509 14.4955C6.51769 15.2456 7.24868 15.8198 7.79654 16.2068C8.07094 16.4007 8.30065 16.5484 8.46337 16.6486C8.54477 16.6988 8.60951 16.737 8.65481 16.7633ZM9 10.125C10.2426 10.125 11.25 9.11764 11.25 7.875C11.25 6.63236 10.2426 5.625 9 5.625C7.75736 5.625 6.75 6.63236 6.75 7.875C6.75 9.11764 7.75736 10.125 9 10.125Z"
+                                                fill-rule="evenodd"
+                                                clip-rule="evenodd"
+                                                fill="#E4E4E7"
+                                            />
+                                        </svg>
+                                    </i>
+                                </div>
+                            </div>
+                            <!-- End Input-5 -->
+                            <div class="flex flex-col gap-7">
+                                <label
+                                    for="Message"
+                                    class="text-white font-semibold text-[16px] block"
+                                    >Message</label
+                                >
+                                <textarea
+                                    class="pt-4 pb-4 pr-5 pl-5 border border-[#262626] rounded-md bg-[#1A1A1A] placeholder:text-[#666666] text-white"
+                                    id="Message"
+                                    placeholder="Enter your Message here.."
+                                    required
+                                ></textarea>
+                            </div>
+                            <!-- End Input-6 -->
+                            <div
+                                class="flex flex-col gap-5 lg:flex lg:flex-row lg:justify-between items-center"
+                            >
+                                <div class="flex gap-1.5">
+                                    <input type="checkbox" required />
+                                    <label class="text-[#999999] text-[14px]"
+                                        >I agree with Terms of Use and Privacy
+                                        Policy</label
+                                    >
+                                </div>
+                                <button
+                                    class="md:w-auto w-full pt-3.5 pb-3.5 pr-8.5 pl-8.5 bg-[#703BF7] rounded-md cursor-pointer text-white"
+                                >
+                                    Send Your Message
+                                </button>
+                            </div>
+                            <!-- End Input-7 -->
+                        </form>
+                    </div>
+                </div>
+                <!-- End 2 -->
+            </div>
+            <!-- End 3 -->
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="relative flex flex-col gap-6 flex-1">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Comprehensive Pricing Details
+                    </p>
+                    <p
+                        class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                    >
+                        At Estatein, transparency is key. We want you to have a
+                        clear understanding of all costs associated with your
+                        property investment. Below, we break down the pricing
+                        for Seaside Serenity Villa to help you make an informed
+                        decision
+                    </p>
+
+                    <span class="absolute top-[-28px] left-[-28px]"
+                        ><img
+                            src="./assets/img/Abstract Design.png"
+                            alt="design"
+                    /></span>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div
+                    class="pt-5 pb-5 pr-10 pl-10 border border-[#262626] bg-[#1A1A1A] rounded-lg"
+                >
+                    <div class="flex gap-4 flex-col md:flex-row">
+                        <p class="text-white font-semibold text-xl">Note</p>
+                        <div class="border border-[#262626]"></div>
+                        <p class="text-[#999999]">
+                            The figures provided above are estimates and may
+                            vary depending on the property, location, and
+                            individual circumstances.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="flex gap-7.5 flex-col">
+                    <div class="flex flex-col gap-5 md:flex-row">
+                        <div class="flex flex-col gap-0.5">
+                            <p class="text-[#999999]">Listing Price</p>
+                            <p class="text-white font-semibold text-[24px]">
+                                $1,250,000
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-10 flex-1">
+                            <div
+                                class="p-5 border border-[#262626] rounded-xl flex flex-col gap-5 md:flex-1"
+                            >
+                                <div class="flex justify-between items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Additional Fees
+                                    </p>
+                                    <button
+                                        class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                                    >
+                                        Learn More
+                                    </button>
+                                </div>
+                                <div class="border border-[#262626]"></div>
+                                <div class="flex flex-col gap-5">
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Property Transfer Tax
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $25,000
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Based on the sale price
+                                                        and local regulations
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End1 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Legal Fees
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $3,000
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Approximate cost for
+                                                        legal services,
+                                                        including title transfer
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End2 -->
+                                    </div>
+                                    <div
+                                        class="hidden md:block border border-[#262626]"
+                                    ></div>
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Home Inspection
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $500
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Recommended for due
+                                                        diligence
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End3 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Property Insurance
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $1,200
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Annual cost for
+                                                        comprehensive property
+                                                        insurance
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End4 -->
+                                    </div>
+                                    <div
+                                        class="hidden md:block border border-[#262626]"
+                                    ></div>
+                                </div>
+
+                                <div class="flex flex-col gap-2.5">
+                                    <p class="text-[#999999]">Mortgage Fees</p>
+                                    <div
+                                        class="flex gap-3 items-center justify-between"
+                                    >
+                                        <p
+                                            class="text-white font-semibold text-lg"
+                                        >
+                                            Varies
+                                        </p>
+                                        <div
+                                            class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                        >
+                                            <p class="text-[#999999]">
+                                                If applicable, consult with your
+                                                lender for specific details
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- End5 -->
+                            </div>
+                            <div
+                                class="p-5 border border-[#262626] rounded-xl flex flex-col gap-5 md:flex-1"
+                            >
+                                <div class="flex justify-between items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Monthly Costs
+                                    </p>
+                                    <button
+                                        class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                                    >
+                                        Learn More
+                                    </button>
+                                </div>
+                                <div class="border border-[#262626]"></div>
+                                <div class="flex flex-col gap-2.5">
+                                    <p class="text-[#999999]">Property Taxes</p>
+                                    <div
+                                        class="flex gap-3 items-center justify-between"
+                                    >
+                                        <p
+                                            class="text-white font-semibold text-lg"
+                                        >
+                                            $1,250
+                                        </p>
+                                        <div
+                                            class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Approximate monthly property tax
+                                                based on the sale price and
+                                                local rates
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border border-[#262626]"></div>
+                                <!-- End1 -->
+
+                                <div class="flex flex-col gap-2.5">
+                                    <p class="text-[#999999]">
+                                        Homeowners' Association Fee
+                                    </p>
+                                    <div
+                                        class="flex gap-3 items-center justify-between"
+                                    >
+                                        <p
+                                            class="text-white font-semibold text-lg"
+                                        >
+                                            $300
+                                        </p>
+                                        <div
+                                            class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Monthly fee for common area
+                                                maintenance and security
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- End2 -->
+                            </div>
+                            <div
+                                class="p-5 border border-[#262626] rounded-xl flex flex-col gap-5 md:flex-1"
+                            >
+                                <div class="flex justify-between items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Total Initial Costs
+                                    </p>
+                                    <button
+                                        class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                                    >
+                                        Learn More
+                                    </button>
+                                </div>
+                                <div class="border border-[#262626]"></div>
+                                <div class="flex flex-col gap-5">
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Listing Price
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $1,250,000
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End1 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Additional Fees
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $29,700
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Property transfer tax,
+                                                        legal fees, inspection,
+                                                        insurance
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End2 -->
+                                    </div>
+                                    <div
+                                        class="hidden md:block border border-[#262626]"
+                                    ></div>
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Down Payment
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $250,000
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        20%
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End3 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Mortgage Amount
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $1,000,000
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        If applicable
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End4 -->
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End3 -->
+                            <div
+                                class="p-5 border border-[#262626] rounded-xl flex flex-col gap-5 md:flex-1"
+                            >
+                                <div class="flex justify-between items-center">
+                                    <p class="text-white font-semibold text-lg">
+                                        Monthly Expenses
+                                    </p>
+                                    <button
+                                        class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                                    >
+                                        Learn More
+                                    </button>
+                                </div>
+                                <div class="border border-[#262626]"></div>
+                                <div class="flex flex-col gap-5">
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Property Taxes
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $1,250
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End1 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Homeowners' Association Fee
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $300
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End2 -->
+                                    </div>
+                                    <div
+                                        class="hidden md:block border border-[#262626]"
+                                    ></div>
+                                    <div
+                                        class="md:flex md:flex-row flex flex-col gap-5"
+                                    >
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Mortgage Payment
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    Varies based on terms and
+                                                    interest rate
+                                                </p>
+                                                <div
+                                                    class="hidden md:block pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        If applicable
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="border border-[#262626]"
+                                        ></div>
+                                        <!-- End3 -->
+
+                                        <div
+                                            class="flex flex-col gap-2.5 flex-1"
+                                        >
+                                            <p class="text-[#999999]">
+                                                Property Insurance
+                                            </p>
+                                            <div
+                                                class="flex gap-3 items-center justify-between"
+                                            >
+                                                <p
+                                                    class="text-white font-semibold text-lg"
+                                                >
+                                                    $100
+                                                </p>
+                                                <div
+                                                    class="pt-1.5 pb-1.5 pr-3 pl-3 bg-[#1A1A1A] border border-[#262626] rounded-md"
+                                                >
+                                                    <p class="text-[#999999]">
+                                                        Approximate monthly cost
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="md:hidden border border-[#262626]"
+                                        ></div>
+                                        <!-- End4 -->
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End4 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-12 lg:gap-20 w-full max-w-[1596px] m-auto px-4 md:px-10 xl:px-0 mb-24"
+            >
+                <div class="relative flex flex-col gap-6 flex-1">
+                    <p
+                        class="font-semibold text-3xl md:text-4xl lg:text-5xl text-white"
+                    >
+                        Frequently Asked Questions
+                    </p>
+                    <p
+                        class="font-medium text-base lg:text-[18px] leading-[150%] text-[#999999] w-full"
+                    >
+                        Find answers to common questions about Estatein's
+                        services, property listings, and the real estate
+                        process. We're here to provide clarity and assist you
+                        every step of the way.
+                    </p>
+
+                    <span class="absolute top-[-28px] left-[-28px]"
+                        ><img
+                            src="./assets/img/Abstract Design.png"
+                            alt="design"
+                    /></span>
+                </div>
+                <div class="md:flex md:flex-row flex flex-col gap-5">
+                    <div
+                        class="flex flex-col p-7.5 border border-[#262626] rounded-[10px] gap-5"
+                    >
+                        <p class="text-white font-semibold text-lg">
+                            How do I search for properties on Estatein?
+                        </p>
+                        <p class="text-[#999999] font-[14px]">
+                            Learn how to use our user-friendly search tools to
+                            find properties that match your criteria.
+                        </p>
+                        <button
+                            class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                        >
+                            Read More
+                        </button>
+                    </div>
+                    <div
+                        class="flex flex-col p-7.5 border border-[#262626] rounded-[10px] gap-5"
+                    >
+                        <p class="text-white font-semibold text-lg">
+                            How do I search for properties on Estatein?
+                        </p>
+                        <p class="text-[#999999] font-[14px]">
+                            Learn how to use our user-friendly search tools to
+                            find properties that match your criteria.
+                        </p>
+                        <button
+                            class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                        >
+                            Read More
+                        </button>
+                    </div>
+                    <div
+                        class="flex flex-col p-7.5 border border-[#262626] rounded-[10px] gap-5"
+                    >
+                        <p class="text-white font-semibold text-lg">
+                            How do I search for properties on Estatein?
+                        </p>
+                        <p class="text-[#999999] font-[14px]">
+                            Learn how to use our user-friendly search tools to
+                            find properties that match your criteria.
+                        </p>
+                        <button
+                            class="bg-[#1A1A1A] pt-3.5 pb-3.5 pr-5 pl-5 border border-[#262626] rounded-lg text-white cursor-pointer"
+                        >
+                            Read More
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center mb-16 lg:mb-24">
+                    <p class="text-white font-medium text-lg leading-[150%]">
+                        01 <span class="text-[#999999]">of 60</span>
+                    </p>
+                    <div class="flex gap-2.5">
+                        <button
+                            class="p-3.5 border border-[#262626] w-14 h-14 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="21"
+                                height="18"
+                                viewBox="0 0 21 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M21 9C21 9.62132 20.4963 10.125 19.875 10.125L3.91812 10.125L10.1547 16.0641C10.6026 16.4947 10.6166 17.2069 10.1859 17.6548C9.75529 18.1026 9.04312 18.1166 8.59525 17.6859L0.345253 9.81094C0.124664 9.59883 -4.06779e-07 9.30602 -3.93403e-07 9C-3.80026e-07 8.69398 0.124664 8.40117 0.345253 8.18906L8.59525 0.314064C9.04312 -0.116579 9.75529 -0.102615 10.1859 0.345254C10.6166 0.793122 10.6026 1.5053 10.1547 1.93594L3.91812 7.875L19.875 7.875C20.4963 7.875 21 8.37868 21 9Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="#808080"
+                                />
+                            </svg>
+                        </button>
+                        <button
+                            class="p-3.5 border border-[#262626] w-14 h-14 rounded-[50%] cursor-pointer"
+                        >
+                            <svg
+                                width="21"
+                                height="18"
+                                viewBox="0 0 21 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M-3.93403e-07 9C-4.20561e-07 8.37868 0.503679 7.875 1.125 7.875L17.0819 7.875L10.8453 1.93593C10.3974 1.50529 10.3834 0.793119 10.8141 0.345249C11.2447 -0.102618 11.9569 -0.116583 12.4047 0.31406L20.6547 8.18906C20.8753 8.40116 21 8.69398 21 9C21 9.30602 20.8753 9.59883 20.6547 9.81093L12.4047 17.6859C11.9569 18.1166 11.2447 18.1026 10.8141 17.6547C10.3834 17.2069 10.3974 16.4947 10.8453 16.0641L17.0819 10.125L1.125 10.125C0.503679 10.125 -3.66244e-07 9.62132 -3.93403e-07 9Z"
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    fill="white"
+                                />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mb-16 lg:mb-24 border boder-[#262626] px-4 md:px-10 xl:px-0 py-10 lg:py-0"
+                style="
+                    background-image: url(&quot;./assets/img/Abstract Design1.png&quot;);
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                "
+            >
+                <div
+                    class="flex flex-col lg:flex-row justify-between gap-6 w-full lg:w-[1596px] m-auto"
+                >
+                    <div class="flex flex-col gap-3.5 w-full lg:w-288.5">
+                        <p
+                            class="text-white font-semibold text-3xl md:text-4xl lg:text-5xl leading-[150%]"
+                        >
+                            Start Your Real Estate Journey Today
+                        </p>
+                        <p
+                            class="text-[#999999] text-base lg:text-lg font-medium leading-[150%]"
+                        >
+                            Your dream property is just a click away. Whether
+                            you're looking for a new home, a strategic
+                            investment, or expert real estate advice, Estatein
+                            is here to assist you every step of the way. Take
+                            the first step towards your real estate goals and
+                            explore our available properties or get in touch
+                            with our team for personalized assistance.
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <a
+                            href="Property.html"
+                            class="bg-[#703BF7] text-white text-lg pt-4.5 pb-4.5 pr-6 pl-6 rounded-[10px] cursor-pointer w-full sm:w-fit shrink-0"
+                        >
+                            Explore Properties
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-20 w-full lg:w-[1596px] m-auto mb-16 lg:mb-24 px-4 md:px-10 xl:px-0"
+            >
+                <div class="flex flex-col gap-7 w-full lg:w-134.5">
+                    <img
+                        class="mr-auto"
+                        src="./assets/img/Logo.png"
+                        alt="logo"
+                    />
+
+                    <div
+                        class="pt-4.5 pb-4.5 pr-6 pl-6 border border-[#262626] rounded-xl"
+                    >
+                        <form class="flex items-center gap-2.5" action="#!">
+                            <label for="Email"
+                                ><svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M17 7H18V8C18 8.26522 18.1054 8.51957 18.2929 8.70711C18.4804 8.89464 18.7348 9 19 9C19.2652 9 19.5196 8.89464 19.7071 8.70711C19.8946 8.51957 20 8.26522 20 8V7H21C21.2652 7 21.5196 6.89464 21.7071 6.70711C21.8946 6.51957 22 6.26522 22 6C22 5.73478 21.8946 5.48043 21.7071 5.29289C21.5196 5.10536 21.2652 5 21 5H20V4C20 3.73478 19.8946 3.48043 19.7071 3.29289C19.5196 3.10536 19.2652 3 19 3C18.7348 3 18.4804 3.10536 18.2929 3.29289C18.1054 3.48043 18 3.73478 18 4V5H17C16.7348 5 16.4804 5.10536 16.2929 5.29289C16.1054 5.48043 16 5.73478 16 6C16 6.26522 16.1054 6.51957 16.2929 6.70711C16.4804 6.89464 16.7348 7 17 7ZM21 11C20.7348 11 20.4804 11.1054 20.2929 11.2929C20.1054 11.4804 20 11.7348 20 12V18C20 18.2652 19.8946 18.5196 19.7071 18.7071C19.5196 18.8946 19.2652 19 19 19H5C4.73478 19 4.48043 18.8946 4.29289 18.7071C4.10536 18.5196 4 18.2652 4 18V8.41L9.88 14.3C10.4425 14.8618 11.205 15.1774 12 15.1774C12.795 15.1774 13.5575 14.8618 14.12 14.3L16.59 11.83C16.7783 11.6417 16.8841 11.3863 16.8841 11.12C16.8841 10.8537 16.7783 10.5983 16.59 10.41C16.4017 10.2217 16.1463 10.1159 15.88 10.1159C15.6137 10.1159 15.3583 10.2217 15.17 10.41L12.7 12.88C12.5131 13.0632 12.2618 13.1659 12 13.1659C11.7382 13.1659 11.4869 13.0632 11.3 12.88L5.41 7H13C13.2652 7 13.5196 6.89464 13.7071 6.70711C13.8946 6.51957 14 6.26522 14 6C14 5.73478 13.8946 5.48043 13.7071 5.29289C13.5196 5.10536 13.2652 5 13 5H5C4.20435 5 3.44129 5.31607 2.87868 5.87868C2.31607 6.44129 2 7.20435 2 8V18C2 18.7956 2.31607 19.5587 2.87868 20.1213C3.44129 20.6839 4.20435 21 5 21H19C19.7956 21 20.5587 20.6839 21.1213 20.1213C21.6839 19.5587 22 18.7956 22 18V12C22 11.7348 21.8946 11.4804 21.7071 11.2929C21.5196 11.1054 21.2652 11 21 11Z"
+                                        fill="#999999"
+                                    />
+                                </svg>
+                            </label>
+                            <input
+                                class="outline-0 text-[#999999] flex-1 min-w-0 bg-transparent placeholder:text-[#999999]"
+                                id="Email"
+                                type="email"
+                                placeholder="Enter your Email"
+                                autocomplete="off"
+                                required
+                            />
+                            <button class="cursor-pointer shrink-0">
+                                <svg
+                                    width="30"
+                                    height="30"
+                                    viewBox="0 0 30 30"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M26.7843 3.22287C26.1593 2.58412 25.2343 2.34787 24.3718 2.59787L4.25928 8.40912C3.34928 8.66162 2.70428 9.38287 2.53053 10.2979C2.35303 11.2304 2.97303 12.4154 3.78303 12.9104L10.0718 16.7504C10.7168 17.1454 11.5493 17.0466 12.083 16.5116L19.2843 9.31037C19.6468 8.93412 20.2468 8.93412 20.6093 9.31037C20.9718 9.67162 20.9718 10.2604 20.6093 10.6354L13.3955 17.8366C12.8605 18.3716 12.7605 19.2016 13.1543 19.8479L16.9968 26.1604C17.4468 26.9091 18.2218 27.3354 19.0718 27.3354C19.1718 27.3354 19.2843 27.3354 19.3843 27.3216C20.3593 27.1979 21.1343 26.5341 21.4218 25.5966L27.3843 5.63537C27.6468 4.78537 27.4093 3.86037 26.7843 3.22287Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        opacity="0.4"
+                                        d="M11.8142 23.928C12.1792 24.2942 12.1792 24.888 11.8142 25.2542L10.1067 26.9605C9.92424 27.1442 9.68424 27.2355 9.44424 27.2355C9.20424 27.2355 8.96424 27.1442 8.78174 26.9605C8.41549 26.5942 8.41549 26.0017 8.78174 25.6355L10.488 23.928C10.8542 23.563 11.448 23.563 11.8142 23.928ZM10.8346 19.193C11.1996 19.5592 11.1996 20.153 10.8346 20.5192L9.12712 22.2255C8.94461 22.4092 8.70461 22.5005 8.46461 22.5005C8.22461 22.5005 7.98462 22.4092 7.80212 22.2255C7.43587 21.8592 7.43587 21.2667 7.80212 20.9005L9.50836 19.193C9.87461 18.828 10.4684 18.828 10.8346 19.193ZM6.13312 17.7025C6.49812 18.0687 6.49812 18.6625 6.13312 19.0287L4.42562 20.735C4.24312 20.9187 4.00312 21.01 3.76312 21.01C3.52312 21.01 3.28312 20.9187 3.10062 20.735C2.73437 20.3687 2.73437 19.7762 3.10062 19.41L4.80687 17.7025C5.17312 17.3375 5.76687 17.3375 6.13312 17.7025Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div
+                    class="grid grid-cols-2 md:grid-cols-3 lg:flex lg:justify-between gap-8 flex-1"
+                >
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-lg leading-6">Home</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Hero Section</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Features</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Properties</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Testimonials</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >FAQ’s</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">About Us</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Story</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >How It Works</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Team</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Clients</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Properties
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Portfolio</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Categories</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">Services</p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Valuation Mastery</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Strategic Marketing</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Negotiation Wizardry</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Closing Success</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Property Management</a
+                        >
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <p class="text-[#999999] text-xl leading-6">
+                            Contact Us
+                        </p>
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Contact Form</a
+                        >
+                        <a href="#!" class="text-white text-lg leading-6"
+                            >Our Offices</a
+                        >
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-[#1A1A1A] pt-4 pb-4 pr-4 pl-4 md:pr-10 md:pl-10 lg:pr-40 lg:pl-40"
+            >
+                <div
+                    class="flex flex-col-reverse lg:flex-row items-center justify-between gap-4 w-full lg:w-[1596px] m-auto"
+                >
+                    <div
+                        class="flex flex-col sm:flex-row gap-4 sm:gap-9 items-center justify-center text-center"
+                    >
+                        <p class="text-white text-base lg:text-2xl leading-6">
+                            @2023 Estatein. All Rights Reserved.
+                        </p>
+                        <p class="text-white text-base lg:text-lg leading-6">
+                            Terms & Conditions
+                        </p>
+                    </div>
+                    <div class="flex gap-2.5">
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M15.7442 3.98403H18.0002V0.168036C16.9079 0.0544523 15.8104 -0.00162514 14.7122 3.58369e-05C11.4482 3.58369e-05 9.21622 1.99203 9.21622 5.64003V8.78402H5.53223V13.056H9.21622V24H13.6322V13.056H17.3042L17.8562 8.78402H13.6322V6.06003C13.6322 4.80003 13.9682 3.98403 15.7442 3.98403Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M20.4701 2.00014H3.53006C3.33964 1.9975 3.15056 2.03239 2.97362 2.10282C2.79669 2.17326 2.63536 2.27786 2.49886 2.41065C2.36235 2.54344 2.25334 2.70182 2.17805 2.87675C2.10276 3.05167 2.06267 3.23972 2.06006 3.43014V20.5701C2.06267 20.7606 2.10276 20.9486 2.17805 21.1235C2.25334 21.2985 2.36235 21.4568 2.49886 21.5896C2.63536 21.7224 2.79669 21.827 2.97362 21.8975C3.15056 21.9679 3.33964 22.0028 3.53006 22.0001H20.4701C20.6605 22.0028 20.8496 21.9679 21.0265 21.8975C21.2034 21.827 21.3648 21.7224 21.5013 21.5896C21.6378 21.4568 21.7468 21.2985 21.8221 21.1235C21.8974 20.9486 21.9375 20.7606 21.9401 20.5701V3.43014C21.9375 3.23972 21.8974 3.05167 21.8221 2.87675C21.7468 2.70182 21.6378 2.54344 21.5013 2.41065C21.3648 2.27786 21.2034 2.17326 21.0265 2.10282C20.8496 2.03239 20.6605 1.9975 20.4701 2.00014V2.00014ZM8.09006 18.7401H5.09006V9.74014H8.09006V18.7401ZM6.59006 8.48014C6.17632 8.48014 5.77953 8.31578 5.48697 8.02323C5.19442 7.73067 5.03006 7.33388 5.03006 6.92014C5.03006 6.5064 5.19442 6.10961 5.48697 5.81705C5.77953 5.5245 6.17632 5.36014 6.59006 5.36014C6.80975 5.33522 7.03224 5.35699 7.24293 5.42402C7.45363 5.49105 7.6478 5.60183 7.81272 5.7491C7.97763 5.89637 8.10958 6.07682 8.19993 6.27862C8.29028 6.48043 8.33698 6.69904 8.33698 6.92014C8.33698 7.14124 8.29028 7.35985 8.19993 7.56166C8.10958 7.76346 7.97763 7.94391 7.81272 8.09118C7.6478 8.23845 7.45363 8.34923 7.24293 8.41626C7.03224 8.48329 6.80975 8.50505 6.59006 8.48014V8.48014ZM18.9101 18.7401H15.9101V13.9101C15.9101 12.7001 15.4801 11.9101 14.3901 11.9101C14.0527 11.9126 13.7242 12.0184 13.4489 12.2133C13.1735 12.4082 12.9645 12.6828 12.8501 13.0001C12.7718 13.2352 12.7379 13.4827 12.7501 13.7301V18.7301H9.75006C9.75006 18.7301 9.75006 10.5501 9.75006 9.73014H12.7501V11.0001C13.0226 10.5272 13.419 10.1377 13.8965 9.87334C14.374 9.60902 14.9146 9.47999 15.4601 9.50014C17.4601 9.50014 18.9101 10.7901 18.9101 13.5601V18.7401Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M22 5.80021C21.2483 6.1263 20.4534 6.34187 19.64 6.44021C20.4982 5.92753 21.1413 5.12099 21.45 4.17021C20.6436 4.65027 19.7608 4.98851 18.84 5.17021C18.2245 4.50278 17.405 4.05851 16.5098 3.90706C15.6147 3.75562 14.6945 3.90557 13.8938 4.3334C13.093 4.76123 12.4569 5.44274 12.0852 6.27105C11.7135 7.09935 11.6273 8.0276 11.84 8.91021C10.2094 8.82774 8.61444 8.40316 7.15865 7.66407C5.70287 6.92498 4.41885 5.8879 3.39 4.62021C3.02914 5.25038 2.83952 5.96403 2.84 6.69021C2.83872 7.36459 3.00422 8.02883 3.32176 8.62377C3.63929 9.21872 4.09902 9.72592 4.66 10.1002C4.00798 10.0825 3.36989 9.90751 2.8 9.59021V9.64021C2.80489 10.5851 3.13599 11.4993 3.73731 12.2282C4.33864 12.957 5.17326 13.4559 6.1 13.6402C5.74326 13.7488 5.37287 13.806 5 13.8102C4.74189 13.8072 4.48442 13.7838 4.23 13.7402C4.49391 14.553 5.00462 15.2634 5.69107 15.7724C6.37753 16.2814 7.20558 16.5638 8.06 16.5802C6.6172 17.7155 4.83588 18.3351 3 18.3402C2.66574 18.3413 2.33174 18.3213 2 18.2802C3.87443 19.4905 6.05881 20.1329 8.29 20.1302C9.82969 20.1462 11.3571 19.8552 12.7831 19.2743C14.2091 18.6934 15.505 17.8341 16.5952 16.7467C17.6854 15.6593 18.548 14.3656 19.1326 12.9411C19.7172 11.5166 20.012 9.98994 20 8.45021C20 8.28021 20 8.10021 20 7.92021C20.7847 7.33502 21.4615 6.61763 22 5.80021V5.80021Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+
+                        <a
+                            class="p-3.5 w-13 h-13 rounded-[50%] bg-[#141414]"
+                            href="#!"
+                            ><svg
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M23 9.70998C23.0495 8.27864 22.7365 6.858 22.09 5.57998C21.6514 5.05558 21.0427 4.70169 20.37 4.57998C17.5875 4.32751 14.7936 4.22403 12 4.26998C9.21667 4.22194 6.43274 4.32208 3.66003 4.56998C3.11185 4.6697 2.60454 4.92683 2.20003 5.30998C1.30003 6.13998 1.20003 7.55998 1.10003 8.75998C0.954939 10.9175 0.954939 13.0824 1.10003 15.24C1.12896 15.9154 1.22952 16.5858 1.40003 17.24C1.5206 17.745 1.76455 18.2123 2.11003 18.6C2.51729 19.0034 3.03641 19.2752 3.60003 19.38C5.75594 19.6461 7.92824 19.7564 10.1 19.71C13.6 19.76 16.67 19.71 20.3 19.43C20.8775 19.3316 21.4112 19.0595 21.83 18.65C22.11 18.3699 22.3191 18.0271 22.44 17.65C22.7977 16.5526 22.9733 15.4041 22.96 14.25C23 13.69 23 10.31 23 9.70998ZM9.74003 14.85V8.65998L15.66 11.77C14 12.69 11.81 13.73 9.74003 14.85Z"
+                                    fill="white"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
